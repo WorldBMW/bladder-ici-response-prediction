@@ -48,6 +48,19 @@
 | GSE171351 | `data/raw/spatial/` | 4 张 Visium，空间细胞组成与邻域结构 |
 | GSE319536 | `data/raw/spatial/` | 22 张 Visium，外部空间生态位验证 |
 
+### EGA 受限队列落地格式（PCD4989g / IMmotion150）
+
+获批下载后，把原始数据放入 `data/external/<COHORT_ID>/`，运行 `scripts/run_ega_supplementary.py` 即可一键完成补充外部验证（与论文主外部验证同口径：full_model 0填充 + common-feature 通路模型 + Bootstrap CI）。每个队列需提供：
+
+| 文件 | 必需 | 格式 |
+|------|------|------|
+| `expression.csv`（或 `.tsv`/`.parquet`） | ✅ | 第一列=基因 symbol，其余列=样本；值为 TPM / count / log2 均可，脚本自动 log2 标准化 |
+| `labels.csv` | ✅ | 至少含 `patient_id`（与 expression 列名一致）、`response`（1=应答，0=非应答）；可缺失的 response 行会被自动排除 |
+| `clinical.csv` | 可选 | 含 `patient_id` + 临床协变量；缺失时临床特征全部 0 填充（会被记入特征覆盖缺口） |
+| `biomarkers.csv` | 可选 | 含 `patient_id` + `tmb`/`pdl1_ic` 等；缺失时标志物特征 0 填充 |
+
+> EGA 原始数据未脱敏前请勿提交到 git；`.gitignore` 已排除 `data/raw/**` 与 `data/external/**`。
+
 ## 数据格式约定（真实数据接入规范）
 
 每个队列在 `data/raw/<id>/` 下建议提供：
