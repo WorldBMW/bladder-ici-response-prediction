@@ -1,0 +1,49 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+
+# ===== 数据（默认不入库；如需入库请改 .gitkeep 策略）=====
+data/raw/**
+data/external/**
+data/interim/**
+!data/**/.gitkeep
+!data/**/DATA_MANIFEST.md
+!data/**/README.md
+
+# 产出（中间产物不入库，最终可复现归档按需提交）
+outputs/**
+!outputs/**/.gitkeep
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# ===== 编辑器 =====
+.vscode/
+.idea/
+*.swp
+
+# ===== 临时缓存与备份（不入库）=====
+_tcheck/
+outputs_backup_before_agefix/
+*.bak
+*.incomplete
+*.lock
+

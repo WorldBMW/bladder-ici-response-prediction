@@ -1,0 +1,4 @@
+cohort,n_patients,n_genes,demo,source,n_responders,response_rate,n_missing_response,clinical_na,biomarkers_na
+IMvigor210,348,31085,False,file:G:\predict\bladder-ici-response-prediction\data\raw\IMvigor210,68,0.2282,50,114,245
+GSE176307,88,58387,False,file:G:\predict\bladder-ici-response-prediction\data\raw\GSE176307,16,0.1839,1,16,1
+GSE328930,66,59428,False,file:G:\predict\bladder-ici-response-prediction\data\raw\GSE328930,33,0.5238,3,0,0

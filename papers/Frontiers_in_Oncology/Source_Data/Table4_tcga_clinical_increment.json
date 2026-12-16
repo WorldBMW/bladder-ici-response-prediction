@@ -1,0 +1,9 @@
+{
+  "model": "clinical + morphology",
+  "c_index_baseline": 0.6576953562103692,
+  "c_index_full": 0.7364067122175973,
+  "c_index_increment": 0.07871135600722812,
+  "LRT_stat": 147.53927753130301,
+  "LRT_df": 25,
+  "LRT_p": 0.0
+}

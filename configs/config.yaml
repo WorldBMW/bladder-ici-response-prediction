@@ -1,0 +1,183 @@
+# ============================================================
+# 膀胱癌免疫治疗应答预测 — 全局配置
+# 说明：所有路径均为相对项目根目录；数据默认不入库，详见 data/DATA_MANIFEST.md
+# ============================================================
+
+project:
+  name: "基于病理影像与多组学融合的膀胱癌免疫治疗应答预测研究"
+  root: "."
+  random_seed: 20260101
+
+paths:
+  data_raw: "data/raw"
+  data_interim: "data/interim"
+  data_processed: "data/processed"
+  data_external: "data/external"
+  outputs: "outputs"
+  out_models: "outputs/models"
+  out_metrics: "outputs/metrics"
+  out_figures: "outputs/figures"
+
+# ---- 运行模式 ----
+# demo=true 时使用 src 内置合成数据（匹配 IMvigor210 数据模式）跑通全流程，
+# 结果仅用于验证管线，不得作为真实结论；切换为 false 后从 data/raw 读取真实数据。
+demo:
+  enabled: false
+  n_patients_train: 298        # 模拟 IMvigor210 可评估应答样本量
+  n_patients_external: 89      # 模拟外部验证队列（如 GSE176307）
+  n_patients_tcga: 200         # 模拟 TCGA-BLCA 影像-转录组配对样本
+  n_genes: 1200
+  response_rate: 0.23          # 应答者比例（CR/PR），贴近 IMvigor210 68/298
+
+# ---- 数据集注册表（与计划书表1–表4对应）----
+datasets:
+  - id: IMvigor210
+    role: train                 # 应答建模主队列（唯一带应答标签的建模层）
+    modality: [rnaseq, clinical, tmb, pdl1, neoantigen, immune_phenotype, os, pfs]
+    source: "R 包 IMvigor210CoreBiologies"
+    restricted: false
+    expected_response: { n: 298, responders: 68 }
+
+  - id: GSE176307
+    role: external_response
+    modality: [rnaseq, response]
+    source: "GEO（processed TPM）"
+    restricted: false
+    note: "保底外部验证集；仅基于 GEO 处理后矩阵，不做 raw 重新比对"
+
+  - id: GSE328930
+    role: external_response
+    modality: [rnaseq, response]
+    source: "GEO（DUTRENEO 前瞻性 II 期新辅助 ICI 试验，公开 counts）"
+    restricted: false
+    note: "66 例 MIBC，含 HOT-ICI/HOT-NAC/COLD-NAC 分组与病理应答；HOT-ICI 亚组为 ICI 特异验证"
+
+  - id: UC_GENOME
+    role: external_survival
+    modality: [rnaseq, treatment_status, os]
+    source: "cBioPortal"
+    restricted: false
+
+  - id: PCD4989g
+    role: external_response
+    modality: [rnaseq, response]
+    source: "EGA EGAS00001004343"
+    restricted: true            # 受限访问：未获批则降级为可选
+
+  - id: IMmotion150
+    role: cross_cancer
+    modality: [rnaseq, response]
+    source: "EGA"
+    restricted: true
+    note: "肾癌，仅跨癌种探索性外推"
+
+  - id: GSE78220
+    role: cross_cancer
+    modality: [rnaseq, response]
+    source: "GEO"
+    restricted: false
+    note: "黑色素瘤，探索性外推"
+
+  - id: TCGA_BLCA
+    role: pathology_prognosis
+    modality: [wsi, rnaseq, methylation, cnv, mutation, os, pfs, clinical]
+    source: "GDC / TCIA / cBioPortal"
+    restricted: false
+    note: "影像分支 + 多组学预后 + 影像-转录组配对关联"
+
+  - id: GSE32894
+    role: external_prognosis
+    modality: [rnaseq, os]
+    source: "GEO"
+    restricted: false
+    note: "转录组程序分独立预后验证（无 WSI）"
+
+  - id: GSE135337
+    role: singlecell_reference
+    modality: [scrna]
+    source: "GEO"
+    restricted: false
+
+  - id: GSE171351
+    role: spatial
+    modality: [visium]
+    source: "GEO"
+    restricted: false
+
+# ---- 应答建模 ----
+response_model:
+  target: "response"              # 1=应答(CR/PR)，0=非应答(SD/PD)
+  positive_class: 1
+  feature_blocks:
+    - clinical                   # 性别/年龄/ECOG/吸烟/转移部位/既往治疗
+    - biomarkers                 # TMB/PD-L1(IC/TC)/新抗原负荷/免疫表型
+    - pathway_scores             # 知识引导通路/程序分（主特征块）
+  # 候选模型；主模型与基线均在此声明
+  model_name: "lightgbm"         # 缺失 lightgbm 时自动回退 hist_gbm
+  candidates: ["logistic", "random_forest", "svm", "lightgbm", "hist_gbm"]
+  class_weight: "balanced"       # 计划书：类别权重，不使用 SMOTE
+  calibration: "isotonic"        # platt | isotonic | none
+  nested_cv:
+    outer_splits: 5
+    inner_splits: 5
+    repeats: 1
+    group_col: "patient_id"      # 按患者划分，同一患者全部样本同一折
+
+# ---- 生存建模 ----
+survival:
+  time_col: "os_months"
+  event_col: "os_event"
+  time_col_pfs: "pfs_months"
+  event_col_pfs: "pfs_event"
+  alpha: 0.05
+
+# ---- 特征工程 ----
+features:
+  ssgsea:
+    # 单样本 ssGSEA：排序后加权积分；基因集来自 src/bladder_ici/features/gene_sets.py
+    normalization: "rank"        # rank | log
+    min_gene_set: 5
+  resistance_program:
+    # 耐药程序分定义（计划书：免疫排除 + 间质-髓系相关程序）
+    include: ["myeloid", "fibroblast_caf", "endothelial", "immune_exclusion"]
+    exclude: ["immune_effector", "apm"]
+    combine: "mean"              # mean 加权：included - excluded 的合成方向
+  morphology:
+    # 影像分支可解释形态学特征（TCGA-BLCA）
+    fields: ["me_01", "me_02", "me_03", "me_04", "me_05", "me_06", "me_07", "me_08", "me_09", "me_10", "me_11", "me_12", "me_13", "me_14", "me_15", "me_16", "me_17", "me_18", "me_19", "me_20", "me_21", "me_22", "me_23", "me_24", "me_25"]
+
+# ---- 病理基础模型 / MIL（信息性配置；权重需另行下载）----
+pathology_foundation:
+  preferred: "UNI2"
+  alternatives: ["Virchow2", "Prov-GigaPath", "CONCH"]
+  mil_baselines: ["CLAM", "ABMIL"]
+  tile_microns: 0.5              # 20x
+  patch_size: 224
+  color_normalization: "macenko"
+
+# ---- 评价 ----
+evaluation:
+  metrics_response: ["auc", "auprc", "accuracy", "f1", "balanced_accuracy"]
+  metrics_survival: ["c_index", "time_dependent_auc"]
+  bootstrap:
+    n_resamples: 1000            # 计划书：Bootstrap 估计置信区间
+    ci_alpha: 0.05
+  multiple_testing: "fdr_bh"     # BH/FDR 校正
+  decision_curve: true
+  calibration_plot: true
+
+# ---- 阴性对照（计划书步骤 5/6）----
+negative_controls:
+  random_gene_set:
+    n_permutations: 1000
+    match_deciles: true          # 按表达均值十分位 + 基因长度匹配
+  spatial_toroidal_shift:
+    n_permutations: 1000
+    within_section: true         # 同一切片内空间置换，不跨切片
+
+# ---- 可视化 ----
+viz:
+  style: "whitegrid"
+  dpi: 300
+  figure_format: "png"
+  font: "Microsoft YaHei"        # 保证中文图注正常显示

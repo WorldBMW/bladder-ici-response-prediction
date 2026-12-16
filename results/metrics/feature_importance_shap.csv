@@ -1,0 +1,42 @@
+feature,mean_abs_shap
+tmb,1.1499952181712365
+prior_bcg_Y,0.639386110275741
+metastasis_sites_LN Only,0.6294359548125711
+checkpoint,0.5482071424507224
+immune_exclusion,0.5181527215429512
+endothelial,0.4827345466419179
+apm,0.44120022098126427
+myeloid,0.43236535463407033
+ecog,0.4194979477854281
+immune_phenotype_inflamed,0.35811613538706566
+metastasis_sites_Liver,0.3501376291764383
+resistance_score,0.23570633098669527
+tcell_inflamed,0.2297222198951013
+smoking_CURRENT,0.19922277611135764
+fibroblast_caf,0.16946766095840302
+proliferation,0.15041646215191373
+immune_effector,0.13832231512652648
+Sample collected pre-platinum_N,0.131682699487899
+smoking_PREVIOUS,0.11759654778546846
+prior_platinum_N,0.10264717421456084
+neoantigen,0.09813358230773367
+pdl1_tc,0.06557963117602145
+metastasis_sites_Visceral,0.05439894623292084
+smoking_NEVER,0.035915236776612916
+immune_phenotype_desert,0.017265776634209723
+prior_platinum_Y,0.011325344647324006
+Sample collected pre-platinum_Y,0.00916966543502274
+immune_phenotype_excluded,0.008035372049579848
+sex_M,0.006513880078729349
+Race_BLACK OR AFRICAN AMERICAN,0.0
+Race_ASIAN,0.0
+sex_F,0.0
+Race_NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER,0.0
+Race_WHITE,0.0
+Race_UNKNOWN,0.0
+Race_OTHER,0.0
+age_1-2 years,0.0
+prior_bcg_N,0.0
+age_more than 2 years,0.0
+age_(less than) 1 year,0.0
+pdl1_ic,0.0

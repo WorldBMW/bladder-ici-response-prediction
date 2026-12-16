@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bladder-ici-response"
+version = "0.1.0"
+description = "膀胱癌免疫治疗应答预测：转录组应答/生存建模 + 病理影像关联 + 单细胞/空间机制锚定（可复现实验流程）"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Research Team" }]
+license = { text = "MIT" }
+keywords = ["bladder cancer", "immunotherapy", "response prediction", "computational pathology", "multi-omics", "single-cell", "spatial transcriptomics"]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "statsmodels>=0.14",
+    "lifelines>=0.27",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "pyyaml>=6.0",
+    "pyarrow>=12.0",
+]
+
+[project.optional-dependencies]
+gbm = ["lightgbm>=4.0", "xgboost>=1.7"]
+bio = ["gseapy>=1.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+bladder-ici-run = "pipelines.run_step2_response_model:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bladder_ici = ["../configs/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"

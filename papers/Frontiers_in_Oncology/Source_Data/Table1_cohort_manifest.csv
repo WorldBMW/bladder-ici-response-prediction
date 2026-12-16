@@ -1,0 +1,12 @@
+dataset_id,role,restricted,source,note
+IMvigor210,train,False,R 包 IMvigor210CoreBiologies,
+GSE176307,external_response,False,GEO（processed TPM）,保底外部验证集；仅基于 GEO 处理后矩阵，不做 raw 重新比对
+GSE328930,external_response,False,GEO（DUTRENEO 前瞻性 II 期新辅助 ICI 试验，公开 counts）,66 例 MIBC，含 HOT-ICI/HOT-NAC/COLD-NAC 分组与病理应答；HOT-ICI 亚组为 ICI 特异验证
+UC_GENOME,external_survival,False,cBioPortal,
+PCD4989g,external_response,True,EGA EGAS00001004343,
+IMmotion150,cross_cancer,True,EGA,肾癌，仅跨癌种探索性外推
+GSE78220,cross_cancer,False,GEO,黑色素瘤，探索性外推
+TCGA_BLCA,pathology_prognosis,False,GDC / TCIA / cBioPortal,影像分支 + 多组学预后 + 影像-转录组配对关联
+GSE32894,external_prognosis,False,GEO,转录组程序分独立预后验证（无 WSI）
+GSE135337,singlecell_reference,False,GEO,
+GSE171351,spatial,False,GEO,
