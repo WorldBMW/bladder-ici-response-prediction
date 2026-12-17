@@ -47,3 +47,8 @@ outputs_backup_before_agefix/
 *.incomplete
 *.lock
 
+# ===== 凭证（绝不入库）=====
+*credentials*.json
+*creds*.json
+.ega*
+

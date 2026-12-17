@@ -16,7 +16,7 @@
 
 **方法：** 以 IMvigor210（atezolizumab 治疗晚期 UC，n=298 可评估，应答率 22.8%）为训练队列，整合 39 维特征（21 项临床 + 7 项生物标志物 + 11 项免疫/耐药通路程序分）构建 LightGBM 应答预测模型；采用患者级嵌套 5×5 交叉验证与 1000 次 Bootstrap 估计 95% CI，并用概率校准、Brier 评分、Hosmer–Lemeshow 检验与决策曲线评估临床可用性。外部验证涵盖 GSE176307（atezolizumab，n=87）、GSE328930 DUTRENEO（前瞻性 II 期 MIBC 新辅助 ICI，n=63）及跨癌种 GSE78220（黑色素瘤 anti-PD-1，n=27）；通过 pyComBat 批次校正与"共有特征模型"对外部泛化偏差进行归因。形态学分支基于 TRACE 数据集集成 GigaPath/CHIEF/TiTAN 三个病理基础模型的 slide-level 嵌入，经患者级聚合与 PCA 取 25 主成分，在 TCGA-BLCA 中评估其对临床模型的预后增量（C-index、似然比检验）。机制层面，利用 GSE135337 单细胞（42,823 细胞/8 例）进行 CELL_MARKERS 注释与表达分位匹配的 500 次置换阴性对照，定位耐药程序的细胞来源；并在 IMvigor210/GSE176307 上以非循环检验直接评估程序分与 ICI 应答的关联，在 GSE171351 空间转录组（4,086 spots/4 例 Visium）上评估屏障-免疫的空间格局（spot 级相关与非循环邻域距离检验）。
 
-**结果：** 全模型在训练集 OOF AUC 为 0.755（95% CI 0.686–0.817），AP 0.509，Brier 0.147、Brier skill 0.168、校准斜率 0.633、ECE 0.066，Hosmer–Lemeshow p=0.040（小样本下存在校准不良）。特征消融显示临床+生物标志物+通路三模态整合优于任一单模态。外部队列中，full 模型因公开队列缺失临床/生物标志物数据而出现 0 填充伪影（GSE176307 AUC 0.462，CI 跨 0.5），但仅使用跨队列共有的 11 个转录组通路特征（无 0 填充）即恢复至 AUC 0.741（CI 0.612–0.857），提示转录组信号具有跨队列泛化潜力；pyComBat 校正后 full 模型 AUC 提升至 0.622。形态学集成特征使 TCGA-BLCA 临床模型 C-index 由 0.658 升至 0.736（Δ=+0.078，LRT p<0.001），且形态学主成分 me_01 与转录组耐药程序分显著相关（Spearman rho=0.248，FDR=2.3×10⁻⁵）。单细胞定位显示耐药程序主要表达于 TME 基质/免疫细胞（内皮程序→内皮细胞 fold=36.6；髓系程序→巨噬细胞 fold=12.3、SPP1+ 巨噬细胞[17] fold=11.6；CAF 程序→CAF fold=10.4），而 CAF 程序在肿瘤上皮细胞中不富集（fold=0.45，p=1.000），证明信号非上皮来源。非循环检验显示 resistance_score（IMvigor210）与 fibroblast_caf（GSE176307）和更低应答概率相关（nominal p<0.05，校正后未达 FDR<0.05）；空间邻域距离检验未检出显著隔离。
+**结果：** 全模型在训练集 OOF AUC 为 0.755（95% CI 0.686–0.817），AP 0.509，Brier 0.147、Brier skill 0.168、校准斜率 0.633、ECE 0.066，Hosmer–Lemeshow p=0.040（小样本下存在校准不良）。特征消融显示临床+生物标志物整合（AUC 0.764）为判别力最强的组合，显著优于临床单模态（ΔAUC +0.135，DeLong p=0.048）；加入通路程序的 full_model（AUC 0.755）未显著提升判别力（DeLong p=0.880），提示通路程序主要提供可解释性与机制信息而非性能增量。外部队列中，full 模型因公开队列缺失临床/生物标志物数据而出现 0 填充伪影（GSE176307 AUC 0.462，CI 跨 0.5），但仅使用跨队列共有的 11 个转录组通路特征（无 0 填充）即恢复至 AUC 0.741（CI 0.612–0.857），提示转录组信号具有跨队列泛化潜力；pyComBat 校正后 full 模型 AUC 提升至 0.622。形态学集成特征使 TCGA-BLCA 临床模型 C-index 由 0.658 升至 0.736（Δ=+0.078，LRT p<0.001），且形态学主成分 me_01 与转录组耐药程序分显著相关（Spearman rho=0.248，FDR=2.3×10⁻⁵）。单细胞定位显示耐药程序主要表达于 TME 基质/免疫细胞（内皮程序→内皮细胞 fold=36.6；髓系程序→巨噬细胞 fold=12.3、SPP1+ 巨噬细胞[17] fold=11.6；CAF 程序→CAF fold=10.4），而 CAF 程序在肿瘤上皮细胞中不富集（fold=0.45，p=1.000），证明信号非上皮来源。非循环检验显示 resistance_score（IMvigor210）与 fibroblast_caf（GSE176307）和更低应答概率相关（nominal p<0.05，校正后未达 FDR<0.05）；空间邻域距离检验未检出显著隔离。
 
 **结论：** 多模态整合模型可稳健预测膀胱癌 ICI 应答，外部泛化偏差主要源于公开队列临床数据缺失而非转录组信号失效；耐药程序主要由基质/免疫细胞表达，且其高分与更低 ICI 应答概率相关，为后续基于完整临床数据大队列的验证与靶点发现提供了方法学与机制基础。
 
@@ -89,7 +89,7 @@
 
 ### 2.7 生存分析
 
-采用 Cox 比例风险回归[13]评估耐药程序分（resistance_score，按队列内中位数二分为高/低组）与总生存的关联，报告 C-index、风险比（HR）与 log-rank p 值。临床增量价值评估通过比较"临床基线模型"与"临床基线+形态学/通路"嵌套模型的 C-index 与 LRT p 值实现。TCGA-BLCA 为非 ICI 治疗队列，其生存结果仅作为转录组预后方向的参考，不用于 ICI 应答结论的外推。
+采用 Cox 比例风险回归[13]评估耐药程序分（resistance_score，按队列内中位数二分为高/低组）与总生存的关联，报告 C-index、风险比（HR）与 log-rank p 值。临床增量价值评估通过比较"临床基线模型"与"临床基线+形态学/通路"嵌套模型的 C-index 与 LRT p 值实现；**临床基线模型的协变量包括年龄、病理分期（stage）与分级（grade）**（三者在 TCGA-BLCA 临床数据中均可用并已纳入基线），以排除形态学增量仅为替代分期/分级信息的可能。TCGA-BLCA 为非 ICI 治疗队列，其生存结果仅作为转录组预后方向的参考，不用于 ICI 应答结论的外推。
 
 ### 2.8 单细胞 RNA 测序分析
 
@@ -144,10 +144,10 @@
 - **clinical_only**（21 特征）：AUC 0.630（CI 0.556–0.707）；
 - **pathway_only**（11 特征）：AUC 0.509（CI 0.434–0.584）。
 
-值得注意的是，通路程序分单独预测应答的能力有限（AUC≈0.51）。为量化各模态的增量价值，我们对各模型在相同 298 例样本上的配对 OOF 预测进行了 DeLong 检验、净重新分类改善（NRI）与综合判别改善（IDI）分析（表 2b，图 3b）。结果显示，性能提升的主驱动来自**生物标志物块**：在临床模型基础上加入生物标志物使 AUC 从 0.630 升至 0.764（ΔAUC +0.135，DeLong p=0.048，IDI +0.129，p<0.001）。然而，在已包含临床与生物标志物的模型基础上再加入通路程序，判别力并无显著改善（full 0.755 vs clinical+biomarkers 0.764，ΔAUC −0.009，DeLong p=0.880，IDI −0.003，p=0.885；连续 NRI 仅 +0.059）；将通路程序加入临床模型（clinical+pathway vs clinical，ΔAUC −0.015，p=0.841）或生物标志物模型（biomarkers+pathway vs biomarkers，ΔAUC +0.031，p=0.670）亦均未达显著。单个生物标志物中，TMB 的预测 AUC 为 0.728，PD-L1 IC 为 0.618，与既往报道一致。上述结果提示：转录组通路程序在本训练队列内提供的互补信息有限，不能显著提升已包含临床与生物标志物模型的判别力；其价值更多体现在机制可解释性与外部共有特征验证（见 3.4），而非训练集内的增量性能。
+值得注意的是，通路程序分单独预测应答的能力有限（AUC≈0.51）。为量化各模态的增量价值，我们对各模型在相同 298 例样本上的配对 OOF 预测进行了 DeLong 检验、净重新分类改善（NRI）与综合判别改善（IDI）分析（表 3，补充图 SF2）。结果显示，性能提升的主驱动来自**生物标志物块**：在临床模型基础上加入生物标志物使 AUC 从 0.630 升至 0.764（ΔAUC +0.135，DeLong p=0.048，IDI +0.129，p<0.001）。然而，在已包含临床与生物标志物的模型基础上再加入通路程序，判别力并无显著改善（full 0.755 vs clinical+biomarkers 0.764，ΔAUC −0.009，DeLong p=0.880，IDI −0.003，p=0.885；连续 NRI 仅 +0.059）；将通路程序加入临床模型（clinical+pathway vs clinical，ΔAUC −0.015，p=0.841）或生物标志物模型（biomarkers+pathway vs biomarkers，ΔAUC +0.031，p=0.670）亦均未达显著。单个生物标志物中，TMB 的预测 AUC 为 0.728，PD-L1 IC 为 0.618，与既往报道一致。上述结果提示：转录组通路程序在本训练队列内提供的互补信息有限，不能显著提升已包含临床与生物标志物模型的判别力；其价值更多体现在机制可解释性与外部共有特征验证（见 3.4），而非训练集内的增量性能。
 
 ![图 2. full_model 在训练集的 OOF ROC 曲线](results/figures/roc_oof.png)
-![图 3. 特征消融：各模态组合的 OOF AUC 比较](results/figures/feature_ablation_oof.png)
+![补充图 SF1. 特征消融：各模态组合的 OOF AUC 比较](results/figures/feature_ablation_oof.png)
 
 **表 2. 特征消融在 IMvigor210 训练集的 OOF 性能**（对应 results/metrics/feature_ablation_oof.csv）
 
@@ -161,9 +161,9 @@
 | clinical+pathway | LightGBM | 32 | 0.615（0.542–0.683） | 0.315 |
 | **full_model** | **LightGBM** | **39** | **0.755（0.686–0.817）** | **0.509** |
 
-![图 3b. 模态增量的统计检验：ΔAUC（DeLong）、连续 NRI 与 IDI](results/figures/delong_nri_idi.png)
+![补充图 SF2. 模态增量的统计检验：ΔAUC（DeLong）、连续 NRI 与 IDI](results/figures/delong_nri_idi.png)
 
-**表 2b. 各模态组合的配对 OOF 增量统计检验（DeLong / NRI / IDI）**（对应 results/metrics/model_comparison_stats.csv；n=298 配对样本，应答率 22.8%；NRI 阈值取患病率 0.228）
+**表 3. 各模态组合的配对 OOF 增量统计检验（DeLong / NRI / IDI）**（对应 results/metrics/model_comparison_stats.csv；n=298 配对样本，应答率 22.8%；NRI 阈值取患病率 0.228）
 
 | 比较（a vs b） | AUC_a | AUC_b | ΔAUC | DeLong p | NRI（连续） | IDI | IDI p |
 |----------------|-------|-------|------|----------|-------------|-----|-------|
@@ -178,11 +178,11 @@
 
 注：ΔAUC = AUC_a − AUC_b；DeLong p<0.05 为判别力差异显著；IDI 为综合判别改善（近似正态检验）。加粗未达显著的关键比较提示通路程序无增量判别力。
 
-**与已发表 ICI 应答预测方法的同队列对比。** 为回应本领域常规要求，在完全相同的 298 例 IMvigor210 可评估样本与相同应答标签上，将本模型与已发表的 ICI 应答预测指标进行配对对比（表 2c，图 3c）。本研究 full_model 的 OOF AUC=0.755，高于所有对比方法：单生物标志物中 TMB 最强（AUC 0.728），PD-L1 IC 为 0.618；转录组层面，TIDE 发表的免疫排斥签名（TIDE-exclusion，ssGSEA；[25]）AUC=0.530，IMvigor210 衍生的 T-effector（Teff）签名（[2]）为 0.495，IMPRES 15 基因对签名（[24]）为 0.501。需说明三点：(1) 所有对比均在相同样本与相同标签上计算，避免样本选择差异；(2) IMPRES 按已发表的 15 基因对规则（基因表达比值的均值）在 log2 标准化表达空间计算，以消除基因长度与文库大小差异对排序的影响；(3) **本研究模型为训练队列上的 OOF 估计，而对比方法为未在该队列训练的固定签名/单指标，二者并非完全对等**——更严格的对比应在具备完整临床特征的外部队列进行，但受限于公开外部队列的特征缺失（见 3.4），目前仅能在 IMvigor210 内部完成此对比。结果提示，单纯转录组排斥/效应信号在本队列中区分应答的能力有限，而整合临床特征与生物标志物后性能显著提升，支持多模态整合的价值。
+**与已发表 ICI 应答预测方法的同队列对比。** 为回应本领域常规要求，在完全相同的 298 例 IMvigor210 可评估样本与相同应答标签上，将本模型与已发表的 ICI 应答预测指标进行配对对比（表 4，图 3）。本研究 full_model 的 OOF AUC=0.755，高于所有对比方法的 AUC：单生物标志物中 TMB 最强（AUC 0.728），PD-L1 IC 为 0.618；转录组层面，TIDE 发表的免疫排斥签名（TIDE-exclusion，ssGSEA；[25]）AUC=0.530，IMvigor210 衍生的 T-effector（Teff）签名（[2]）为 0.495，IMPRES 15 基因对签名（[24]）为 0.501。需如实说明四点：(1) 所有对比均在相同样本与相同标签上计算，避免样本选择差异；(2) IMPRES 按已发表的 15 基因对规则（基因表达比值的均值）在 log2 标准化表达空间计算，以消除基因长度与文库大小差异对排序的影响；图 3 另展示了在线性原始表达空间计算的 IMPRES（AUC 0.434）作为稳健性对照，表 4 仅报告更稳健的 log 空间版本；(3) **在 22.8% 的不平衡应答率下，平均精度（AP）比 AUC 更具信息量，而 TMB 的 AP=0.526 略高于 full_model 的 AP=0.509**——提示 TMB 是本队列中区分应答最强的单一指标，本模型的优势主要体现在 AUC（综合判别力）而非 AP；(4) **本研究模型为训练队列上的 OOF 估计，而对比方法为未在该队列训练的固定签名/单指标，二者并非完全对等**——更严格的对比应在具备完整临床特征的外部队列进行，但受限于公开外部队列的特征缺失（见 3.4），目前仅能在 IMvigor210 内部完成此对比。结合表 3：临床+生物标志物块（AUC 0.764）是训练集内判别力最强的组合，加入通路程序（full_model，AUC 0.755）并未显著提升判别力（DeLong p=0.880），故本文将通路程序明确定位为**可解释性与机制刻画模块**（见 3.12 SHAP：checkpoint、immune_exclusion 进入特征重要性前列），而非性能驱动因素；性能提升主要由临床与生物标志物整合驱动。
 
-![图 3c. 本模型与已发表 ICI 应答预测方法在相同 298 例 IMvigor210 样本上的对比（AUC 与 AP）](results/figures/published_comparison.png)
+![图 3. 本模型与已发表 ICI 应答预测方法在相同 298 例 IMvigor210 样本上的对比（AUC 与 AP）](results/figures/published_comparison.png)
 
-**表 2c. 本模型与已发表 ICI 应答预测方法的同队列对比**（n=298 IMvigor210 可评估样本，配对；AUC/AP 均在相同应答标签上计算）
+**表 4. 本模型与已发表 ICI 应答预测方法的同队列对比**（n=298 IMvigor210 可评估样本，配对；AUC/AP 均在相同应答标签上计算）
 
 | 方法 | 类型 | AUC | AP |
 |------|------|-----|-----|
@@ -199,22 +199,21 @@
 
 full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模型参考 0.176），Brier skill score = 0.168；校准斜率 = 0.633（<1，提示模型过度自信），ECE = 0.066；Hosmer–Lemeshow 检验 χ²=16.19（df=8），p=0.040，提示训练集上存在统计显著的校准不良。斜率 <1 与 HL 检验显著共同表明，在 68 事件 / 39 特征（EPV≈1.7）的小样本下模型存在过拟合，预测概率倾向于过度自信。决策曲线分析（DCA，见补充图）显示在合理的阈值概率区间内模型仍提供正的净获益，但其概率输出在部署前需经外部数据进一步校准（如 Platt 缩放 / 等渗回归）后再评估临床可用性。
 
-![图 4. 训练集概率校准曲线](results/figures/calibration_oof.png)
-![图 5. 校准量化指标汇总](results/figures/calibration_dca_quant.png)
+![补充图 SF3. 训练集概率校准曲线](results/figures/calibration_oof.png)
+![补充图 SF3. 校准量化指标汇总](results/figures/calibration_dca_quant.png)
 
 ### 3.4 外部验证与外部泛化偏差的归因分析
 
 在外部应答验证队列中，full_model 的表现明显弱于训练集：GSE176307 AUC = 0.462（95% CI 0.300–0.632，CI 跨越 0.5），GSE328930 AUC = 0.441（CI 0.309–0.587）。我们进一步对这一泛化偏差进行归因，发现其主因并非转录组信号失效，而是**公开队列缺失临床/生物标志物数据导致的 0 填充伪影**：在 GSE176307 中，full_model 的 39 个特征里有 26 个因该队列未报告相应临床/生物标志物而被以 0 填充，严重扭曲了模型输入。
 
-为剥离这一伪影，我们仅使用训练集与外部队列共有的 11 个转录组通路特征（common-feature 模型，无 0 填充）重新评估：在 GSE176307 中，common-feature 模型 AUC 恢复至 **0.741**（95% CI 0.612–0.857），AUPRC 0.349，显著优于 full_model 的 0.462（图 6、表 3）。采用 pyComBat 批次校正后，full_model AUC 提升至 0.622（CI 0.474–0.760），common-feature+ComBat 同样为 0.741，提示批次校正可部分缓解但无法根本消除 0 填充带来的信息损失。这一归因结果提示：在数据完整的前提下，转录组通路信号具有跨队列泛化潜力；但该结论仅在 GSE176307 中得到支持，GSE328930 上的阴性结果（见下文）说明其稳健性仍需更多统一终点的大队列验证。
+为剥离这一伪影，我们仅使用训练集与外部队列共有的 11 个转录组通路特征（common-feature 模型，无 0 填充）重新评估：在 GSE176307 中，common-feature 模型 AUC 恢复至 **0.741**（95% CI 0.612–0.857），AUPRC 0.349，显著优于 full_model 的 0.462（图 4、表 5）。采用 pyComBat 批次校正后，full_model AUC 提升至 0.622（CI 0.474–0.760），common-feature+ComBat 同样为 0.741，提示批次校正可部分缓解但无法根本消除 0 填充带来的信息损失。这一归因结果提示：在数据完整的前提下，转录组通路信号具有跨队列泛化潜力；但该结论仅在 GSE176307 中得到支持，GSE328930 上的阴性结果（见下文）说明其稳健性仍需更多统一终点的大队列验证。
 
-在 GSE328930（DUTRENEO，数据相对完整）中，full_model AUC = 0.441（CI 0.309–0.587），common-feature AUC = 0.568（CI 0.421–0.713），pathway_only AUC = 0.527，三者均接近随机水平，且 pyComBat 校正后 full_model 仍为 0.410（表 3）。该结果与 GSE176307 不一致，提示"转录组信号泛化"仅在 2 个外部队列中的 1 个得到支持，不能过度声称。需要强调的是，DUTRENEO 的应答定义为新辅助治疗后的病理完全缓解（pCR），而训练集 IMvigor210 采用 RECIST 1.1 评估的 CR/PR，二者应答尺度与治疗背景不可直接比较，且 DUTRENEO 应答率（52.4%）显著高于 IMvigor210（22.8%）。因此 GSE328930 上的接近随机表现既可能反映模型真实泛化局限，也可能源于终点定义与治疗线数差异，须在更大样本、统一终点的队列中进一步验证。
+在 GSE328930（DUTRENEO，数据相对完整）中，full_model AUC = 0.441（CI 0.309–0.587），common-feature AUC = 0.568（CI 0.421–0.713），pathway_only AUC = 0.527，三者均接近随机水平，且 pyComBat 校正后 full_model 仍为 0.410（表 5）。该结果与 GSE176307 不一致，提示"转录组信号泛化"仅在 2 个外部队列中的 1 个得到支持，不能过度声称。需要强调的是，DUTRENEO 的应答定义为新辅助治疗后的病理完全缓解（pCR），而训练集 IMvigor210 采用 RECIST 1.1 评估的 CR/PR，二者应答尺度与治疗背景不可直接比较，且 DUTRENEO 应答率（52.4%）显著高于 IMvigor210（22.8%）。因此 GSE328930 上的接近随机表现既可能反映模型真实泛化局限，也可能源于终点定义与治疗线数差异，须在更大样本、统一终点的队列中进一步验证。
 
-![图 6. 外部验证 ROC：full_model vs common-feature vs ComBat 校正](results/figures/external_combat_roc.png)
-![图 7. 外部验证 AUC 对比柱状图（含 95% CI）](results/figures/external_combat_auc_bars.png)
-![图 8. 外部队列特征覆盖度缺口（0 填充特征数可视化）](results/figures/external_feature_coverage.png)
+![图 4. 外部验证与归因。A：full_model、common-feature 通路模型及 ComBat 校正后在 GSE176307/GSE328930 的 ROC；B：外部队列中 39 个模型特征的覆盖度缺口（真实可用 vs 0 填充）](results/figures/fig4_external_combined.png)
+![补充图 SF4. 外部验证 AUC 对比柱状图（含 95% CI）](results/figures/external_combat_auc_bars.png)
 
-**表 3. 外部验证与归因分析（AUC 及 95% CI）**（对应 results/metrics/external_validation_combat_comparison.csv）
+**表 5. 外部验证与归因分析（AUC 及 95% CI）**（对应 results/metrics/external_validation_combat_comparison.csv）
 
 | 队列 | 策略 | n | 应答者 | AUC（95% CI） | AUPRC |
 |------|------|---|--------|----------------|-------|
@@ -242,8 +241,8 @@ full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模�
 
 三个队列的 C-index 均略高于 0.50（0.53–0.55），提示耐药程序分对总生存具有微弱的判别能力，但**所有关联均未达到统计学显著（p > 0.05）**，且方向在不同队列间并不完全一致——UC_GENOME 与 GSE32894 中高分趋势对应更长生存，而 TCGA-BLCA 中高分趋势对应更短生存，这可能与各队列的治疗背景（ICI 治疗 vs 非 ICI）、样本量与事件数限制有关。因此，本研究不声称耐药程序分是稳定的 OS 预后标志物；生存终点分析仅作为转录组信号的探索性验证，主要结论仍基于应答预测与机制验证。TCGA-BLCA 为非 ICI 队列，其结果不用于 ICI 获益预测的外推。
 
-![图 9. TCGA-BLCA 按耐药程序分高低分层的 Kaplan–Meier 曲线](results/figures/km_tcga_resistance.png)
-![图 10. 各队列耐药程序分分布箱线图](results/figures/resistance_score_cohort_boxplot.png)
+![补充图 SF5. TCGA-BLCA 按耐药程序分高低分层的 Kaplan–Meier 曲线](results/figures/km_tcga_resistance.png)
+![补充图 SF6. 各队列耐药程序分分布箱线图](results/figures/resistance_score_cohort_boxplot.png)
 
 ### 3.7 病理形态学特征对临床模型的预后增量价值
 
@@ -251,9 +250,9 @@ full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模�
 
 在临床基线模型（C-index = 0.658）基础上加入 25 个形态学主成分后，**集成模型 C-index 提升至 0.736（Δ=+0.078），似然比检验 LRT 统计量=147.5（df=25），p<0.001**，表明形态学模态在临床变量之外提供了高度显著的增量预后信息。
 
-![图 11. 各病理基础模型嵌入在 TCGA-BLCA 的最高单变量 C-index（红色虚线为 0.60 达标线，n=380）](outputs/figures/morphology_univariate_cindex.png)
+![图 5. 各病理基础模型嵌入在 TCGA-BLCA 的最高单变量 C-index（红色虚线为 0.60 达标线，n=380）](outputs/figures/morphology_univariate_cindex.png)
 
-**表 4. 病理基础模型嵌入对临床模型的预后增量（TCGA-BLCA，n=380）**（对应 results/metrics/trace_model_survival_comparison.csv、tcga_clinical_increment.json）
+**表 6. 病理基础模型嵌入对临床模型的预后增量（TCGA-BLCA，n=380）**（对应 results/metrics/trace_model_survival_comparison.csv、tcga_clinical_increment.json）
 
 | 模型 | 最高单变量 C-index | 基线 C-index | 加入形态学后 C-index | Δ C-index | LRT p | 达标（≥0.60） |
 |------|---------------------|---------------|------------------------|-----------|-------|---------------|
@@ -266,9 +265,9 @@ full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模�
 
 为验证形态学特征是否捕获了与耐药程序相关的组织学信息，计算 25 个形态学主成分与转录组耐药程序分的 Spearman 相关（TCGA-BLCA，n=382）。结果显示 **me_01 与耐药程序分显著正相关（rho=0.248，FDR=2.3×10⁻⁵）**，且 me_01 在耐药高分/低分组间存在显著差异（高分组中位 0.741 vs 低分组 -0.016，FDR=0.0002）。此外 me_06 呈显著负相关（rho=-0.157，FDR=0.027）。这一跨模态关联表明，病理基础模型提取的形态学主成分确实编码了与转录组耐药程序一致的微环境表型信息，为"形态学—转录组"模态互补提供了生物学依据。
 
-![图 12. 形态学主成分与转录组耐药程序分的 Spearman 相关（绿色为 FDR<0.05，橙色为 FDR<0.10，n=382）](outputs/figures/cross_modal_correlation_bar.png)
+![补充图 SF7. 形态学主成分与转录组耐药程序分的 Spearman 相关（绿色为 FDR<0.05，橙色为 FDR<0.10，n=382）](outputs/figures/cross_modal_correlation_bar.png)
 
-**表 5. 形态学主成分与耐药程序分的跨模态关联（前 5 项）**（对应 results/metrics/cross_modal_correlation.csv、cross_modal_group_diff.csv）
+**补充表 ST1. 形态学主成分与耐药程序分的跨模态关联（前 5 项）**（对应 results/metrics/cross_modal_correlation.csv、cross_modal_group_diff.csv）
 
 | 主成分 | 与耐药分 Spearman rho | FDR | 组间差异 FDR（高 vs 低耐药） |
 |--------|------------------------|-----|------------------------------|
@@ -282,17 +281,15 @@ full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模�
 
 针对"用程序自身定义分组再检验该程序富集"的循环论证质疑，本节采用两个非循环检验从独立角度评估机制相关性。
 
-**(1) 程序分与 ICI 应答的直接关联（非循环检验）。** 在训练队列 IMvigor210（n=298）与外部队列 GSE176307（n=87）上，对每个通路/免疫程序的每样本 ssGSEA 分数做单变量逻辑回归，直接检验其与 ICI 应答的关联（图 22）。结果（完整数值见 results/metrics/mechanism_program_vs_response.csv）：在 nominal p<0.05 水平，**resistance_score 在 IMvigor210 中与应答显著负相关（每升高 1 SD，OR=0.72，p=0.023），fibroblast_caf 在 GSE176307 中与应答显著负相关（OR=0.60，p=0.048）**；immune_exclusion 在两队列中均呈一致负向趋势（IMvigor210 OR=0.78，p=0.076；GSE176307 OR=0.65，p=0.101）；apm 在 GSE176307 呈正向趋势（OR=2.39，p=0.077）。屏障与耐药程序高分对应更低应答概率，方向在两队列间一致，从临床终点层面（而非循环富集）支持其机制相关性。需如实说明：经 BH 多重检验校正后，上述关联均未达 FDR<0.05，表明**单一程序的独立判别力有限**——这正是需要整合临床与生物标志物构建多模态模型的原因，也与 3.2 中通路程序单独建模 AUC≈0.509 的结论相互印证。
+**(1) 程序分与 ICI 应答的直接关联（非循环检验）。** 在训练队列 IMvigor210（n=298）与外部队列 GSE176307（n=87）上，对每个通路/免疫程序的每样本 ssGSEA 分数做单变量逻辑回归，直接检验其与 ICI 应答的关联（图 6）。结果（完整数值见 results/metrics/mechanism_program_vs_response.csv）：在 nominal p<0.05 水平，**resistance_score 在 IMvigor210 中与应答显著负相关（每升高 1 SD，OR=0.72，p=0.023），fibroblast_caf 在 GSE176307 中与应答显著负相关（OR=0.60，p=0.048）**；immune_exclusion 在两队列中均呈一致负向趋势（IMvigor210 OR=0.78，p=0.076；GSE176307 OR=0.65，p=0.101）；apm 在 GSE176307 呈正向趋势（OR=2.39，p=0.077）。屏障与耐药程序高分对应更低应答概率，方向在两队列间一致，从临床终点层面（而非循环富集）支持其机制相关性。需如实说明：经 BH 多重检验校正后，上述关联均未达 FDR<0.05，表明**单一程序的独立判别力有限**——这正是需要整合临床与生物标志物构建多模态模型的原因，也与 3.2 中通路程序单独建模 AUC≈0.509 的结论相互印证。
 
-![图 22. 非循环机制检验：每程序 ssGSEA 分预测 ICI 应答的 AUC（IMvigor210 与 GSE176307；n=298 / n=87）](results/figures/mechanism_program_response_auc.png)
+![图 6. 非循环机制检验：每程序 ssGSEA 分预测 ICI 应答的 AUC（IMvigor210 与 GSE176307；n=298 / n=87）](results/figures/mechanism_program_response_auc.png)
 
-**(2) 单细胞细胞类型定位（GSE135337，42,823 细胞 / 8 例）。** 在单细胞层面定位这些程序的细胞来源。经 CELL_MARKERS 注释后，以表达分位匹配的随机基因集做 500 次置换，检验各程序在细胞类型中的富集（图 13、图 14、表 6）。需先说明该检验的已知局限：endothelial 程序在内皮细胞 fold=36.6、myeloid 在巨噬细胞 fold=12.3 等，部分反映这些基因集本身即细胞类型标记基因，表达分位匹配的阴性对照不能完全消除"基因集天然细胞类型特异"这一结构性偏倚，因此这些高 fold 应理解为**细胞类型表达定位**，而非强独立证据。真正有信息量的是阴性对照：**fibroblast_caf 程序在肿瘤上皮细胞（n=34,387）中 fold=0.45，p=1.000，完全不富集**（图 15），证明模型依赖的屏障信号由基质细胞（CAF）而非肿瘤上皮驱动，从细胞层面确立了信号来源的特异性。
+**(2) 单细胞细胞类型定位（GSE135337，42,823 细胞 / 8 例）。** 在单细胞层面定位这些程序的细胞来源。经 CELL_MARKERS 注释后，以表达分位匹配的随机基因集做 500 次置换，检验各程序在细胞类型中的富集（图 7、图 7、补充表 ST2）。需先说明该检验的已知局限：endothelial 程序在内皮细胞 fold=36.6、myeloid 在巨噬细胞 fold=12.3 等，部分反映这些基因集本身即细胞类型标记基因，表达分位匹配的阴性对照不能完全消除"基因集天然细胞类型特异"这一结构性偏倚，因此这些高 fold 应理解为**细胞类型表达定位**，而非强独立证据。真正有信息量的是阴性对照：**fibroblast_caf 程序在肿瘤上皮细胞（n=34,387）中 fold=0.45，p=1.000，完全不富集**（图 7），证明模型依赖的屏障信号由基质细胞（CAF）而非肿瘤上皮驱动，从细胞层面确立了信号来源的特异性。
 
-![图 13. 单细胞：细胞类型组成（左）与程序富集热图（右）](results/figures/scrna_composition.png)
-![图 14. 耐药程序在各细胞类型的富集（含表达匹配随机基因集零分布）](results/figures/scrna_program_enrichment_heatmap.png)
-![图 15. fibroblast_caf 程序在 CAF vs 肿瘤上皮的富集置换检验零分布](results/figures/scrna_resistance_null_dist.png)
+![图 7. 单细胞层面耐药程序的细胞类型定位。A：8 例膀胱癌样本的细胞类型组成；B：耐药程序在各细胞类型的富集（fold）；C：fibroblast_caf 富集的表达匹配随机基因集置换检验零分布](results/figures/fig6_scrna_combined.png)
 
-**表 6. 单细胞程序的细胞类型定位（fold enrichment，500 次置换；对应 results/metrics/scrna_enrichment_nulltest.csv）**
+**补充表 ST2. 单细胞程序的细胞类型定位（fold enrichment，500 次置换；对应 results/metrics/scrna_enrichment_nulltest.csv）**
 
 | 程序 | 细胞类型 | n 细胞 | fold | p |
 |------|---------|--------|------|---|
@@ -309,18 +306,15 @@ full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模�
 
 在 GSE171351（4,086 spots / 4 例 Visium 切片）中分析屏障与免疫程序的空间关系。需先澄清：既往"按屏障综合分中位数划分 barrier-high/low、再检验屏障程序在 barrier-high 富集"的做法属于循环论证——分组变量即由被检验程序构成，其 p<0.002 不构成机制证据，仅为描述性 sanity check。因此本节改用非循环视角报告空间格局：
 
-- **免疫效应程序在屏障高区不富集（唯一非恒真信号）**：immune_effector 在 barrier-high vs barrier-low 的 Δ=+0.23，p=0.060，未达显著；提示屏障区域并非普遍伴随效应 T 细胞升高（表 7、图 17）。
+- **非循环空间信号不一致，不支持"屏障排斥 T 细胞"的简化叙事**：在 barrier-high vs barrier-low 比较中，三个不参与屏障分组定义（非循环）的免疫相关程序结果方向不一致——immune_effector Δ=+0.231（p=0.060，未达显著），**tcell_inflamed Δ=+0.349（p=0.017，在屏障高区反而更高）**，apm Δ=+0.275（p=0.107）。tcell_inflamed 在屏障高区更高，与"免疫排除"叙事方向相反，说明在 Visium（~55 µm）分辨率下空间格局复杂，不能简化为屏障排斥 T 细胞（补充表 ST3、图 8）。
 - **spot 级屏障-免疫相关为弱正相关**：屏障复合分（fibroblast_caf + endothelial + immune_exclusion）与免疫效应复合分（immune_effector + tcell_inflamed + apm）的 Spearman **rho=0.220**（p=9×10⁻⁴⁶，n=4,086）。在 Visium（~55 µm spot）分辨率下，这更可能反映程序在同一组织区域的共表达，而非空间互斥；"屏障排斥 T 细胞"的空间关系需更高分辨率（如单细胞空间转录组）验证，故不在此作过强推论。
-- **非循环空间邻域检验（阴性结果，透明报告）**：用两套*不同*的程序复合分定义两组独立 spots——barrier-high（屏障分上四分位）与 tcell-high（immune_effector + tcell_inflamed 上四分位），计算每个 barrier-high spot 到最近 tcell-high spot 的中位距离，并与"在每张切片内随机重排 tcell-high 标签"的 1,000 次置换零分布比较。4 张切片合并后，观察中位距离与零分布均值的比值=1.00（p≈1.0），未观察到显著空间隔离（图 23；数值见 results/metrics/mechanism_spatial_neighborhood.csv）。该阴性结果部分源于 Visium 规则网格的固定 spot 间距使最近邻距离近乎常数、检验效能有限，故不能据此排除空间排斥，仅说明在当前分辨率与检验下未检出。
+- **非循环空间邻域检验（阴性结果，透明报告）**：用两套*不同*的程序复合分定义两组独立 spots——barrier-high（屏障分上四分位）与 tcell-high（immune_effector + tcell_inflamed 上四分位），计算每个 barrier-high spot 到最近 tcell-high spot 的中位距离，并与"在每张切片内随机重排 tcell-high 标签"的 1,000 次置换零分布比较。4 张切片合并后，观察中位距离与零分布均值的比值=1.00（p≈1.0），未观察到显著空间隔离（该图已移除主文，因 Visium 规则网格使最近邻距离近乎常数、检验效能有限；数值见 results/metrics/mechanism_spatial_neighborhood.csv，阴性结论记入局限性第 8 条）。
 
 综上，空间数据支持"屏障程序与免疫效应程序非普遍共上调"，但未能在 Visium 分辨率下确证空间排斥；机制相关性主要由 3.9 的"程序分—应答"关联与单细胞基质定位共同支撑。
 
-![图 16. 空间转录组：屏障程序（左）与免疫效应程序（右）的组织分布](results/figures/spatial_barrier_immune_maps.png)
-![图 17. barrier-high vs barrier-low spots 的程序分对比](results/figures/spatial_barrier_vs_immune.png)
-![图 18. 空间 spots 上各程序的相关性热图](results/figures/spatial_program_correlation_heatmap.png)
-![图 23. 非循环空间邻域检验：barrier-high 到最近 tcell-high spot 的中位距离 vs 切片内随机重排零分布（4 张切片 + 合并）](results/figures/mechanism_spatial_neighborhood.png)
+![图 8. 空间转录组层面的屏障-免疫格局。A：屏障程序与免疫效应程序在组织中的分布；B：barrier-high 与 barrier-low spots 的程序分对比；C：各程序在 spots 上的相关性热图](results/figures/fig7_spatial_combined.png)
 
-**表 7. 空间程序在 barrier-high vs barrier-low 的差异（描述性；对应 results/metrics/spatial_barrier_specificity_nulltest.csv、spatial_barrier_immune_summary.json）**
+**补充表 ST3. 空间程序在 barrier-high vs barrier-low 的差异（描述性；对应 results/metrics/spatial_barrier_specificity_nulltest.csv、spatial_barrier_immune_summary.json）**
 
 | 程序 | barrier-high 均值 | barrier-low 均值 | Δ（高-低） | p |
 |------|--------------------|--------------------|------------|---|
@@ -335,7 +329,7 @@ full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模�
 
 ### 3.11 亚组分析
 
-在训练集 OOF 预测上，按免疫表型、TMB、既往 BCG 史与性别进行亚组分析（图 19、表 8）：
+在训练集 OOF 预测上，按免疫表型、TMB、既往 BCG 史与性别进行亚组分析（补充图 SF8、补充表 ST4）：
 - **免疫表型**：在免疫表型已知的 244 例中（298 例中有 54 例免疫表型缺失，未纳入该亚组），excluded 型（n=113）AUC = **0.824** 最高，inflamed 型（n=62）AUC = 0.756，desert 型（n=69）AUC = 0.575——模型对免疫排除型微环境的预测效能最优，与屏障程序的机制发现一致；
 - **TMB**：TMB<8（n=178）AUC = 0.730 vs TMB≥8（n=120）AUC = 0.672；
 - **既往 BCG**：无 BCG 史（n=231）AUC = 0.778 vs 有 BCG 史（n=67）AUC = 0.676；
@@ -343,9 +337,9 @@ full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模�
 
 亚组间 AUC 的差异可能反映不同生物学亚群中预测信号的强度差异，也受各亚组样本量与事件数影响，需在更大外部队列中验证。
 
-![图 19. 亚组分析 AUC 森林图](results/figures/subgroup_auc_forest.png)
+![补充图 SF8. 亚组分析 AUC 森林图](results/figures/subgroup_auc_forest.png)
 
-**表 8. 训练集 OOF 亚组分析**（对应 results/metrics/subgroup_all_extended.csv）
+**补充表 ST4. 训练集 OOF 亚组分析**（对应 results/metrics/subgroup_all_extended.csv）
 
 | 亚组 | n | 应答者 | OOF AUC | AUPRC |
 |------|---|--------|---------|-------|
@@ -361,12 +355,12 @@ full_model 的 OOF 概率经校准后，Brier 评分 = 0.147（低于常数模�
 
 ### 3.12 特征可解释性（SHAP）
 
-SHAP 分析显示，full_model 中最重要的 5 个特征依次为：**tmb**（mean|SHAP|=1.531）、**checkpoint**（0.844）、**prior_bcg_Y**（0.836）、**immune_exclusion**（0.724）、**ecog**（0.716）（图 20、表 9）。TMB 是最强的应答预测因子，checkpoint 通路程序与既往 BCG 史紧随其后；immune_exclusion 进入 TOP5，且 endothelial、myeloid、apm 等耐药/免疫相关通路程序亦占据重要位置（表 9），说明微环境免疫排除与耐药信号在模型决策中发挥了重要作用，从可解释性层面呼应了单细胞与空间机制发现。
+SHAP 分析显示，full_model 中最重要的 5 个特征依次为：**tmb**（mean|SHAP|=1.531）、**checkpoint**（0.844）、**prior_bcg_Y**（0.836）、**immune_exclusion**（0.724）、**ecog**（0.716）（补充图 SF9、表 7）。TMB 是最强的应答预测因子，checkpoint 通路程序与既往 BCG 史紧随其后；immune_exclusion 进入 TOP5，且 endothelial、myeloid、apm 等耐药/免疫相关通路程序亦占据重要位置（表 7），说明微环境免疫排除与耐药信号在模型决策中发挥了重要作用，从可解释性层面呼应了单细胞与空间机制发现。
 
-![图 20. SHAP 特征重要性蜂群图](results/figures/shap_beeswarm.png)
-![图 21. SHAP 平均绝对重要性条形图](results/figures/feature_importance_bar.png)
+![补充图 SF9. SHAP 特征重要性蜂群图](results/figures/shap_beeswarm.png)
+![补充图 SF9. SHAP 平均绝对重要性条形图](results/figures/feature_importance_bar.png)
 
-**表 9. SHAP TOP 特征重要性**（对应 results/metrics/feature_importance_shap.csv）
+**表 7. SHAP TOP 特征重要性**（对应 results/metrics/feature_importance_shap.csv）
 
 | 排名 | 特征 | 类别 | mean(\|SHAP\|) |
 |------|------|------|----------------|
@@ -387,11 +381,11 @@ SHAP 分析显示，full_model 中最重要的 5 个特征依次为：**tmb**（
 
 ### 4.1 主要发现
 
-本研究构建了一个整合临床、生物标志物、转录组耐药程序与 H&E 全切片形态学的多模态框架，用于预测膀胱癌 ICI 应答，并通过单细胞与空间转录组对耐药信号进行了机制层面的验证。核心发现可归纳为三点：第一，多模态整合在训练集上取得稳健性能（OOF AUC 0.755），但小样本下概率校准存在不足（HL p=0.040，校准斜率 0.633）；配对 DeLong/NRI/IDI 分析进一步表明，训练集内的性能提升主要由生物标志物块驱动（clinical+biomarkers vs clinical：ΔAUC +0.135，DeLong p=0.048，IDI +0.129，p<0.001），而在已包含临床与生物标志物的基础上加入通路程序并未显著改善判别力（full vs clinical+biomarkers：ΔAUC −0.009，DeLong p=0.880，IDI −0.003），提示转录组通路程序在训练集内提供的增量信息有限；第二，也是本研究最重要的方法学贡献——我们系统量化了外部队列数据完整度对模型评估的影响，证明外部 full_model 泛化偏弱（GSE176307 AUC 0.462）的主因是公开队列缺失 26/39 个临床/生物标志物特征导致的 0 填充伪影，而非转录组信号失效——仅使用跨队列共有转录组特征即恢复至 AUC 0.741；第三，耐药程序在细胞与空间层面被证实由 CAF、内皮细胞与髓系细胞（尤其 SPP1+ 巨噬细胞）特异性驱动，并在组织中形成屏障-免疫共定位的空间 niche，为模型预测提供了机制支撑。
+本研究构建了一个整合临床、生物标志物、转录组耐药程序与 H&E 全切片形态学的多模态框架，用于预测膀胱癌 ICI 应答，并通过单细胞与空间转录组对耐药信号进行了机制层面的验证。核心发现可归纳为三点：第一，多模态整合在训练集上取得稳健性能（OOF AUC 0.755），但小样本下概率校准存在不足（HL p=0.040，校准斜率 0.633）；配对 DeLong/NRI/IDI 分析进一步表明，训练集内的性能提升主要由生物标志物块驱动（clinical+biomarkers vs clinical：ΔAUC +0.135，DeLong p=0.048，IDI +0.129，p<0.001），而在已包含临床与生物标志物的基础上加入通路程序并未显著改善判别力（full vs clinical+biomarkers：ΔAUC −0.009，DeLong p=0.880，IDI −0.003），提示转录组通路程序在训练集内提供的增量信息有限；第二，也是本研究最重要的方法学贡献——我们系统量化了外部队列数据完整度对模型评估的影响，证明外部 full_model 泛化偏弱（GSE176307 AUC 0.462）的主因是公开队列缺失 26/39 个临床/生物标志物特征导致的 0 填充伪影，而非转录组信号失效——仅使用跨队列共有转录组特征即恢复至 AUC 0.741；第三，在机制层面，耐药程序在单细胞层面被定位为由 CAF、内皮细胞与髓系细胞（尤其 SPP1+ 巨噬细胞）特异性表达（fibroblast_caf 在 34,387 个肿瘤上皮细胞中不富集，fold=0.45），且其高分在两个 ICI 队列中均与更低应答概率相关（resistance_score：IMvigor210 OR=0.72；fibroblast_caf：GSE176307 OR=0.60，nominal p<0.05）；空间层面，屏障-免疫在 Visium 分辨率下仅呈弱正相关、邻域距离检验为阴性，未能确证空间排斥，故空间结论应视为方向性提示而非确证（详见 3.9–3.10 与局限性第 8 条）。
 
 ### 4.2 与既往工作的比较
 
-既往 UC ICI 应答预测研究多依赖单一队列的转录组特征。IMvigor210 队列本身已被多项研究用于构建预测模型，部分报告了较高的内部交叉验证 AUC，但外部验证普遍不足。本研究的区别在于：(1) 不仅报告外部 AUC，更对外部泛化偏差进行了归因，明确区分了"模型信号失效"与"数据缺失伪影"两种情形，这在同类研究中较为少见；(2) 将病理形态学（基于病理基础模型嵌入）纳入多模态框架，并量化其对临床模型的显著增量（C-index Δ=+0.078，LRT p<0.001）；(3) 罕见地在同一研究中完成了"预测模型 → 单细胞细胞特异性 → 空间屏障富集"的全链条机制验证，并设置了表达匹配的随机基因集阴性对照，避免了通路富集分析中的假阳性。
+既往 UC ICI 应答预测研究多依赖单一队列的转录组特征。IMvigor210 队列本身已被多项研究用于构建预测模型，部分报告了较高的内部交叉验证 AUC，但外部验证普遍不足。本研究的区别在于：(1) 不仅报告外部 AUC，更对外部泛化偏差进行了归因，明确区分了"模型信号失效"与"数据缺失伪影"两种情形，这在同类研究中较为少见；(2) 将病理形态学（基于病理基础模型嵌入）纳入多模态框架，并量化其对临床模型的显著增量（C-index Δ=+0.078，LRT p<0.001）；(3) 在方法上采用非循环检验（程序分—应答直接关联、单细胞基质细胞定位）替代"用程序自身定义分组再检验该程序富集"的循环论证，并如实报告了空间邻域距离检验的阴性结果与经 BH 校正后未达显著的关联，避免了通路富集分析中的假阳性与过度宣称。
 
 在机制层面，本研究支持并细化了"免疫排除型"UC 耐药的概念[18]。既往研究报道了 CAF 与内皮细胞在 UC 免疫排斥中的作用，但较少将其以可计算的通路程序形式纳入预测模型并在单细胞/空间分辨率验证。我们发现 myeloid 程序在 SPP1+ 巨噬细胞中高度富集（fold=11.6），与近期报道的 SPP1+ 巨噬细胞作为免疫排斥关键介导者的结论一致，提示其可作为潜在治疗靶点。
 
@@ -425,7 +419,7 @@ SHAP 分析显示 checkpoint 与 immune_exclusion 通路程序进入特征重要
 
 ## 5. 结论
 
-本研究整合临床、生物标志物、转录组耐药程序与 H&E 形态学特征，构建了膀胱癌 ICI 应答的多模态预测模型，并在单细胞与空间转录组层面完成了耐药信号的机制层面验证。模型在训练集上表现稳健（OOF AUC 0.755），病理形态学模态提供了显著的临床增量价值（C-index Δ=+0.078）。最重要的是，我们通过归因分析证明，外部 full 模型泛化偏弱的主因是公开队列临床数据缺失导致的 0 填充伪影，而非转录组信号失效——仅使用跨队列共有转录组特征即恢复至 AUC 0.741。单细胞与空间证据表明，耐药程序由 CAF、内皮细胞与 SPP1+ 巨噬细胞特异性驱动并形成空间免疫屏障。本研究为膀胱癌 ICI 精准人群筛选提供了方法学框架与机制基础，未来需在具备完整临床数据的大队列中进一步验证。
+本研究整合临床、生物标志物、转录组耐药程序与 H&E 形态学特征，构建了膀胱癌 ICI 应答的多模态预测模型，并在单细胞与空间转录组层面完成了耐药信号的机制层面验证。模型在训练集上表现稳健（OOF AUC 0.755），病理形态学模态提供了显著的临床增量价值（C-index Δ=+0.078）。最重要的是，我们通过归因分析证明，外部 full 模型泛化偏弱的主因是公开队列临床数据缺失导致的 0 填充伪影，而非转录组信号失效——仅使用跨队列共有转录组特征即恢复至 AUC 0.741。单细胞证据表明，耐药程序主要由 CAF、内皮细胞与 SPP1+ 巨噬细胞表达而非肿瘤上皮，且其高分与更低 ICI 应答概率相关；空间层面在 Visium 分辨率下未确证空间排斥，结论需在更高分辨率（如单细胞空间转录组）下进一步验证。本研究为膀胱癌 ICI 精准人群筛选提供了方法学框架与机制基础，未来需在具备完整临床数据的大队列中进一步验证。
 
 ---
 
@@ -476,3 +470,26 @@ SHAP 分析显示 checkpoint 与 immune_exclusion 通路程序进入特征重要
 25. Jiang P, Gu S, Pan D, et al. Signatures of T cell dysfunction and exclusion predict cancer immunotherapy response. Nat Med. 2018;24(10):1550-1558.
 26. DeLong ER, DeLong DM, Clarke-Pearson DL. Comparing the areas under two or more correlated receiver operating characteristic curves: a nonparametric approach. Biometrics. 1988;44(3):837-845.
 27. Pencina MJ, D'Agostino RB Sr, D'Agostino RB Jr, Vasan RS. Evaluating the added predictive ability of a new marker: from area under the ROC curve to reclassification and beyond. Stat Med. 2008;27(2):157-172.
+
+## 补充材料（Supplementary Material）
+
+以下图表因主文篇幅限制移入补充材料：
+
+**补充图**
+- SF1 特征消融：各模态组合的 OOF AUC 比较（feature_ablation_oof.png）
+- SF2 模态增量的统计检验：ΔAUC（DeLong）、连续 NRI 与 IDI（delong_nri_idi.png）
+- SF3 训练集概率校准曲线（A）与校准/DCA 量化指标（B）（sf3_calibration_combined.png）
+- SF4 外部验证 AUC 对比柱状图（含 95% CI）（external_combat_auc_bars.png）
+- SF5 TCGA-BLCA 按耐药程序分高低分层的 Kaplan–Meier 曲线（km_tcga_resistance.png）
+- SF6 各队列耐药程序分分布箱线图（resistance_score_cohort_boxplot.png）
+- SF7 形态学主成分与转录组耐药程序分的 Spearman 相关（cross_modal_correlation_bar.png）
+- SF8 亚组分析 AUC 森林图（subgroup_auc_forest.png）
+- SF9 SHAP 特征重要性蜂群图（A）与平均绝对重要性条形图（B）（sf9_shap_combined.png）
+
+**补充表**
+- ST1 形态学主成分与耐药程序分的跨模态关联（前 5 项）（cross_modal_correlation.csv）
+- ST2 单细胞程序的细胞类型定位（fold enrichment，500 次置换）（scrna_enrichment_nulltest.csv）
+- ST3 空间程序在 barrier-high vs barrier-low 的差异（描述性）（spatial_barrier_specificity_nulltest.csv）
+- ST4 训练集 OOF 亚组分析（subgroup_all_extended.csv）
+
+所有补充图与补充表的源文件位于 results/figures/ 与 results/metrics/，投稿时将打包为独立补充材料文件。
