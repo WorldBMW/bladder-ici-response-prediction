@@ -21,9 +21,11 @@ env/
 data/raw/**
 data/external/**
 data/interim/**
+data/processed/**
 !data/**/.gitkeep
 !data/**/DATA_MANIFEST.md
 !data/**/README.md
+# data/processed 下的 h5ad 缓存可达 1.3GB（>GitHub 100MB 上限），绝不入库
 
 # 产出（中间产物不入库，最终可复现归档按需提交）
 outputs/**
@@ -46,6 +48,8 @@ outputs_backup_before_agefix/
 *.bak
 *.incomplete
 *.lock
+# scripts/ 下 _ 前缀的一次性诊断/探测脚本（本地草稿，不入库）
+scripts/_*.py
 
 # ===== 凭证（绝不入库）=====
 *credentials*.json
