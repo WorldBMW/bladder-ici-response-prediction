@@ -311,6 +311,16 @@ CELL['n / 应答'] = 'n / responders'
 CELL['批次设置'] = 'Batch setting'
 CELL['不校正'] = 'No correction'
 
+PARA['注：判别力为在训练队列全部样本上拟合、原样迁移至测试队列所得的 AUC，未在训练队列内做交叉验证；95% CI 为 1,000 次病人级分层 Bootstrap 的 2.5–97.5 百分位。特征为两队列共有的 11 个 ssGSEA 通路程序，不产生 0 填充；三种批次设置分别为不做校正、ComBat（cov=None）与 ComBat（cov=response），后者把测试队列的结局标签带入特征变换，只作乐观上界，不参与结论。（b）中 18 个区间全部包含 0.5，其中 GSE328930 → GSE176307（ComBat cov=None）的下界恰为 0.500。（a）中 GSE78220 为黑色素瘤队列，仅用于跨癌种对照。（a）与主文表 4 为同一组数值，正文表 4 另设“读法”列区分主分析与乐观上界；（b）仅在本表给出。'] = (
+    'Note: discrimination is the AUC obtained by fitting on all samples of the training cohort and transporting the model unchanged to '
+    'the test cohort, with no cross-validation inside the training cohort; 95% CIs are 2.5–97.5 percentiles of 1,000 patient-level '
+    'stratified bootstrap resamples. Features are the 11 ssGSEA pathway programs shared by the two cohorts, so no zero filling occurs. '
+    'The three batch settings are no correction, ComBat (cov=None) and ComBat (cov=response); the last brings test-cohort outcome labels '
+    'into the feature transform and serves only as an optimistic upper bound that does not enter any conclusion. All 18 intervals in (b) '
+    'include 0.5, and the lower bound for GSE328930 → GSE176307 under ComBat (cov=None) is exactly 0.500. In (a), GSE78220 is a melanoma '
+    'cohort used only as a cross-cancer control. Panel (a) repeats the values of Table 4 in the main text, where an additional reading '
+    'column marks the main analysis versus the optimistic upper bound; panel (b) is given only here.')
+
 doc = Document(SRC)
 
 
