@@ -63,3 +63,5 @@ scripts/_*.py
 papers/_*.txt
 papers/*.backup_*.docx
 papers/release/*.zip
+papers/_backup*
+
