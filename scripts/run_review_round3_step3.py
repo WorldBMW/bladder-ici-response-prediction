@@ -116,9 +116,19 @@ r_res = exp.run(X2, y39, ids39)
 
 m1 = binary_metrics(r_base.oof["y"], r_base.oof["prob"])
 m2 = binary_metrics(r_res.oof["y"], r_res.oof["prob"])
-cmp = compare_models(r_base.oof["y"].values, r_res.oof["prob"].values, r_base.oof["prob"].values,
+
+
+def _align(r):
+    o = r.oof.copy()
+    o["patient_id"] = o["patient_id"].astype(str)
+    return o.drop_duplicates("patient_id").set_index("patient_id").sort_index()
+
+
+ob, orr = _align(r_base), _align(r_res)
+idx = ob.index.intersection(orr.index)
+cmp = compare_models(ob.loc[idx, "y"].values, orr.loc[idx, "prob"].values, ob.loc[idx, "prob"].values,
                      n_resamples=2000, alpha=0.10)
-cmp95 = compare_models(r_base.oof["y"].values, r_res.oof["prob"].values, r_base.oof["prob"].values,
+cmp95 = compare_models(ob.loc[idx, "y"].values, orr.loc[idx, "prob"].values, ob.loc[idx, "prob"].values,
                        n_resamples=2000, alpha=0.05)
 resid_only = ResponseExperiment(cfg, model_name="logistic").run(
     pd.DataFrame(R_aligned.values, columns=["res_" + c for c in res_cols]), y39, ids39)

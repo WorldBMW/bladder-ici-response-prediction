@@ -1,0 +1,22 @@
+[
+  {
+    "person_or_org": { "type": "personal", "family_name": "Bai", "given_name": "Mingwei" },
+    "affiliations": [{ "name": "Jimei Technology Group Co., Ltd., Shenyang, China" }]
+  },
+  {
+    "person_or_org": { "type": "personal", "family_name": "Gu", "given_name": "Zhengmin" },
+    "affiliations": [{ "name": "Medical Records Management Center, The First Affiliated Hospital of China Medical University, Shenyang, China" }]
+  },
+  {
+    "person_or_org": { "type": "personal", "family_name": "Zhang", "given_name": "Ye" },
+    "affiliations": [{ "name": "Medical Records Management Center, The First Affiliated Hospital of China Medical University, Shenyang, China" }]
+  },
+  {
+    "person_or_org": { "type": "personal", "family_name": "Ni", "given_name": "Zhiping" },
+    "affiliations": [{ "name": "Jimei Technology Group Co., Ltd., Shenyang, China" }]
+  },
+  {
+    "person_or_org": { "type": "personal", "family_name": "Guo", "given_name": "Lang" },
+    "affiliations": [{ "name": "School of Pharmacy, Shenyang Medical College, Shenyang, China" }]
+  }
+]

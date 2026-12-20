@@ -58,3 +58,8 @@ scripts/_*.py
 *creds*.json
 .ega*
 
+
+# ===== 2026-12-20 投稿期临时文件（不入库）=====
+papers/_*.txt
+papers/*.backup_*.docx
+papers/release/*.zip
