@@ -65,3 +65,5 @@ papers/*.backup_*.docx
 papers/release/*.zip
 papers/_backup*
 
+
+_tmp/
