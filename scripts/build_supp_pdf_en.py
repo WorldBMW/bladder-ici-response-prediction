@@ -163,7 +163,7 @@ def make_story(page_map):
     s.append(P('Supplementary Tables S1-S18', st_sub))
     s.append(Spacer(1, 3 * mm))
     s.append(P('This file collects all supplementary tables cited in the main text (23 tables: S1-S18, '
-               'with S15 in five panels a-e and S18 in two panels a and b). Numbering follows the manuscript; '
+               'with S10 in five panels a-e and S11 in two panels a and b). Numbering follows the manuscript; '
                'source data for each table are in results/metrics/.', st_meta))
     s.append(Paragraph('', st_sub))
     s.append(Paragraph('Contents', st_h2))

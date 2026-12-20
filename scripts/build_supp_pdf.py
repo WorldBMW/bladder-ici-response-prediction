@@ -159,7 +159,7 @@ def make_story(page_map):
     s.append(P('Bulk 耐药程序分反映组织构成与被稀释的肿瘤细胞程序，而非可跨队列迁移的 ICI 判别信息：膀胱癌应答预测的边界与解释', st_sub))
     s.append(P('Supplementary Tables S1–S18', st_sub))
     s.append(Spacer(1, 3 * mm))
-    s.append(P('本文件收录主文引用的全部补充表，共 23 张（S1–S18，其中 S15 含 a–e 五个分表，S18 含 a、b 两个分表），编号与主文一致；'
+    s.append(P('本文件收录主文引用的全部补充表，共 23 张（S1–S18，其中 S10 含 a–e 五个分表，S11 含 a、b 两个分表），编号与主文一致；'
                '各表源数据位于 results/metrics/。', st_meta))
     s.append(Paragraph('', st_sub))
     s.append(Paragraph('目录', st_h2))
