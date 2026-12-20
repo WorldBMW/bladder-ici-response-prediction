@@ -1,0 +1,106 @@
+条数 34
+
+[1] 1. Sharma P, Hu-Lieskovan S, Wargo JA, et al. Primary, adaptive, and acquired resistance to cancer immunotherapy. Cell. 
+   Crossref: 2017 | Cell | Primary, Adaptive, and Acquired Resistance to Cancer Immunotherapy | vol 168 | p 707-723 | journal-article
+
+[2] 2. Chen DS, Mellman I. Elements of cancer immunity and the cancer–immune set point. Nature. (2017) 541:321–330. doi: 10.
+   Crossref: 2017 | Nature | Elements of cancer immunity and the cancer–immune set point | vol 541 | p 321-330 | journal-article
+
+[3] 3. Mariathasan S, Turley SJ, Nickles D, et al. TGFβ attenuates tumour response to PD-L1 blockade by contributing to excl
+   Crossref: 2018 | Nature | TGFβ attenuates tumour response to PD-L1 blockade by contributing to e | vol 554 | p 544-548 | journal-article
+
+[4] 4. Wu Y, Li G, Jiang L, et al. A recurrent cancer-associated fibroblast/TGF-β/endothelial barrier direction is associate
+   Crossref: 2026 | PLOS One | A recurrent cancer-associated fibroblast/TGF-beta/endothelial barrier  | vol 21 | p e0358043 | journal-article
+
+[5] 5. Barbie DA, Tamayo P, Boehm JS, et al. Systematic RNA interference reveals that oncogenic KRAS-driven cancers require 
+   Crossref: 2009 | Nature | Systematic RNA interference reveals that oncogenic KRAS-driven cancers | vol 462 | p 108-112 | journal-article
+
+[6] 6. Hänzelmann S, Castelo R, Guinney J. GSVA: gene set variation analysis for microarray and RNA-seq data. BMC Bioinforma
+   Crossref: 2013 | BMC Bioinformatics | GSVA: gene set variation analysis for microarray and RNA-Seq data | vol 14 | p None | journal-article
+
+[7] 7. Subramanian A, Tamayo P, Mootha VK, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting 
+   Crossref: 2005 | Proceedings of the National Academy of Sciences | Gene set enrichment analysis: A knowledge-based approach for interpret | vol 102 | p 15545-15550 | journal-article
+
+[8] 8. Rosenberg JE, Hoffman-Censits J, Powles T, et al. Atezolizumab in patients with locally advanced and metastatic uroth
+   Crossref: 2016 | The Lancet | Atezolizumab in patients with locally advanced and metastatic urotheli | vol 387 | p 1909-1920 | journal-article
+
+[9] 9. Ke G, Meng Q, Finley T, et al. LightGBM: a highly efficient gradient boosting decision tree. In: Advances in Neural I
+   候选: 2020 | CRAN: Contributed Packages | lightgbm: Light Gradient Boosting Machine | vol None | p None
+   候选: 2023 | Natural Resources Research | A Novel Scheme for Mapping of MVT-Type Pb–Zn Prospectivity:  | vol 32 | p 2417-2438
+
+[10] 10. Pedregosa F, Varoquaux G, Gramfort A, et al. Scikit-learn: machine learning in Python. J Mach Learn Res. (2011) 12:2
+   候选: 2014 | Frontiers in Neuroinformatics | Machine learning for neuroimaging with scikit-learn | vol 8 | p None
+   候选: 2019 | Hands-on Scikit-Learn for Machine Learni | Introduction to Scikit-Learn | vol None | p 1-35
+
+[11] 11. Johnson WE, Li C, Rabinovic A. Adjusting batch effects in microarray expression data using empirical Bayes methods. 
+   Crossref: 2006 | Biostatistics | Adjusting batch effects in microarray expression data using empirical  | vol 8 | p 118-127 | journal-article
+
+[12] 12. Thakur S, Kachole S, Bakas S. TRACE: tissue and report atlas of computational embeddings. Mach Learn Biomed Imaging.
+   Crossref: 2026 | Machine Learning for Biomedical Imaging | TRACE: Tissue and Report Atlas of Computational Embeddings | vol 2026 | p 792-812 | journal-article
+
+[13] 13. Xu H, Usuyama N, Bagga J, et al. A whole-slide foundation model for digital pathology from real-world data. Nature. 
+   Crossref: 2024 | Nature | A whole-slide foundation model for digital pathology from real-world d | vol 630 | p 181-188 | journal-article
+
+[14] 14. Wang X, Zhao J, Marostica E, et al. A pathology foundation model for cancer diagnosis and prognosis prediction. Natu
+   Crossref: 2024 | Nature | A pathology foundation model for cancer diagnosis and prognosis predic | vol 634 | p 970-978 | journal-article
+
+[15] 15. Ding T, Wagner SJ, Song AH, et al. A multimodal whole-slide foundation model for pathology. Nat Med. (2025) 31:3749–
+   Crossref: 2025 | Nature Medicine | A multimodal whole-slide foundation model for pathology | vol 31 | p 3749-3761 | journal-article
+
+[16] 16. Campanella G, Chen S, Singh M, et al. A clinical benchmark of public self-supervised pathology foundation models. Na
+   Crossref: 2025 | Nature Communications | A clinical benchmark of public self-supervised pathology foundation mo | vol 16 | p None | journal-article
+
+[17] 17. Cancer Genome Atlas Research Network. Comprehensive molecular characterization of urothelial bladder carcinoma. Natu
+   Crossref: 2014 | Nature | Comprehensive molecular characterization of urothelial bladder carcino | vol 507 | p 315-322 | journal-article
+
+[18] 18. Sjödahl G, Lauss M, Lövgren K, et al. A molecular taxonomy for urothelial carcinoma. Clin Cancer Res. (2012) 18:3377
+   Crossref: 2012 | Clinical Cancer Research | A Molecular Taxonomy for Urothelial Carcinoma | vol 18 | p 3377-3386 | journal-article
+
+[19] 19. Davidson-Pilon C, Kalderstam J, et al. lifelines: survival analysis in Python. J Open Source Softw. (2021) 6:2978. d
+   Crossref: 2021 | Journal of Open Source Software | Coral: a parallel spectral solver for fluid dynamics and partial diffe | vol 6 | p 2978 | journal-article
+
+[20] 20. Lai H, Cheng X, Liu Q, et al. Single-cell RNA sequencing reveals the epithelial cell heterogeneity and invasive subp
+   Crossref: 2021 | International Journal of Cancer | Single‐cell
+                    <scp>RNA</scp>
+                    seq | vol 149 | p 2099-2115 | journal-article
+
+[21] 21. Wolf FA, Angerer P, Theis FJ. SCANPY: large-scale single-cell gene expression data analysis. Genome Biol. (2018) 19:
+   Crossref: 2018 | Genome Biology | SCANPY: large-scale single-cell gene expression data analysis | vol 19 | p None | journal-article
+
+[22] 22. Gouin KH, Ing N, Plummer JT, et al. An N-Cadherin 2 expressing epithelial cell subpopulation predicts response to su
+   Crossref: 2021 | Nature Communications | An N-Cadherin 2 expressing epithelial cell subpopulation predicts resp | vol 12 | p None | journal-article
+
+[23] 23. Lundberg SM, Lee SI. A unified approach to interpreting model predictions. In: Advances in Neural Information Proces
+
+[24] 24. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing
+   Crossref: 1995 | Journal of the Royal Statistical Society Series B: Statistical Methodology | Controlling the False Discovery Rate: A Practical and Powerful Approac | vol 57 | p 289-300 | journal-article
+
+[25] 25. DeLong ER, DeLong DM, Clarke-Pearson DL. Comparing the areas under two or more correlated receiver operating charact
+   Crossref: 1988 | Biometrics | Comparing the Areas under Two or More Correlated Receiver Operating Ch | vol 44 | p 837 | journal-article
+
+[26] 26. Pencina MJ, D'Agostino RB Sr, D'Agostino RB Jr, Vasan RS. Evaluating the added predictive ability of a new marker: f
+   Crossref: 2007 | Statistics in Medicine | Evaluating the added predictive ability of a new marker: From area und | vol 27 | p 157-172 | journal-article
+
+[27] 27. Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction mode
+   Crossref: 2024 | BMJ | TRIPOD+AI statement: updated guidance for reporting clinical predictio | vol 385 | p e078378 | journal-article
+
+[28] 28. Damrauer JS, Beckabir W, Klomp J, et al. Collaborative study from the Bladder Cancer Advocacy Network for the genomi
+   Crossref: 2022 | Nature Communications | Collaborative study from the Bladder Cancer Advocacy Network for the g | vol 13 | p None | journal-article
+
+[29] 29. Grande E, Sibai M, Grases D, et al. Spatial architecture contributes to failure of bulk biomarker-guided neoadjuvant
+   Crossref: 2026 | Cell Reports Medicine | Spatial architecture contributes to failure of bulk biomarker-guided n | vol 7 | p 102878 | journal-article
+
+[30] 30. Barrett T, Wilhite SE, Ledoux P, et al. NCBI GEO: archive for functional genomics data sets—update. Nucleic Acids Re
+   Crossref: 2012 | Nucleic Acids Research | NCBI GEO: archive for functional genomics data sets—update | vol 41 | p D991-D995 | journal-article
+
+[31] 31. Hugo W, Zaretsky JM, Sun L, et al. Genomic and transcriptomic features of response to anti-PD-1 therapy in metastati
+   Crossref: 2016 | Cell | Genomic and Transcriptomic Features of Response to Anti-PD-1 Therapy i | vol 165 | p 35-44 | journal-article
+
+[32] 32. Jiang P, Gu S, Pan D, et al. Signatures of T cell dysfunction and exclusion predict cancer immunotherapy response. N
+   Crossref: 2018 | Nature Medicine | Signatures of T cell dysfunction and exclusion predict cancer immunoth | vol 24 | p 1550-1558 | journal-article
+
+[33] 33. Auslander N, Zhang G, Lee J, et al. Robust prediction of response to immune checkpoint blockade therapy in metastati
+   Crossref: 2018 | Nature Medicine | Robust prediction of response to immune checkpoint blockade therapy in | vol 24 | p 1545-1549 | journal-article
+
+[34] 34. Cheng S, Li Z, Gao R, et al. A pan-cancer single-cell transcriptional atlas of tumor-infiltrating myeloid cells. Cel
+   Crossref: 2021 | Cell | A pan-cancer single-cell transcriptional atlas of tumor infiltrating m | vol 184 | p 792-809.e23 | journal-article

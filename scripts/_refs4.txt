@@ -1,0 +1,45 @@
+=== 列表 35 条：正文共现检查 ===
+CITED   210 Auslander N 2018 段 [77]
+CITED   211 Barbie DA 2009 段 [27]
+CITED   212 Barrett T 2013 段 [60]
+CITED   213 Benjamini Y 1995 段 [50]
+CITED   214 Campanella G 2025 段 [37]
+CITED   215 Cancer Genome Atlas Research Network 2014 段 [39, 60]
+CITED   216 Chen DS 2017 段 [18]
+CITED   217 Cheng S 2021 段 [177]
+CITED   218 Collins GS 2024 段 [51]
+CITED   219 Damrauer JS 2022 段 [60]
+CITED   220 Davidson-Pilon C 2021 段 [40]
+CITED   221 DeLong ER 1988 段 [50]
+CITED   222 Ding T 2025 段 [37]
+CITED   223 Gouin KH 2021 段 [46, 60]
+CITED   224 Grande E 2026 段 [60]
+CITED   225 Hänzelmann S 2013 段 [27]
+CITED   226 Hugo W 2016 段 [60]
+CITED   227 Jiang P 2018 段 [77]
+CITED   228 Johnson WE 2007 段 [35]
+ORPHAN  229 Kamoun A 2020 段 []
+CITED   230 Ke G 2017 段 [30]
+CITED   231 Lai H 2021 段 [42, 60, 128]
+CITED   232 Lundberg SM 2017 段 [48]
+CITED   233 Mariathasan S 2018 段 [18, 29, 60, 77, 177]
+CITED   234 Pedregosa F 2011 段 [30]
+CITED   235 Pencina MJ 2008 段 [50]
+CITED   236 Rosenberg JE 2016 段 [29, 60]
+CITED   237 Sharma P 2017 段 [17]
+CITED   238 Sjödahl G 2012 段 [39, 60]
+CITED   239 Subramanian A 2005 段 [27]
+CITED   240 Thakur S 2026 段 [37]
+CITED   241 Wang X 2024 段 [37]
+CITED   242 Wolf FA 2018 段 [42]
+CITED   243 Wu Y 2026 段 [18]
+CITED   244 Xu H 2024 段 [37]
+
+=== 孤儿条目 ===
+229 Kamoun A, de Reynies A, Allory Y, et al. (2020) A consensus molecular classification of muscle-invasive bladder cancer. Eur Urol 77:420–433. doi: 10.1016/j.eururo.2019.09.006
+
+=== 正文引用串 → 列表匹配 ===
+NO-MATCH Network 2014 段 [39, 60]
+（无输出即全部匹配）
+
+正文引用唯一 key 数: 31  列表条目数: 35

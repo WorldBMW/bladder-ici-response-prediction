@@ -1,0 +1,391 @@
+[
+ {
+  "num": "1",
+  "doi": "10.1016/j.cell.2017.01.017",
+  "line": "1. Sharma P, Hu-Lieskovan S, Wargo JA, et al. Primary, adaptive, and acquired resistance to cancer immunotherapy. Cell. (2017) 168:707–723. doi: 10.1016/j.cell.2017.01.017",
+  "cr_year": 2017,
+  "cr_title": "Primary, Adaptive, and Acquired Resistance to Cancer Immunotherapy",
+  "cr_journal": "Cell",
+  "cr_vol": "168",
+  "cr_page": "707-723",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "2",
+  "doi": "10.1038/nature21349",
+  "line": "2. Chen DS, Mellman I. Elements of cancer immunity and the cancer–immune set point. Nature. (2017) 541:321–330. doi: 10.1038/nature21349",
+  "cr_year": 2017,
+  "cr_title": "Elements of cancer immunity and the cancer–immune set point",
+  "cr_journal": "Nature",
+  "cr_vol": "541",
+  "cr_page": "321-330",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "3",
+  "doi": "10.1038/nature25501",
+  "line": "3. Mariathasan S, Turley SJ, Nickles D, et al. TGFβ attenuates tumour response to PD-L1 blockade by contributing to exclusion of T cells. Nature. (2018) 554:544–548. doi: 10.1038/nature25501",
+  "cr_year": 2018,
+  "cr_title": "TGFβ attenuates tumour response to PD-L1 blockade by contributing to exclusion of T cells",
+  "cr_journal": "Nature",
+  "cr_vol": "554",
+  "cr_page": "544-548",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "4",
+  "doi": "10.1371/journal.pone.0358043",
+  "line": "4. Wu Y, Li G, Jiang L, et al. A recurrent cancer-associated fibroblast/TGF-β/endothelial barrier direction is associated with immune exclusion and checkpoint resistance in bladder cancer: a public multi-cohort transcriptomic study. PLoS One. (2026) 21:e0358043. doi: 10.1371/journal.pone.0358043",
+  "cr_year": 2026,
+  "cr_title": "A recurrent cancer-associated fibroblast/TGF-beta/endothelial barrier direction is associated with immune exclusion and checkpoint resistance in bladder cancer: a public multi-cohort transcriptomic study",
+  "cr_journal": "PLOS One",
+  "cr_vol": "21",
+  "cr_page": "e0358043",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "5",
+  "doi": "10.1038/nature08460",
+  "line": "5. Barbie DA, Tamayo P, Boehm JS, et al. Systematic RNA interference reveals that oncogenic KRAS-driven cancers require TBK1. Nature. (2009) 462:108–112. doi: 10.1038/nature08460",
+  "cr_year": 2009,
+  "cr_title": "Systematic RNA interference reveals that oncogenic KRAS-driven cancers require TBK1",
+  "cr_journal": "Nature",
+  "cr_vol": "462",
+  "cr_page": "108-112",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "6",
+  "doi": "10.1186/1471-2105-14-7",
+  "line": "6. Hänzelmann S, Castelo R, Guinney J. GSVA: gene set variation analysis for microarray and RNA-seq data. BMC Bioinformatics. (2013) 14:7. doi: 10.1186/1471-2105-14-7",
+  "cr_year": 2013,
+  "cr_title": "GSVA: gene set variation analysis for microarray and RNA-Seq data",
+  "cr_journal": "BMC Bioinformatics",
+  "cr_vol": "14",
+  "cr_page": null,
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "7",
+  "doi": "10.1073/pnas.0506580102",
+  "line": "7. Subramanian A, Tamayo P, Mootha VK, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A. (2005) 102:15545–15550. doi: 10.1073/pnas.0506580102",
+  "cr_year": 2005,
+  "cr_title": "Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles",
+  "cr_journal": "Proceedings of the National Academy of Sciences",
+  "cr_vol": "102",
+  "cr_page": "15545-15550",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "8",
+  "doi": "10.1016/S0140-6736(16)00561-4",
+  "line": "8. Rosenberg JE, Hoffman-Censits J, Powles T, et al. Atezolizumab in patients with locally advanced and metastatic urothelial carcinoma who have progressed following treatment with platinum-based chemotherapy: a single-arm, multicentre, phase 2 trial. Lancet. (2016) 387:1909–1920. doi: 10.1016/S0140-6736(16)00561-4",
+  "cr_year": 2016,
+  "cr_title": "Atezolizumab in patients with locally advanced and metastatic urothelial carcinoma who have progressed following treatment with platinum-based chemotherapy: a single-arm, multicentre, phase 2 trial",
+  "cr_journal": "The Lancet",
+  "cr_vol": "387",
+  "cr_page": "1909-1920",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "9",
+  "doi": null,
+  "line": "9. Ke G, Meng Q, Finley T, et al. LightGBM: a highly efficient gradient boosting decision tree. In: Advances in Neural Information Processing Systems 30. (2017) p. 3146–3154.",
+  "cands": [
+   {
+    "y": 2020,
+    "t": "lightgbm: Light Gradient Boosting Machine",
+    "j": "CRAN: Contributed Packages",
+    "v": null,
+    "p": null
+   },
+   {
+    "y": 2023,
+    "t": "A Novel Scheme for Mapping of MVT-Type Pb–Zn Prospectivity: ",
+    "j": "Natural Resources Research",
+    "v": "32",
+    "p": "2417-2438"
+   }
+  ]
+ },
+ {
+  "num": "10",
+  "doi": null,
+  "line": "10. Pedregosa F, Varoquaux G, Gramfort A, et al. Scikit-learn: machine learning in Python. J Mach Learn Res. (2011) 12:2825–2830.",
+  "cands": [
+   {
+    "y": 2014,
+    "t": "Machine learning for neuroimaging with scikit-learn",
+    "j": "Frontiers in Neuroinformatics",
+    "v": "8",
+    "p": null
+   },
+   {
+    "y": 2019,
+    "t": "Introduction to Scikit-Learn",
+    "j": "Hands-on Scikit-Learn for Machine Learni",
+    "v": null,
+    "p": "1-35"
+   }
+  ]
+ },
+ {
+  "num": "11",
+  "doi": "10.1093/biostatistics/kxj037",
+  "line": "11. Johnson WE, Li C, Rabinovic A. Adjusting batch effects in microarray expression data using empirical Bayes methods. Biostatistics. (2007) 8:118–127. doi: 10.1093/biostatistics/kxj037",
+  "cr_year": 2006,
+  "cr_title": "Adjusting batch effects in microarray expression data using empirical Bayes methods",
+  "cr_journal": "Biostatistics",
+  "cr_vol": "8",
+  "cr_page": "118-127",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "12",
+  "doi": "10.59275/j.melba.2026-c671",
+  "line": "12. Thakur S, Kachole S, Bakas S. TRACE: tissue and report atlas of computational embeddings. Mach Learn Biomed Imaging. (2026) 2026:792–812. doi: 10.59275/j.melba.2026-c671",
+  "cr_year": 2026,
+  "cr_title": "TRACE: Tissue and Report Atlas of Computational Embeddings",
+  "cr_journal": "Machine Learning for Biomedical Imaging",
+  "cr_vol": "2026",
+  "cr_page": "792-812",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "13",
+  "doi": "10.1038/s41586-024-07441-w",
+  "line": "13. Xu H, Usuyama N, Bagga J, et al. A whole-slide foundation model for digital pathology from real-world data. Nature. (2024) 630:181–188. doi: 10.1038/s41586-024-07441-w",
+  "cr_year": 2024,
+  "cr_title": "A whole-slide foundation model for digital pathology from real-world data",
+  "cr_journal": "Nature",
+  "cr_vol": "630",
+  "cr_page": "181-188",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "14",
+  "doi": "10.1038/s41586-024-07894-z",
+  "line": "14. Wang X, Zhao J, Marostica E, et al. A pathology foundation model for cancer diagnosis and prognosis prediction. Nature. (2024) 634:970–978. doi: 10.1038/s41586-024-07894-z",
+  "cr_year": 2024,
+  "cr_title": "A pathology foundation model for cancer diagnosis and prognosis prediction",
+  "cr_journal": "Nature",
+  "cr_vol": "634",
+  "cr_page": "970-978",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "15",
+  "doi": "10.1038/s41591-025-03982-3",
+  "line": "15. Ding T, Wagner SJ, Song AH, et al. A multimodal whole-slide foundation model for pathology. Nat Med. (2025) 31:3749–3761. doi: 10.1038/s41591-025-03982-3",
+  "cr_year": 2025,
+  "cr_title": "A multimodal whole-slide foundation model for pathology",
+  "cr_journal": "Nature Medicine",
+  "cr_vol": "31",
+  "cr_page": "3749-3761",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "16",
+  "doi": "10.1038/s41467-025-58796-1",
+  "line": "16. Campanella G, Chen S, Singh M, et al. A clinical benchmark of public self-supervised pathology foundation models. Nat Commun. (2025) 16:3640. doi: 10.1038/s41467-025-58796-1",
+  "cr_year": 2025,
+  "cr_title": "A clinical benchmark of public self-supervised pathology foundation models",
+  "cr_journal": "Nature Communications",
+  "cr_vol": "16",
+  "cr_page": null,
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "17",
+  "doi": "10.1038/nature12965",
+  "line": "17. Cancer Genome Atlas Research Network. Comprehensive molecular characterization of urothelial bladder carcinoma. Nature. (2014) 507:315–322. doi: 10.1038/nature12965",
+  "cr_year": 2014,
+  "cr_title": "Comprehensive molecular characterization of urothelial bladder carcinoma",
+  "cr_journal": "Nature",
+  "cr_vol": "507",
+  "cr_page": "315-322",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "18",
+  "doi": "10.1158/1078-0432.CCR-12-0077-T",
+  "line": "18. Sjödahl G, Lauss M, Lövgren K, et al. A molecular taxonomy for urothelial carcinoma. Clin Cancer Res. (2012) 18:3377–3386. doi: 10.1158/1078-0432.CCR-12-0077-T",
+  "cr_year": 2012,
+  "cr_title": "A Molecular Taxonomy for Urothelial Carcinoma",
+  "cr_journal": "Clinical Cancer Research",
+  "cr_vol": "18",
+  "cr_page": "3377-3386",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "19",
+  "doi": "10.21105/joss.02978",
+  "line": "19. Davidson-Pilon C, Kalderstam J, et al. lifelines: survival analysis in Python. J Open Source Softw. (2021) 6:2978. doi: 10.21105/joss.02978",
+  "cr_year": 2021,
+  "cr_title": "Coral: a parallel spectral solver for fluid dynamics and partial differential equations",
+  "cr_journal": "Journal of Open Source Software",
+  "cr_vol": "6",
+  "cr_page": "2978",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "20",
+  "doi": "10.1002/ijc.33794",
+  "line": "20. Lai H, Cheng X, Liu Q, et al. Single-cell RNA sequencing reveals the epithelial cell heterogeneity and invasive subpopulation in human bladder cancer. Int J Cancer. (2021) 149:2099–2115. doi: 10.1002/ijc.33794",
+  "cr_year": 2021,
+  "cr_title": "Single‐cell\n                    <scp>RNA</scp>\n                    sequencing reveals the epithelial cell heterogeneity and invasive subpopulation in human bladder cancer",
+  "cr_journal": "International Journal of Cancer",
+  "cr_vol": "149",
+  "cr_page": "2099-2115",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "21",
+  "doi": "10.1186/s13059-017-1382-0",
+  "line": "21. Wolf FA, Angerer P, Theis FJ. SCANPY: large-scale single-cell gene expression data analysis. Genome Biol. (2018) 19:15. doi: 10.1186/s13059-017-1382-0",
+  "cr_year": 2018,
+  "cr_title": "SCANPY: large-scale single-cell gene expression data analysis",
+  "cr_journal": "Genome Biology",
+  "cr_vol": "19",
+  "cr_page": null,
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "22",
+  "doi": "10.1038/s41467-021-25103-7",
+  "line": "22. Gouin KH, Ing N, Plummer JT, et al. An N-Cadherin 2 expressing epithelial cell subpopulation predicts response to surgery, chemotherapy and immunotherapy in bladder cancer. Nat Commun. (2021) 12:4906. doi: 10.1038/s41467-021-25103-7",
+  "cr_year": 2021,
+  "cr_title": "An N-Cadherin 2 expressing epithelial cell subpopulation predicts response to surgery, chemotherapy and immunotherapy in bladder cancer",
+  "cr_journal": "Nature Communications",
+  "cr_vol": "12",
+  "cr_page": null,
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "23",
+  "doi": null,
+  "line": "23. Lundberg SM, Lee SI. A unified approach to interpreting model predictions. In: Advances in Neural Information Processing Systems 30. (2017) p. 4765–4774.",
+  "err": "The read operation timed out"
+ },
+ {
+  "num": "24",
+  "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+  "line": "24. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. J R Stat Soc Ser B. (1995) 57:289–300. doi: 10.1111/j.2517-6161.1995.tb02031.x",
+  "cr_year": 1995,
+  "cr_title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+  "cr_journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "cr_vol": "57",
+  "cr_page": "289-300",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "25",
+  "doi": "10.2307/2531595",
+  "line": "25. DeLong ER, DeLong DM, Clarke-Pearson DL. Comparing the areas under two or more correlated receiver operating characteristic curves: a nonparametric approach. Biometrics. (1988) 44:837–845. doi: 10.2307/2531595",
+  "cr_year": 1988,
+  "cr_title": "Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach",
+  "cr_journal": "Biometrics",
+  "cr_vol": "44",
+  "cr_page": "837",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "26",
+  "doi": "10.1002/sim.2929",
+  "line": "26. Pencina MJ, D'Agostino RB Sr, D'Agostino RB Jr, Vasan RS. Evaluating the added predictive ability of a new marker: from area under the ROC curve to reclassification and beyond. Stat Med. (2008) 27:157–172. doi: 10.1002/sim.2929",
+  "cr_year": 2007,
+  "cr_title": "Evaluating the added predictive ability of a new marker: From area under the ROC curve to reclassification and beyond",
+  "cr_journal": "Statistics in Medicine",
+  "cr_vol": "27",
+  "cr_page": "157-172",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "27",
+  "doi": "10.1136/bmj-2023-078378",
+  "line": "27. Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. (2024) 385:e078378. doi: 10.1136/bmj-2023-078378",
+  "cr_year": 2024,
+  "cr_title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+  "cr_journal": "BMJ",
+  "cr_vol": "385",
+  "cr_page": "e078378",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "28",
+  "doi": "10.1038/s41467-022-33980-9",
+  "line": "28. Damrauer JS, Beckabir W, Klomp J, et al. Collaborative study from the Bladder Cancer Advocacy Network for the genomic analysis of metastatic urothelial cancer. Nat Commun. (2022) 13:6658. doi: 10.1038/s41467-022-33980-9",
+  "cr_year": 2022,
+  "cr_title": "Collaborative study from the Bladder Cancer Advocacy Network for the genomic analysis of metastatic urothelial cancer",
+  "cr_journal": "Nature Communications",
+  "cr_vol": "13",
+  "cr_page": null,
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "29",
+  "doi": "10.1016/j.xcrm.2026.102878",
+  "line": "29. Grande E, Sibai M, Grases D, et al. Spatial architecture contributes to failure of bulk biomarker-guided neoadjuvant immunotherapy selection in bladder cancer: the DUTRENEO study. Cell Rep Med. (2026) 7:102878. doi: 10.1016/j.xcrm.2026.102878",
+  "cr_year": 2026,
+  "cr_title": "Spatial architecture contributes to failure of bulk biomarker-guided neoadjuvant immunotherapy selection in bladder cancer: The DUTRENEO study",
+  "cr_journal": "Cell Reports Medicine",
+  "cr_vol": "7",
+  "cr_page": "102878",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "30",
+  "doi": "10.1093/nar/gks1193",
+  "line": "30. Barrett T, Wilhite SE, Ledoux P, et al. NCBI GEO: archive for functional genomics data sets—update. Nucleic Acids Res. (2013) 41(D1):D991–D995. doi: 10.1093/nar/gks1193",
+  "cr_year": 2012,
+  "cr_title": "NCBI GEO: archive for functional genomics data sets—update",
+  "cr_journal": "Nucleic Acids Research",
+  "cr_vol": "41",
+  "cr_page": "D991-D995",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "31",
+  "doi": "10.1016/j.cell.2016.02.065",
+  "line": "31. Hugo W, Zaretsky JM, Sun L, et al. Genomic and transcriptomic features of response to anti-PD-1 therapy in metastatic melanoma. Cell. (2016) 165:35–44. doi: 10.1016/j.cell.2016.02.065",
+  "cr_year": 2016,
+  "cr_title": "Genomic and Transcriptomic Features of Response to Anti-PD-1 Therapy in Metastatic Melanoma",
+  "cr_journal": "Cell",
+  "cr_vol": "165",
+  "cr_page": "35-44",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "32",
+  "doi": "10.1038/s41591-018-0136-1",
+  "line": "32. Jiang P, Gu S, Pan D, et al. Signatures of T cell dysfunction and exclusion predict cancer immunotherapy response. Nat Med. (2018) 24:1550–1558. doi: 10.1038/s41591-018-0136-1",
+  "cr_year": 2018,
+  "cr_title": "Signatures of T cell dysfunction and exclusion predict cancer immunotherapy response",
+  "cr_journal": "Nature Medicine",
+  "cr_vol": "24",
+  "cr_page": "1550-1558",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "33",
+  "doi": "10.1038/s41591-018-0157-9",
+  "line": "33. Auslander N, Zhang G, Lee J, et al. Robust prediction of response to immune checkpoint blockade therapy in metastatic melanoma. Nat Med. (2018) 24:1545–1549. doi: 10.1038/s41591-018-0157-9",
+  "cr_year": 2018,
+  "cr_title": "Robust prediction of response to immune checkpoint blockade therapy in metastatic melanoma",
+  "cr_journal": "Nature Medicine",
+  "cr_vol": "24",
+  "cr_page": "1545-1549",
+  "cr_type": "journal-article"
+ },
+ {
+  "num": "34",
+  "doi": "10.1016/j.cell.2021.01.010",
+  "line": "34. Cheng S, Li Z, Gao R, et al. A pan-cancer single-cell transcriptional atlas of tumor-infiltrating myeloid cells. Cell. (2021) 184:792–809.e23. doi: 10.1016/j.cell.2021.01.010",
+  "cr_year": 2021,
+  "cr_title": "A pan-cancer single-cell transcriptional atlas of tumor infiltrating myeloid cells",
+  "cr_journal": "Cell",
+  "cr_vol": "184",
+  "cr_page": "792-809.e23",
+  "cr_type": "journal-article"
+ }
+]

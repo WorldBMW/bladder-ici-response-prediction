@@ -196,6 +196,7 @@ def main():
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
+    import _fontsetup  # 运行时注册中文字体，避免缓存导致方框
     plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
     plt.rcParams["axes.unicode_minus"] = False
     fig, ax = plt.subplots(figsize=(9, 5))
@@ -204,10 +205,9 @@ def main():
     ax.barh(order["method"], order["auc"], color=colors, alpha=0.85)
     ax.axvline(0.5, color="gray", ls="--", lw=0.8, label="随机 0.5")
     ax.set_xlabel("AUC（IMvigor210, n=298 配对）")
-    ax.set_title("与已发表 ICI 应答预测方法的同队列对比")
     for i, (m, a) in enumerate(zip(order["method"], order["auc"])):
         ax.text(a + 0.005, i, f"{a:.3f}", va="center", fontsize=9)
-    ax.set_xlim(0.4, 0.85)
+    ax.set_xlim(0, 0.85)
     fig.tight_layout()
     fig.savefig(OUT_F / "published_comparison.png", dpi=300)
     plt.close(fig)

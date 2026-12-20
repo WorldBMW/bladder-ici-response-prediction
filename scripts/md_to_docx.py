@@ -1,5 +1,6 @@
-"""manuscript_zh.md -> manuscript_zh.docx （中文字体微软雅黑，标题/表格/列表/加粗解析）。"""
-import re, os
+"""manuscript_zh.md -> manuscript_zh.docx （中文字体微软雅黑，标题/表格/列表/加粗解析）。
+用法: python md_to_docx.py [source.md]   # 默认 manuscript_zh.md -> 同名 .docx"""
+import re, os, sys
 from docx import Document
 from docx.shared import Pt, Inches, RGBColor
 from docx.oxml.ns import qn
@@ -9,8 +10,8 @@ IMG_RE = re.compile(r"^!\[(.*?)\]\((.*?)\)\s*$")
 
 CJK = "微软雅黑"
 ASCII = "Arial"
-SRC = "manuscript_zh.md"
-DST = "manuscript_zh.docx"
+SRC = sys.argv[1] if len(sys.argv) > 1 else "manuscript_zh.md"
+DST = os.path.splitext(SRC)[0] + ".docx"
 
 
 def set_font(run, size=12, bold=False, italic=False, mono=False):
@@ -91,7 +92,15 @@ def main():
             from docx.enum.text import WD_ALIGN_PARAGRAPH
             if os.path.exists(path):
                 p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-                p.add_run().add_picture(path, width=Inches(6.0))
+                p.paragraph_format.space_before = Pt(12)
+                p.paragraph_format.space_after = Pt(2)
+                # 按图像真实宽高比嵌入：宽度不超版心(6.27")，高度不超页面可用(8.8")，避免高图溢出
+                from PIL import Image as PILImage
+                with PILImage.open(path) as im:
+                    iw, ih = im.size
+                aspect = iw / ih
+                disp_w = min(6.27, 8.8 * aspect)
+                p.add_run().add_picture(path, width=Inches(disp_w))
             cap = doc.add_paragraph(); cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
             add_runs(cap, alt if os.path.exists(path) else ("[图片缺失: " + path + "]"), 10, base_bold=True)
             i += 1; continue
@@ -107,7 +116,7 @@ def main():
                 r = p.add_run(cl + "\n"); set_font(r, 9, mono=True)
             continue
         # 表名 / 图注（**表 N.** 或 **图 N.** 开头的独立段落）：统一 10pt、左对齐、无首行缩进
-        if re.match(r"^\*\*(表|图)\s*\d+\.", s):
+        if re.match(r"^\*\*(表|图|Table|Figure|Supplementary)\b", s):
             from docx.enum.text import WD_ALIGN_PARAGRAPH
             p = doc.add_paragraph()
             p.alignment = WD_ALIGN_PARAGRAPH.LEFT
@@ -174,10 +183,12 @@ def main():
         if re.match(r"^[-*]\s+", s):
             p = doc.add_paragraph(style="List Bullet")
             add_runs(p, re.sub(r"^[-*]\s+", "", s), 12); i += 1; continue
-        # 有序列表
+        # 有序列表：保留手写编号文本（Word 自动编号存于 numPr，不可被文本提取，会致数字对账缺失）
         if re.match(r"^\d+\.\s+", s):
-            p = doc.add_paragraph(style="List Number")
-            add_runs(p, re.sub(r"^\d+\.\s+", "", s), 12); i += 1; continue
+            p = doc.add_paragraph()
+            p.paragraph_format.left_indent = Inches(0.25)
+            p.paragraph_format.space_after = Pt(2)
+            add_runs(p, s, 12); i += 1; continue
         # 引用
         if s.startswith(">"):
             p = doc.add_paragraph()

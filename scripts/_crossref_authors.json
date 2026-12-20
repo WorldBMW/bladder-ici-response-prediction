@@ -1,0 +1,6344 @@
+{
+ "10.1016/j.cell.2017.01.017": [
+  {
+   "given": "Padmanee",
+   "family": "Sharma",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Siwen",
+   "family": "Hu-Lieskovan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jennifer A.",
+   "family": "Wargo",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Antoni",
+   "family": "Ribas",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/nature21349": [
+  {
+   "given": "Daniel S.",
+   "family": "Chen",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ira",
+   "family": "Mellman",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/nature25501": [
+  {
+   "given": "Sanjeev",
+   "family": "Mariathasan",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Shannon J.",
+   "family": "Turley",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Dorothee",
+   "family": "Nickles",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Alessandra",
+   "family": "Castiglioni",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Kobe",
+   "family": "Yuen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yulei",
+   "family": "Wang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Edward E.",
+   "family": "Kadel III",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Hartmut",
+   "family": "Koeppen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jillian L.",
+   "family": "Astarita",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Rafael",
+   "family": "Cubas",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Suchit",
+   "family": "Jhunjhunwala",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Romain",
+   "family": "Banchereau",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yagai",
+   "family": "Yang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yinghui",
+   "family": "Guan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Cecile",
+   "family": "Chalouni",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "James",
+   "family": "Ziai",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yasin",
+   "family": "Şenbabaoğlu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Stephen",
+   "family": "Santoro",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Daniel",
+   "family": "Sheinson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jeffrey",
+   "family": "Hung",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jennifer M.",
+   "family": "Giltnane",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Andrew A.",
+   "family": "Pierce",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Kathryn",
+   "family": "Mesh",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Steve",
+   "family": "Lianoglou",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Johannes",
+   "family": "Riegler",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Richard A. D.",
+   "family": "Carano",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Pontus",
+   "family": "Eriksson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mattias",
+   "family": "Höglund",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Loan",
+   "family": "Somarriba",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Daniel L.",
+   "family": "Halligan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Michiel S.",
+   "family": "van der Heijden",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yohann",
+   "family": "Loriot",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jonathan E.",
+   "family": "Rosenberg",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Lawrence",
+   "family": "Fong",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ira",
+   "family": "Mellman",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Daniel S.",
+   "family": "Chen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Marjorie",
+   "family": "Green",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Christina",
+   "family": "Derleth",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Gregg D.",
+   "family": "Fine",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Priti S.",
+   "family": "Hegde",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Richard",
+   "family": "Bourgon",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Thomas",
+   "family": "Powles",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1371/journal.pone.0358043": [
+  {
+   "ORCID": "https://orcid.org/0009-0001-4895-8475",
+   "authenticated-orcid": true,
+   "given": "Yuye",
+   "family": "Wu",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "The Second Affiliated Hospital of Fujian University of Traditional Chinese Medicine",
+     "place": [
+      "Fuzhou, China"
+     ],
+     "department": [
+      "Department of Urology"
+     ]
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Guangjie",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "The Second Affiliated Hospital of Fujian University of Traditional Chinese Medicine",
+     "place": [
+      "Fuzhou, China"
+     ],
+     "department": [
+      "Department of Urology"
+     ]
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Lixing",
+   "family": "Jiang",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "The Second Affiliated Hospital of Fujian University of Traditional Chinese Medicine",
+     "place": [
+      "Fuzhou, China"
+     ],
+     "department": [
+      "Department of Urology"
+     ]
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Chaohong",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "The Second Affiliated Hospital of Fujian University of Traditional Chinese Medicine",
+     "place": [
+      "Fuzhou, China"
+     ],
+     "department": [
+      "Department of Urology"
+     ]
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Huilong",
+   "family": "Fang",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "The Second Affiliated Hospital of Fujian University of Traditional Chinese Medicine",
+     "place": [
+      "Fuzhou, China"
+     ],
+     "department": [
+      "Department of Urology"
+     ]
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Haiqing",
+   "family": "Fan",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "The Second Affiliated Hospital of Fujian University of Traditional Chinese Medicine",
+     "place": [
+      "Fuzhou, China"
+     ],
+     "department": [
+      "Department of Urology"
+     ]
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/nature08460": [
+  {
+   "given": "David A.",
+   "family": "Barbie",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Pablo",
+   "family": "Tamayo",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jesse S.",
+   "family": "Boehm",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "So Young",
+   "family": "Kim",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Susan E.",
+   "family": "Moody",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ian F.",
+   "family": "Dunn",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Anna C.",
+   "family": "Schinzel",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Peter",
+   "family": "Sandy",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Etienne",
+   "family": "Meylan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Claudia",
+   "family": "Scholl",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Stefan",
+   "family": "Fröhling",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Edmond M.",
+   "family": "Chan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Martin L.",
+   "family": "Sos",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Kathrin",
+   "family": "Michel",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Craig",
+   "family": "Mermel",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Serena J.",
+   "family": "Silver",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Barbara A.",
+   "family": "Weir",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jan H.",
+   "family": "Reiling",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Qing",
+   "family": "Sheng",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Piyush B.",
+   "family": "Gupta",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Raymond C.",
+   "family": "Wadlow",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Hanh",
+   "family": "Le",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sebastian",
+   "family": "Hoersch",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ben S.",
+   "family": "Wittner",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sridhar",
+   "family": "Ramaswamy",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "David M.",
+   "family": "Livingston",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "David M.",
+   "family": "Sabatini",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Matthew",
+   "family": "Meyerson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Roman K.",
+   "family": "Thomas",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Eric S.",
+   "family": "Lander",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jill P.",
+   "family": "Mesirov",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "David E.",
+   "family": "Root",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "D. Gary",
+   "family": "Gilliland",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Tyler",
+   "family": "Jacks",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "William C.",
+   "family": "Hahn",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1186/1471-2105-14-7": [
+  {
+   "given": "Sonja",
+   "family": "Hänzelmann",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Robert",
+   "family": "Castelo",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Justin",
+   "family": "Guinney",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1073/pnas.0506580102": [
+  {
+   "given": "Aravind",
+   "family": "Subramanian",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Pablo",
+   "family": "Tamayo",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Vamsi K.",
+   "family": "Mootha",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sayan",
+   "family": "Mukherjee",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Benjamin L.",
+   "family": "Ebert",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Michael A.",
+   "family": "Gillette",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Amanda",
+   "family": "Paulovich",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Scott L.",
+   "family": "Pomeroy",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Todd R.",
+   "family": "Golub",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Eric S.",
+   "family": "Lander",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jill P.",
+   "family": "Mesirov",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Broad Institute of Massachusetts Institute of Technology and Harvard, 320 Charles Street, Cambridge, MA 02141;Department of Systems Biology, Alpert 536, Harvard Medical School, 200 Longwood Avenue, Boston, MA 02446; Institute for Genome Sciences and Policy, Center for Interdisciplinary Engineering, Medicine, and Applied Sciences, Duke University, 101 Science Drive, Durham, NC 27708; Department of Medical Oncology, Dana–Farber Cancer Institute, 44 Binney Street, Boston, MA 02115; Division of..."
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1016/S0140-6736(16)00561-4": [
+  {
+   "given": "Jonathan E",
+   "family": "Rosenberg",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jean",
+   "family": "Hoffman-Censits",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Tom",
+   "family": "Powles",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Michiel S",
+   "family": "van der Heijden",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Arjun V",
+   "family": "Balar",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Andrea",
+   "family": "Necchi",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Nancy",
+   "family": "Dawson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Peter H",
+   "family": "O'Donnell",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ani",
+   "family": "Balmanoukian",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yohann",
+   "family": "Loriot",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sandy",
+   "family": "Srinivas",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Margitta M",
+   "family": "Retz",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Petros",
+   "family": "Grivas",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Richard W",
+   "family": "Joseph",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Matthew D",
+   "family": "Galsky",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mark T",
+   "family": "Fleming",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Daniel P",
+   "family": "Petrylak",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jose Luis",
+   "family": "Perez-Gracia",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Howard A",
+   "family": "Burris",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Daniel",
+   "family": "Castellano",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Christina",
+   "family": "Canil",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Joaquim",
+   "family": "Bellmunt",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Dean",
+   "family": "Bajorin",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Dorothee",
+   "family": "Nickles",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Richard",
+   "family": "Bourgon",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Garrett M",
+   "family": "Frampton",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Na",
+   "family": "Cui",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sanjeev",
+   "family": "Mariathasan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Oyewale",
+   "family": "Abidoye",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Gregg D",
+   "family": "Fine",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Robert",
+   "family": "Dreicer",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1093/biostatistics/kxj037": [
+  {
+   "given": "W. Evan",
+   "family": "Johnson",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "Department of Biostatistics and Computational Biology, Dana-Farber Cancer Institute, Boston, MA, USA and Department of Biostatistics, Harvard School of Public Health, Boston, MA, USA cli@hsph.harvard.edu"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Cheng",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Biostatistics and Computational Biology, Dana-Farber Cancer Institute, Boston, MA, USA and Department of Biostatistics, Harvard School of Public Health, Boston, MA, USA cli@hsph.harvard.edu"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ariel",
+   "family": "Rabinovic",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Genetics and Complex Diseases, Harvard School of Public Health, Boston, MA, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.59275/j.melba.2026-c671": [
+  {
+   "given": "Siddhesh",
+   "family": "Thakur",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "Division of Computational Pathology, Department of Pathology and Laboratory Medicine, Indiana University School of Medicine, Indianapolis, IN, USA"
+    },
+    {
+     "name": "Indiana University Simon Comprehensive Cancer Center, Indianapolis, IN, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sanket",
+   "family": "Kachole",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Division of Computational Pathology, Department of Pathology and Laboratory Medicine, Indiana University School of Medicine, Indianapolis, IN, USA"
+    },
+    {
+     "name": "Indiana University Simon Comprehensive Cancer Center, Indianapolis, IN, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Spyridon",
+   "family": "Bakas",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Division of Computational Pathology, Department of Pathology and Laboratory Medicine, Indiana University School of Medicine, Indianapolis, IN, USA"
+    },
+    {
+     "name": "Indiana University Simon Comprehensive Cancer Center, Indianapolis, IN, USA"
+    },
+    {
+     "name": "Departments of Biostatistics and Health Data Science; Radiology and Imaging Sciences; Neurological Surgery, Indiana University School of Medicine, Indianapolis, IN, USA"
+    },
+    {
+     "name": "Department of Computer Science, Luddy School of Informatics, Computing, and Engineering, Indiana University, Indianapolis, IN, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/s41586-024-07441-w": [
+  {
+   "given": "Hanwen",
+   "family": "Xu",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Naoto",
+   "family": "Usuyama",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jaspreet",
+   "family": "Bagga",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sheng",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Rajesh",
+   "family": "Rao",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-2150-1747",
+   "authenticated-orcid": false,
+   "given": "Tristan",
+   "family": "Naumann",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Cliff",
+   "family": "Wong",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Zelalem",
+   "family": "Gero",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Javier",
+   "family": "González",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-1704-1744",
+   "authenticated-orcid": false,
+   "given": "Yu",
+   "family": "Gu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0009-0006-7692-6709",
+   "authenticated-orcid": false,
+   "given": "Yanbo",
+   "family": "Xu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mu",
+   "family": "Wei",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Wenhui",
+   "family": "Wang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Shuming",
+   "family": "Ma",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Furu",
+   "family": "Wei",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jianwei",
+   "family": "Yang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Chunyuan",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jianfeng",
+   "family": "Gao",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jaylen",
+   "family": "Rosemon",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0009-0002-0183-5483",
+   "authenticated-orcid": false,
+   "given": "Tucker",
+   "family": "Bower",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Soohee",
+   "family": "Lee",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Roshanthi",
+   "family": "Weerasinghe",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Bill J.",
+   "family": "Wright",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0009-0005-7792-0483",
+   "authenticated-orcid": false,
+   "given": "Ari",
+   "family": "Robicsek",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-2683-8157",
+   "authenticated-orcid": false,
+   "given": "Brian",
+   "family": "Piening",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-1922-6977",
+   "authenticated-orcid": false,
+   "given": "Carlo",
+   "family": "Bifulco",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-0439-5199",
+   "authenticated-orcid": false,
+   "given": "Sheng",
+   "family": "Wang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-9067-0918",
+   "authenticated-orcid": false,
+   "given": "Hoifung",
+   "family": "Poon",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/s41586-024-07894-z": [
+  {
+   "ORCID": "https://orcid.org/0000-0002-3597-9090",
+   "authenticated-orcid": false,
+   "given": "Xiyue",
+   "family": "Wang",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-0316-8365",
+   "authenticated-orcid": false,
+   "given": "Junhan",
+   "family": "Zhao",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Eliana",
+   "family": "Marostica",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Wei",
+   "family": "Yuan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jietian",
+   "family": "Jin",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jiayu",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-0232-5998",
+   "authenticated-orcid": false,
+   "given": "Ruijiang",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Hongping",
+   "family": "Tang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Kanran",
+   "family": "Wang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yu",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Fang",
+   "family": "Wang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yulong",
+   "family": "Peng",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Junyou",
+   "family": "Zhu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-2663-053X",
+   "authenticated-orcid": false,
+   "given": "Jing",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Christopher R.",
+   "family": "Jackson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jun",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Deborah",
+   "family": "Dillon",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-2263-5413",
+   "authenticated-orcid": false,
+   "given": "Nancy U.",
+   "family": "Lin",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Lynette",
+   "family": "Sholl",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Thomas",
+   "family": "Denize",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "David",
+   "family": "Meredith",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-7733-600X",
+   "authenticated-orcid": false,
+   "given": "Keith L.",
+   "family": "Ligon",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-5000-9105",
+   "authenticated-orcid": false,
+   "given": "Sabina",
+   "family": "Signoretti",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-3909-2323",
+   "authenticated-orcid": false,
+   "given": "Shuji",
+   "family": "Ogino",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jeffrey A.",
+   "family": "Golden",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-4861-0898",
+   "authenticated-orcid": false,
+   "given": "MacLean P.",
+   "family": "Nasrallah",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-5151-6547",
+   "authenticated-orcid": false,
+   "given": "Xiao",
+   "family": "Han",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-0639-4122",
+   "authenticated-orcid": false,
+   "given": "Sen",
+   "family": "Yang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-9892-8218",
+   "authenticated-orcid": false,
+   "given": "Kun-Hsing",
+   "family": "Yu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/s41591-025-03982-3": [
+  {
+   "given": "Tong",
+   "family": "Ding",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-3763-2282",
+   "authenticated-orcid": false,
+   "given": "Sophia J.",
+   "family": "Wagner",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-9356-9156",
+   "authenticated-orcid": false,
+   "given": "Andrew H.",
+   "family": "Song",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Richard J.",
+   "family": "Chen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ming Y.",
+   "family": "Lu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Andrew",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Anurag J.",
+   "family": "Vaidya",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-3832-1390",
+   "authenticated-orcid": false,
+   "given": "Guillaume",
+   "family": "Jaume",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-6115-1505",
+   "authenticated-orcid": false,
+   "given": "Muhammad",
+   "family": "Shaban",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ahrong",
+   "family": "Kim",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-1745-8846",
+   "authenticated-orcid": false,
+   "given": "Drew F. K.",
+   "family": "Williamson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Harry",
+   "family": "Robertson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Bowen",
+   "family": "Chen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Cristina",
+   "family": "Almagro-Pérez",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Paul",
+   "family": "Doucet",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sharifa",
+   "family": "Sahai",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Chengkuan",
+   "family": "Chen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Christina S.",
+   "family": "Chen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-0038-728X",
+   "authenticated-orcid": false,
+   "given": "Daisuke",
+   "family": "Komura",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Akihiro",
+   "family": "Kawabe",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mieko",
+   "family": "Ochi",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Shinya",
+   "family": "Sato",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Tomoyuki",
+   "family": "Yokose",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yohei",
+   "family": "Miyagi",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Shumpei",
+   "family": "Ishikawa",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-9149-5509",
+   "authenticated-orcid": false,
+   "given": "Georg",
+   "family": "Gerber",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Tingying",
+   "family": "Peng",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Long Phi",
+   "family": "Le",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-7587-1562",
+   "authenticated-orcid": false,
+   "given": "Faisal",
+   "family": "Mahmood",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/s41467-025-58796-1": [
+  {
+   "ORCID": "https://orcid.org/0000-0001-6299-1311",
+   "authenticated-orcid": false,
+   "given": "Gabriele",
+   "family": "Campanella",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-1556-0679",
+   "authenticated-orcid": false,
+   "given": "Shengjia",
+   "family": "Chen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Manbir",
+   "family": "Singh",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ruchika",
+   "family": "Verma",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Silke",
+   "family": "Muehlstedt",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jennifer",
+   "family": "Zeng",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-1500-5819",
+   "authenticated-orcid": false,
+   "given": "Aryeh",
+   "family": "Stock",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Matt",
+   "family": "Croken",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Brandon",
+   "family": "Veremis",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-7999-5770",
+   "authenticated-orcid": false,
+   "given": "Abdulkadir",
+   "family": "Elmas",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ivan",
+   "family": "Shujski",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Noora",
+   "family": "Neittaanmäki",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-5537-5817",
+   "authenticated-orcid": false,
+   "given": "Kuan-lin",
+   "family": "Huang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ricky",
+   "family": "Kwan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-6781-1700",
+   "authenticated-orcid": false,
+   "given": "Jane",
+   "family": "Houldsworth",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-2644-1416",
+   "authenticated-orcid": false,
+   "given": "Adam J.",
+   "family": "Schoenfeld",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-8114-0237",
+   "authenticated-orcid": false,
+   "given": "Chad",
+   "family": "Vanderbilt",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/nature12965": [
+  {
+   "name": "The Cancer Genome Atlas Research Network",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1158/1078-0432.CCR-12-0077-T": [
+  {
+   "given": "Gottfrid",
+   "family": "Sjödahl",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Martin",
+   "family": "Lauss",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Kristina",
+   "family": "Lövgren",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Gunilla",
+   "family": "Chebil",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sigurdur",
+   "family": "Gudjonsson",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Srinivas",
+   "family": "Veerla",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Oliver",
+   "family": "Patschan",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mattias",
+   "family": "Aine",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mårten",
+   "family": "Fernö",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Markus",
+   "family": "Ringnér",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Wiking",
+   "family": "Månsson",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Fredrik",
+   "family": "Liedberg",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    },
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "David",
+   "family": "Lindgren",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    },
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mattias",
+   "family": "Höglund",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Authors' Affiliations: 1Department of Oncology, Clinical Sciences, Lund University Hospital, Lund University, Lund; 2Department of Urology, Clinical Sciences, Lund University Hospital Malmö, 3Department of Laboratory Medicine, Center for Molecular Pathology, Malmö University Hospital, Lund University, Malmö; and 4Section of Urology, Växjö County Hospital, Växjö, Sweden"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.21105/joss.02978": [
+  {
+   "ORCID": "https://orcid.org/0000-0001-6283-0382",
+   "authenticated-orcid": false,
+   "given": "Benjamin",
+   "family": "Miquel",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1002/ijc.33794": [
+  {
+   "given": "Huadong",
+   "family": "Lai",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    },
+    {
+     "name": "Med‐X Research Institute and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Xiaomu",
+   "family": "Cheng",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    },
+    {
+     "name": "Med‐X Research Institute and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Qiang",
+   "family": "Liu",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Pathology, Ren Ji Hospital, School of Medicine Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Wenqin",
+   "family": "Luo",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mengyao",
+   "family": "Liu",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Man",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    },
+    {
+     "name": "Med‐X Research Institute and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Juju",
+   "family": "Miao",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    },
+    {
+     "name": "Med‐X Research Institute and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Zhongzhong",
+   "family": "Ji",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    },
+    {
+     "name": "Med‐X Research Institute and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Guan Ning",
+   "family": "Lin",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Med‐X Research Institute and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Weichen",
+   "family": "Song",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Shanghai Mental Health Center, School of Medicine Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Lianhua",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Urology, Ren Ji Hospital, School of Medicine Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Juanjie",
+   "family": "Bo",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Urology, Ren Ji Hospital, School of Medicine Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Guoliang",
+   "family": "Yang",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Urology, Ren Ji Hospital, School of Medicine Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jia",
+   "family": "Wang",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-1989-4927",
+   "authenticated-orcid": false,
+   "given": "Wei‐Qiang",
+   "family": "Gao",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "State Key Laboratory of Oncogenes and Related Genes, Renji‐Med X Clinical Stem Cell Research Center, Ren Ji Hospital, School of Medicine and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    },
+    {
+     "name": "Med‐X Research Institute and School of Biomedical Engineering Shanghai Jiao Tong University  Shanghai China"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1186/s13059-017-1382-0": [
+  {
+   "ORCID": "https://orcid.org/0000-0002-8760-7838",
+   "authenticated-orcid": false,
+   "given": "F. Alexander",
+   "family": "Wolf",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Philipp",
+   "family": "Angerer",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Fabian J.",
+   "family": "Theis",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/s41467-021-25103-7": [
+  {
+   "suffix": "III",
+   "given": "Kenneth H.",
+   "family": "Gouin",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Nathan",
+   "family": "Ing",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-7263-350X",
+   "authenticated-orcid": false,
+   "given": "Jasmine T.",
+   "family": "Plummer",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-6052-4223",
+   "authenticated-orcid": false,
+   "given": "Charles J.",
+   "family": "Rosser",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Bassem",
+   "family": "Ben Cheikh",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Catherine",
+   "family": "Oh",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Stephanie S.",
+   "family": "Chen",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Keith Syson",
+   "family": "Chan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-9536-8662",
+   "authenticated-orcid": false,
+   "given": "Hideki",
+   "family": "Furuya",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Warren G.",
+   "family": "Tourtellotte",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Simon R. V.",
+   "family": "Knott",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-8708-8206",
+   "authenticated-orcid": false,
+   "given": "Dan",
+   "family": "Theodorescu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1111/j.2517-6161.1995.tb02031.x": [
+  {
+   "given": "Yoav",
+   "family": "Benjamini",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "Tel Aviv University , Israel"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yosef",
+   "family": "Hochberg",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Tel Aviv University , Israel"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.2307/2531595": [
+  {
+   "given": "Elizabeth R.",
+   "family": "DeLong",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "David M.",
+   "family": "DeLong",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Daniel L.",
+   "family": "Clarke-Pearson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1002/sim.2929": [
+  {
+   "given": "Michael J.",
+   "family": "Pencina",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "suffix": "Sr",
+   "given": "Ralph B.",
+   "family": "D' Agostino",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "suffix": "Jr",
+   "given": "Ralph B.",
+   "family": "D' Agostino",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ramachandran S.",
+   "family": "Vasan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1136/bmj-2023-078378": [
+  {
+   "ORCID": "https://orcid.org/0000-0002-2772-2316",
+   "authenticated-orcid": false,
+   "given": "Gary S",
+   "family": "Collins",
+   "sequence": "first",
+   "affiliation": [
+    {
+     "name": "Centre for Statistics in Medicine, UK EQUATOR Centre, Nuffield Department of Orthopaedics, Rheumatology, and Musculoskeletal Sciences, University of Oxford, Oxford OX3 7LD, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-2118-004X",
+   "authenticated-orcid": false,
+   "given": "Karel G M",
+   "family": "Moons",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, Utrecht, Netherlands"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-0989-0623",
+   "authenticated-orcid": false,
+   "given": "Paula",
+   "family": "Dhiman",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Centre for Statistics in Medicine, UK EQUATOR Centre, Nuffield Department of Orthopaedics, Rheumatology, and Musculoskeletal Sciences, University of Oxford, Oxford OX3 7LD, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-8699-0735",
+   "authenticated-orcid": false,
+   "given": "Richard D",
+   "family": "Riley",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Institute of Applied Health Research, College of Medical and Dental Sciences, University of Birmingham, Birmingham, UK"
+    },
+    {
+     "name": "National Institute for Health and Care Research (NIHR) Birmingham Biomedical Research Centre, Birmingham, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-6657-2787",
+   "authenticated-orcid": false,
+   "given": "Andrew L",
+   "family": "Beam",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Epidemiology, Harvard T H Chan School of Public Health, Boston, MA, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-1613-7450",
+   "authenticated-orcid": false,
+   "given": "Ben",
+   "family": "Van Calster",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Development and Regeneration, KU Leuven, Leuven, Belgium"
+    },
+    {
+     "name": "Department of Biomedical Data Science, Leiden University Medical Centre, Leiden, Netherlands"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-6349-7251",
+   "authenticated-orcid": false,
+   "given": "Marzyeh",
+   "family": "Ghassemi",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Electrical Engineering and Computer Science, Institute for Medical Engineering and Science, Massachusetts Institute of Technology, Cambridge, MA, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-1286-0038",
+   "authenticated-orcid": false,
+   "given": "Xiaoxuan",
+   "family": "Liu",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Institute of Inflammation and Ageing, College of Medical and Dental Sciences, University of Birmingham, Birmingham, UK"
+    },
+    {
+     "name": "University Hospitals Birmingham NHS Foundation Trust, Birmingham, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-4026-4345",
+   "authenticated-orcid": false,
+   "given": "Johannes B",
+   "family": "Reitsma",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, Utrecht, Netherlands"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-5529-1541",
+   "authenticated-orcid": false,
+   "given": "Maarten",
+   "family": "van Smeden",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Julius Centre for Health Sciences and Primary Care, University Medical Centre Utrecht, Utrecht University, Utrecht, Netherlands"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-2729-0947",
+   "authenticated-orcid": false,
+   "given": "Anne-Laure",
+   "family": "Boulesteix",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Institute for Medical Information Processing, Biometry and Epidemiology, Faculty of Medicine, Ludwig-Maximilians-University of Munich and Munich Centre of Machine Learning, Germany"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-5742-2840",
+   "authenticated-orcid": false,
+   "given": "Jennifer Catherine",
+   "family": "Camaradou",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Patient representative, Health Data Research UK patient and public involvement and engagement group"
+    },
+    {
+     "name": "Patient representative, University of East Anglia, Faculty of Health Sciences, Norwich Research Park, Norwich, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-6712-6626",
+   "authenticated-orcid": false,
+   "given": "Leo Anthony",
+   "family": "Celi",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Beth Israel Deaconess Medical Center, Boston, MA, USA"
+    },
+    {
+     "name": "Laboratory for Computational Physiology, Massachusetts Institute of Technology, Cambridge, MA, USA"
+    },
+    {
+     "name": "Department of Biostatistics, Harvard T H Chan School of Public Health, Boston, MA, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-9612-7791",
+   "authenticated-orcid": false,
+   "given": "Spiros",
+   "family": "Denaxas",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Institute of Health Informatics, University College London, London, UK"
+    },
+    {
+     "name": "British Heart Foundation Data Science Centre, London, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-7849-0087",
+   "authenticated-orcid": false,
+   "given": "Alastair K",
+   "family": "Denniston",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "National Institute for Health and Care Research (NIHR) Birmingham Biomedical Research Centre, Birmingham, UK"
+    },
+    {
+     "name": "Institute of Inflammation and Ageing, College of Medical and Dental Sciences, University of Birmingham, Birmingham, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-4897-9356",
+   "authenticated-orcid": false,
+   "given": "Ben",
+   "family": "Glocker",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Computing, Imperial College London, London, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-7881-1207",
+   "authenticated-orcid": false,
+   "given": "Robert M",
+   "family": "Golub",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Northwestern University Feinberg School of Medicine, Chicago, IL, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-4528-1312",
+   "authenticated-orcid": false,
+   "given": "Hugh",
+   "family": "Harvey",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Hardian Health, Haywards Heath, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-1147-8491",
+   "authenticated-orcid": false,
+   "given": "Georg",
+   "family": "Heinze",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Section for Clinical Biometrics, Centre for Medical Data Science, Medical University of Vienna, Vienna, Austria"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-4517-1562",
+   "authenticated-orcid": false,
+   "given": "Michael M",
+   "family": "Hoffman",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Princess Margaret Cancer Centre, University Health Network, Toronto, ON, Canada"
+    },
+    {
+     "name": "Department of Medical Biophysics, University of Toronto, Toronto, ON, Canada"
+    },
+    {
+     "name": "Department of Computer Science, University of Toronto, Toronto, ON, Canada"
+    },
+    {
+     "name": "Vector Institute for Artificial Intelligence, Toronto, ON, Canada"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-5183-131X",
+   "authenticated-orcid": false,
+   "given": "André Pascal",
+   "family": "Kengne",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Medicine, University of Cape Town, Cape Town, South Africa"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Emily",
+   "family": "Lam",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Patient representative, Health Data Research UK patient and public involvement and engagement group"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-0100-9659",
+   "authenticated-orcid": false,
+   "given": "Naomi",
+   "family": "Lee",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "National Institute for Health and Care Excellence, London, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-1501-2947",
+   "authenticated-orcid": false,
+   "given": "Elizabeth W",
+   "family": "Loder",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "The BMJ, London, UK"
+    },
+    {
+     "name": "Department of Neurology, Brigham and Women’s Hospital, Harvard Medical School, Boston, MA, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-4910-9368",
+   "authenticated-orcid": false,
+   "given": "Lena",
+   "family": "Maier-Hein",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Intelligent Medical Systems, German Cancer Research Centre, Heidelberg, Germany"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-4423-6472",
+   "authenticated-orcid": false,
+   "given": "Bilal A",
+   "family": "Mateen",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Institute of Health Informatics, University College London, London, UK"
+    },
+    {
+     "name": "Wellcome Trust, London, UK"
+    },
+    {
+     "name": "Alan Turing Institute, London, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-6476-2165",
+   "authenticated-orcid": false,
+   "given": "Melissa D",
+   "family": "McCradden",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Bioethics, Hospital for Sick Children Toronto, ON, Canada"
+    },
+    {
+     "name": "Genetics and Genome Biology, SickKids Research Institute, Toronto, ON, Canada"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-5471-5202",
+   "authenticated-orcid": false,
+   "given": "Lauren",
+   "family": "Oakden-Rayner",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Australian Institute for Machine Learning, University of Adelaide, Adelaide, SA, Australia"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-6911-2367",
+   "authenticated-orcid": false,
+   "given": "Johan",
+   "family": "Ordish",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Medicines and Healthcare products Regulatory Agency, London, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-0044-3496",
+   "authenticated-orcid": false,
+   "given": "Richard",
+   "family": "Parnell",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Patient representative, Health Data Research UK patient and public involvement and engagement group"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-9076-8472",
+   "authenticated-orcid": false,
+   "given": "Sherri",
+   "family": "Rose",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Health Policy and Center for Health Policy, Stanford University, Stanford, CA, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-8980-2330",
+   "authenticated-orcid": false,
+   "given": "Karandeep",
+   "family": "Singh",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Learning Health Sciences, University of Michigan Medical School, Ann Arbor, MI, USA"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-3037-122X",
+   "authenticated-orcid": false,
+   "given": "Laure",
+   "family": "Wynants",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Department of Epidemiology, CAPHRI Care and Public Health Research Institute, Maastricht University, Maastricht, Netherlands"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-8708-7003",
+   "authenticated-orcid": false,
+   "given": "Patricia",
+   "family": "Logullo",
+   "sequence": "additional",
+   "affiliation": [
+    {
+     "name": "Centre for Statistics in Medicine, UK EQUATOR Centre, Nuffield Department of Orthopaedics, Rheumatology, and Musculoskeletal Sciences, University of Oxford, Oxford OX3 7LD, UK"
+    }
+   ],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/s41467-022-33980-9": [
+  {
+   "ORCID": "https://orcid.org/0000-0001-8148-0285",
+   "authenticated-orcid": false,
+   "given": "Jeffrey S.",
+   "family": "Damrauer",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Wolfgang",
+   "family": "Beckabir",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jeff",
+   "family": "Klomp",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-8144-3468",
+   "authenticated-orcid": false,
+   "given": "Mi",
+   "family": "Zhou",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-7618-0744",
+   "authenticated-orcid": false,
+   "given": "Elizabeth R.",
+   "family": "Plimack",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-7655-9378",
+   "authenticated-orcid": false,
+   "given": "Matthew D.",
+   "family": "Galsky",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Petros",
+   "family": "Grivas",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Noah M.",
+   "family": "Hahn",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Peter H.",
+   "family": "O’Donnell",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-5093-6099",
+   "authenticated-orcid": false,
+   "given": "Gopa",
+   "family": "Iyer",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-1411-0417",
+   "authenticated-orcid": false,
+   "given": "David I.",
+   "family": "Quinn",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-1762-2282",
+   "authenticated-orcid": false,
+   "given": "Benjamin G.",
+   "family": "Vincent",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Diane Zipursky",
+   "family": "Quale",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sara E.",
+   "family": "Wobker",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-1216-477X",
+   "authenticated-orcid": false,
+   "given": "Katherine A.",
+   "family": "Hoadley",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-7922-2156",
+   "authenticated-orcid": false,
+   "given": "William Y.",
+   "family": "Kim",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-8965-8129",
+   "authenticated-orcid": false,
+   "given": "Matthew I.",
+   "family": "Milowsky",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1016/j.xcrm.2026.102878": [
+  {
+   "given": "Enrique",
+   "family": "Grande",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mustafa",
+   "family": "Sibai",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Daniela",
+   "family": "Grases",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Elena",
+   "family": "Andrada",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Oscar",
+   "family": "Reig",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Marc",
+   "family": "Escobosa",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ainara",
+   "family": "Azueta",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Daniel",
+   "family": "Castellano",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Javier",
+   "family": "Puente",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jaime",
+   "family": "Martínez de Villarreal",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Albert",
+   "family": "Font",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Teresa",
+   "family": "Alonso-Gordoa",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Raquel",
+   "family": "Benítez",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ane",
+   "family": "Moreno-Oya",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mario",
+   "family": "Álvarez-Maestro",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Javier",
+   "family": "Burgos",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "M. Angel",
+   "family": "Climent",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mario",
+   "family": "Domínguez",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Patricia",
+   "family": "Galván",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Isabel",
+   "family": "Galante",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Juan F.",
+   "family": "García",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Elena",
+   "family": "Perez",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Xavier",
+   "family": "García del Muro",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Félix",
+   "family": "Guerrero-Ramos",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Miriam",
+   "family": "Marqués",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Pablo",
+   "family": "Maroto",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jesús M.",
+   "family": "Paramio",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Alvaro",
+   "family": "Pinto",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Aleix",
+   "family": "Prat",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Núria",
+   "family": "Malats",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ignacio",
+   "family": "Durán",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-7900-4239",
+   "authenticated-orcid": false,
+   "given": "Eduard",
+   "family": "Porta-Pardo",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Francisco X.",
+   "family": "Real",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1093/nar/gks1193": [
+  {
+   "given": "Tanya",
+   "family": "Barrett",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Stephen E.",
+   "family": "Wilhite",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Pierre",
+   "family": "Ledoux",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Carlos",
+   "family": "Evangelista",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Irene F.",
+   "family": "Kim",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Maxim",
+   "family": "Tomashevsky",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Kimberly A.",
+   "family": "Marshall",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Katherine H.",
+   "family": "Phillippy",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Patti M.",
+   "family": "Sherman",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Michelle",
+   "family": "Holko",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Andrey",
+   "family": "Yefanov",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Hyeseung",
+   "family": "Lee",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Naigong",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Cynthia L.",
+   "family": "Robertson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Nadezhda",
+   "family": "Serova",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sean",
+   "family": "Davis",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Alexandra",
+   "family": "Soboleva",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1016/j.cell.2016.02.065": [
+  {
+   "given": "Willy",
+   "family": "Hugo",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jesse M.",
+   "family": "Zaretsky",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Lu",
+   "family": "Sun",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Chunying",
+   "family": "Song",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Blanca Homet",
+   "family": "Moreno",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Siwen",
+   "family": "Hu-Lieskovan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Beata",
+   "family": "Berent-Maoz",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jia",
+   "family": "Pang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Bartosz",
+   "family": "Chmielowski",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Grace",
+   "family": "Cherry",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Elizabeth",
+   "family": "Seja",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Shirley",
+   "family": "Lomeli",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Xiangju",
+   "family": "Kong",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Mark C.",
+   "family": "Kelley",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jeffrey A.",
+   "family": "Sosman",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Douglas B.",
+   "family": "Johnson",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Antoni",
+   "family": "Ribas",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Roger S.",
+   "family": "Lo",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/s41591-018-0136-1": [
+  {
+   "ORCID": "https://orcid.org/0000-0002-7828-5486",
+   "authenticated-orcid": false,
+   "given": "Peng",
+   "family": "Jiang",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Shengqing",
+   "family": "Gu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Deng",
+   "family": "Pan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jingxin",
+   "family": "Fu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Avinash",
+   "family": "Sahu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Xihao",
+   "family": "Hu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ziyi",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Nicole",
+   "family": "Traugh",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Xia",
+   "family": "Bu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Bo",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jun",
+   "family": "Liu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Gordon J.",
+   "family": "Freeman",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Myles A.",
+   "family": "Brown",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Kai W.",
+   "family": "Wucherpfennig",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "X. Shirley",
+   "family": "Liu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1038/s41591-018-0157-9": [
+  {
+   "given": "Noam",
+   "family": "Auslander",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Gao",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Joo Sang",
+   "family": "Lee",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Dennie T.",
+   "family": "Frederick",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Benchun",
+   "family": "Miao",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Tabea",
+   "family": "Moll",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Tian",
+   "family": "Tian",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-6059-4267",
+   "authenticated-orcid": false,
+   "given": "Zhi",
+   "family": "Wei",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Sanna",
+   "family": "Madan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ryan J.",
+   "family": "Sullivan",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Genevieve",
+   "family": "Boland",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Keith",
+   "family": "Flaherty",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Meenhard",
+   "family": "Herlyn",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Eytan",
+   "family": "Ruppin",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.1016/j.cell.2021.01.010": [
+  {
+   "ORCID": "https://orcid.org/0000-0002-2565-7127",
+   "authenticated-orcid": false,
+   "given": "Sijin",
+   "family": "Cheng",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-0947-9137",
+   "authenticated-orcid": false,
+   "given": "Ziyi",
+   "family": "Li",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Ranran",
+   "family": "Gao",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-7527-4650",
+   "authenticated-orcid": false,
+   "given": "Baocai",
+   "family": "Xing",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yunong",
+   "family": "Gao",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yu",
+   "family": "Yang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Shishang",
+   "family": "Qin",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Lei",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-8397-6567",
+   "authenticated-orcid": false,
+   "given": "Hanqiang",
+   "family": "Ouyang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Peng",
+   "family": "Du",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Liang",
+   "family": "Jiang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Bin",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Yue",
+   "family": "Yang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Xiliang",
+   "family": "Wang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0002-8558-5401",
+   "authenticated-orcid": false,
+   "given": "Xianwen",
+   "family": "Ren",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-1333-407X",
+   "authenticated-orcid": false,
+   "given": "Jin-Xin",
+   "family": "Bei",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Xueda",
+   "family": "Hu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0001-8728-9676",
+   "authenticated-orcid": false,
+   "given": "Zhaode",
+   "family": "Bu",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "given": "Jiafu",
+   "family": "Ji",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  },
+  {
+   "ORCID": "https://orcid.org/0000-0003-3789-6536",
+   "authenticated-orcid": false,
+   "given": "Zemin",
+   "family": "Zhang",
+   "sequence": "additional",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ],
+ "10.21105/joss.01317": [
+  {
+   "ORCID": "https://orcid.org/0000-0003-1794-9143",
+   "authenticated-orcid": false,
+   "given": "Cameron",
+   "family": "Davidson-Pilon",
+   "sequence": "first",
+   "affiliation": [],
+   "role": [
+    {
+     "vocabulary": "crossref",
+     "role": "author"
+    }
+   ]
+  }
+ ]
+}

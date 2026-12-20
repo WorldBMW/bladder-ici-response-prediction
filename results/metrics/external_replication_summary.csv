@@ -1,0 +1,7 @@
+program,cell_type,expected,GSE135337_fold,GSE135337_p,GSE135337_ok,GSE135337_present,GSE169379_fold,GSE169379_p,GSE169379_ok,GSE169379_present,GSE222315_fold,GSE222315_p,GSE222315_ok,GSE222315_present,n_ok_datasets,ok_datasets,pass_2of3
+fibroblast_caf,Epithelial_tumor,negative,0.033,1.0,True,True,0.451,1.0,True,True,0.221,1.0,True,True,3,"GSE135337,GSE169379,GSE222315",True
+endothelial,Epithelial_tumor,negative,0.868,0.8004,True,True,0.651,1.0,True,True,0.149,1.0,True,True,3,"GSE135337,GSE169379,GSE222315",True
+immune_exclusion,Epithelial_tumor,negative,0.179,1.0,True,True,0.985,0.521,True,True,0.638,0.988,True,True,3,"GSE135337,GSE169379,GSE222315",True
+myeloid,Macrophage,positive,13.53,0.006,True,True,3.088,0.002,True,True,9.398,0.002,True,True,3,"GSE135337,GSE169379,GSE222315",True
+myeloid,SPP1_macrophage,positive,4.335,0.0459,True,True,2.57,0.002,True,True,9.98,0.002,True,True,3,"GSE135337,GSE169379,GSE222315",True
+myeloid,Monocyte,positive,,,False,False,,,False,False,,,False,False,0,,False

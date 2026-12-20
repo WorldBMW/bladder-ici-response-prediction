@@ -1,13 +1,13 @@
 {
   "n": 298,
   "prevalence": 0.22818791946308725,
-  "brier": 0.15091735190904892,
+  "brier": 0.14659570511635814,
   "brier_reference_constant": 0.17611819287419486,
-  "brier_skill_score": 0.14309050390465594,
-  "calibration_slope": 0.6150098325524975,
-  "calibration_intercept": -0.39932222179520577,
-  "hosmer_lemeshow_chi2": 8.57140961139691,
+  "brier_skill_score": 0.1676288364991645,
+  "calibration_slope": 0.6328775053415208,
+  "calibration_intercept": -0.3692615896509353,
+  "hosmer_lemeshow_chi2": 16.194762279771385,
   "hosmer_lemeshow_df": 8,
-  "hosmer_lemeshow_p": 0.3797297405825465,
-  "ece": 0.048759893057766845
+  "hosmer_lemeshow_p": 0.039675798931582795,
+  "ece": 0.0663858387400297
 }

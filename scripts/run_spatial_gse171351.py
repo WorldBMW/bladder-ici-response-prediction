@@ -21,6 +21,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import seaborn as sns
+import _fontsetup  # 运行时注册中文字体，避免缓存导致方框
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
 plt.rcParams["axes.unicode_minus"] = False
 
@@ -221,12 +222,20 @@ def main():
     # Fig3: barrier-high vs low 的各程序箱线 + 散点相关性
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
     ax = axes[0]
-    plot_df = pd.DataFrame({p: scores[p] for p in BARRIER + IMMUNE})
+    prog_order = IMMUNE + BARRIER  # 非循环免疫程序在前，循环（定义 barrier 分组）程序在后
+    plot_df = pd.DataFrame({p: scores[p] for p in prog_order})
     plot_df["group"] = np.where(is_high, "barrier_high", "barrier_low")
     plot_df = plot_df.melt(id_vars="group", var_name="program", value_name="score")
-    sns.boxplot(data=plot_df, x="program", y="score", hue="group", ax=ax,
+    plot_df["program"] = pd.Categorical(plot_df["program"], categories=prog_order, ordered=True)
+    sns.boxplot(data=plot_df, x="program", y="score", hue="group", order=prog_order, ax=ax,
                 showfliers=False, palette={"barrier_high": "#C44E52", "barrier_low": "#4C72B0"})
-    ax.tick_params(axis="x", rotation=30); ax.set_title("Program scores: barrier-high vs low spots")
+    ax.tick_params(axis="x", rotation=30)
+    # 视觉标注：右半区为循环程序（其差异由分组定义自带，仅作描述、不作机制证据）
+    ytop = ax.get_ylim()[1]
+    ax.axvspan(len(IMMUNE) - 0.5, len(prog_order) - 0.5, color="0.93", zorder=0)
+    ax.text((len(IMMUNE) + len(prog_order)) / 2 - 0.5, ytop, "循环（定义分组）",
+            ha="center", va="top", fontsize=8, color="#555", style="italic")
+    ax.set_title("Program scores: barrier-high vs low spots")
     ax = axes[1]
     ax.scatter(barrier_score, immune_score, s=3, alpha=0.3, color="#55A868")
     ax.set_xlabel("Barrier score"); ax.set_ylabel("Immune score")

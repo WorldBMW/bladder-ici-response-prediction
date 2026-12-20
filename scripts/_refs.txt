@@ -1,0 +1,133 @@
+=== HEADINGS ===
+0 Heading 1 髓系与基质细胞而非肿瘤上皮承载膀胱癌 ICI 耐药程序：对 bulk 转录组应答预测的机制解释
+9 Heading 2 摘要
+16 Heading 2 1. 引言
+22 Heading 2 2. 材料与方法
+23 Heading 3 2.1 数据来源与统一预处理
+26 Heading 3 2.2 免疫/耐药通路程序打分
+28 Heading 3 2.3 应答预测建模与内部验证
+33 Heading 3 2.4 外部验证与泛化偏差归因
+36 Heading 3 2.5 H&E 形态学特征与预后增量
+38 Heading 3 2.6 生存终点分析
+41 Heading 3 2.7 单细胞 RNA 测序定位
+45 Heading 3 2.8 空间转录组格局
+47 Heading 3 2.9 模型可解释性
+49 Heading 3 2.10 统计分析与软件可复现性
+53 Heading 2 3. 结果
+54 Heading 3 3.1 队列概览
+61 Heading 3 3.2 多模态应答模型的训练集性能与特征消融
+81 Heading 3 3.3 概率校准与临床决策曲线
+86 Heading 3 3.4 外部验证与外部泛化偏差的归因分析
+98 Heading 3 3.5 跨癌种泛化评估
+100 Heading 3 3.6 耐药程序分在生存终点的探索性预后分析
+110 Heading 3 3.7 病理形态学特征对临床模型的预后增量价值
+119 Heading 3 3.8 形态学与转录组的跨模态关联
+125 Heading 3 3.9 耐药程序由髓系与基质细胞承载，肿瘤上皮不承载
+139 Heading 3 3.10 空间转录组中的屏障-免疫格局
+150 Heading 3 3.11 亚组分析
+162 Heading 3 3.12 特征可解释性（SHAP）
+169 Heading 2 4. 讨论
+170 Heading 3 4.1 主要发现
+175 Heading 3 4.2 与既往工作的比较
+179 Heading 3 4.3 机制启示与临床意义
+182 Heading 3 4.4 外部泛化偏差归因的方法学贡献
+184 Heading 3 4.5 局限性
+191 Heading 3 4.6 未来研究方向
+194 Heading 2 5. 结论
+199 Heading 2 声明（Statements）
+209 Heading 2 参考文献
+245 Heading 2 补充材料（Supplementary Material）
+
+REF_START 209
+=== REF LIST ===
+209 Heading 2 | 参考文献
+210 Normal | Auslander N, Zhang G, Lee J, et al. (2018) Robust prediction of response to immune checkpoint blockade therapy in metast
+211 Normal | Barbie DA, Tamayo P, Boehm JS, et al. (2009) Systematic RNA interference reveals that oncogenic KRAS-driven cancers requ
+212 Normal | Barrett T, Wilhite SE, Ledoux P, et al. (2013) NCBI GEO: archive for functional genomics data sets—update. Nucleic Acids
+213 Normal | Benjamini Y and Hochberg Y (1995) Controlling the false discovery rate: a practical and powerful approach to multiple te
+214 Normal | Campanella G, Chen S, Singh M, et al. (2025) A clinical benchmark of public self-supervised pathology foundation models.
+215 Normal | Cancer Genome Atlas Research Network (2014) Comprehensive molecular characterization of urothelial bladder carcinoma. Na
+216 Normal | Chen DS and Mellman I (2017) Elements of cancer immunity and the cancer–immune set point. Nature 541:321–330. doi: 10.10
+217 Normal | Cheng S, Li Z, Gao R, et al. (2021) A pan-cancer single-cell transcriptional atlas of tumor-infiltrating myeloid cells. 
+218 Normal | Collins GS, Moons KGM, Dhiman P, et al. (2024) TRIPOD+AI statement: updated guidance for reporting clinical prediction m
+219 Normal | Damrauer JS, Beckabir W, Klomp J, et al. (2022) Collaborative study from the Bladder Cancer Advocacy Network for the gen
+220 Normal | Davidson-Pilon C, Kalderstam J, et al. (2021) lifelines: survival analysis in Python. J Open Source Softw 6:2978. doi: 1
+221 Normal | DeLong ER, DeLong DM and Clarke-Pearson DL (1988) Comparing the areas under two or more correlated receiver operating ch
+222 Normal | Ding T, Wagner SJ, Song AH, et al. (2025) A multimodal whole-slide foundation model for pathology. Nat Med 31:3749–3761.
+223 Normal | Gouin KH, Ing N, Plummer JT, et al. (2021) An N-Cadherin 2 expressing epithelial cell subpopulation predicts response to
+224 Normal | Grande E, Sibai M, Grases D, et al. (2026) Spatial architecture contributes to failure of bulk biomarker-guided neoadjuv
+225 Normal | Hänzelmann S, Castelo R and Guinney J (2013) GSVA: gene set variation analysis for microarray and RNA-seq data. BMC Bioi
+226 Normal | Hugo W, Zaretsky JM, Sun L, et al. (2016) Genomic and transcriptomic features of response to anti-PD-1 therapy in metast
+227 Normal | Jiang P, Gu S, Pan D, et al. (2018) Signatures of T cell dysfunction and exclusion predict cancer immunotherapy response
+228 Normal | Johnson WE, Li C and Rabinovic A (2007) Adjusting batch effects in microarray expression data using empirical Bayes meth
+229 Normal | Kamoun A, de Reynies A, Allory Y, et al. (2020) A consensus molecular classification of muscle-invasive bladder cancer. 
+230 Normal | Ke G, Meng Q, Finley T, et al. (2017) LightGBM: a highly efficient gradient boosting decision tree. In: Advances in Neur
+231 Normal | Lai H, Cheng X, Liu Q, et al. (2021) Single-cell RNA sequencing reveals the epithelial cell heterogeneity and invasive s
+232 Normal | Lundberg SM and Lee SI (2017) A unified approach to interpreting model predictions. In: Advances in Neural Information P
+233 Normal | Mariathasan S, Turley SJ, Nickles D, et al. (2018) TGFβ attenuates tumour response to PD-L1 blockade by contributing to 
+234 Normal | Pedregosa F, Varoquaux G, Gramfort A, et al. (2011) Scikit-learn: machine learning in Python. J Mach Learn Res 12:2825–2
+235 Normal | Pencina MJ, D'Agostino RB Sr, D'Agostino RB Jr and Vasan RS (2008) Evaluating the added predictive ability of a new mark
+236 Normal | Rosenberg JE, Hoffman-Censits J, Powles T, et al. (2016) Atezolizumab in patients with locally advanced and metastatic u
+237 Normal | Sharma P, Hu-Lieskovan S, Wargo JA, et al. (2017) Primary, adaptive, and acquired resistance to cancer immunotherapy. Ce
+238 Normal | Sjödahl G, Lauss M, Lövgren K, et al. (2012) A molecular taxonomy for urothelial carcinoma. Clin Cancer Res 18:3377–3386
+239 Normal | Subramanian A, Tamayo P, Mootha VK, et al. (2005) Gene set enrichment analysis: a knowledge-based approach for interpret
+240 Normal | Thakur S, Kachole S and Bakas S (2026) TRACE: tissue and report atlas of computational embeddings. Mach Learn Biomed Ima
+241 Normal | Wang X, Zhao J, Marostica E, et al. (2024) A pathology foundation model for cancer diagnosis and prognosis prediction. N
+242 Normal | Wolf FA, Angerer P and Theis FJ (2018) SCANPY: large-scale single-cell gene expression data analysis. Genome Biol 19:15.
+243 Normal | Wu Y, Li G, Jiang L, et al. (2026) A recurrent cancer-associated fibroblast/TGF-β/endothelial barrier direction is assoc
+244 Normal | Xu H, Usuyama N, Bagga J, et al. (2024) A whole-slide foundation model for digital pathology from real-world data. Natur
+245 Heading 2 | 补充材料（Supplementary Material）
+246 Normal | 以下图表因主文篇幅限制移入补充材料：
+247 Normal | 补充图
+248 List Bullet | S1 训练集概率校准曲线（A）与校准/DCA 量化指标（B）（sf3_calibration_combined.png）
+249 List Bullet | S2 TCGA-BLCA 按耐药程序分高低分层的 Kaplan–Meier 曲线（km_tcga_resistance.png）
+250 List Bullet | S3 各队列耐药程序分分布箱线图（resistance_score_cohort_boxplot.png）
+251 List Bullet | S4 形态学主成分与转录组耐药程序分的 Spearman 相关（cross_modal_correlation_bar.png）
+252 List Bullet | S5 亚组分析 AUC 森林图（subgroup_auc_forest.png）
+253 List Bullet | S6 SHAP 特征重要性蜂群图（A）与平均绝对重要性条形图（B）（sf9_shap_combined.png）
+254 List Bullet | S7 外部队列 39 个模型特征的覆盖度缺口（真实可用 vs 0 填充）（external_feature_coverage.png）
+255 Normal | 补充表
+256 List Bullet | S1 形态学主成分与耐药程序分的跨模态关联（前 5 项）（cross_modal_correlation.csv）
+257 List Bullet | S2 单细胞程序的细胞类型定位（fold enrichment，500 次置换）（scrna_enrichment_nulltest.csv）
+258 List Bullet | S3 空间程序在 barrier-high vs barrier-low 的差异（描述性）（spatial_barrier_specificity_nulltest.csv）
+259 List Bullet | S4 训练集 OOF 亚组分析（subgroup_all_extended.csv）
+260 List Bullet | S5 单细胞样本×细胞类型计数（scrna_sample_celltype_counts.csv；由 adata.obs 直接统计）
+261 List Bullet | S6 单细胞每样本质控（细胞数、n_genes 中位数、total counts 中位数、线粒体占比中位数；scrna_sample_qc.csv；全数据集 Scrublet 双细胞去除率 5.0%）
+262 List Bullet | S7 各模型在训练集的 OOF 校准指标（calibration_by_model.csv）
+263 List Bullet | S8 交叉拟合 Platt 校准前后的决策曲线净获益（dca_calibrated.csv）
+264 List Bullet | S9 TRIPOD+AI 条目对照表（正文/补充材料位置索引）
+265 List Bullet | S10 跨数据集单细胞复现（3 个数据集 × 5 条判据）（external_scrna_enrichment.csv、external_replication_summary.csv）
+266 List Bullet | S11 谱系 marker 富集评分的基因清单与相关/偏相关结果（lineage_marker_genes.csv、lineage_marker_scores.csv、lineage_program_correlation.csv）
+267 Normal | 补充表 S5. GSE135337 每样本×细胞类型计数（由 `adata.obs` 直接统计）
+269 Normal | 注：BC4 为原发灶但以中性粒细胞为主（99.9%），SPP1+ 巨噬细胞几乎全部（2,252/2,255）位于配对癌旁组织 BCN；BC4 的 median n_genes=1,343、median total counts=3,769（
+270 Normal | 补充表 S6. GSE135337 每样本质控指标
+272 Normal | 补充表 S7. 各模型在 IMvigor210 训练集（n=298，68 事件）的 OOF 校准指标（对应 results/metrics/calibration_by_model.csv；校准斜率/ECE/HL 的实现与 3.3、scri
+274 Normal | 注：校准斜率 <1 表示预测概率过度自信；Hosmer–Lemeshow p<0.05 表示拒绝"校准良好"的原假设。生物标志物单模态（biomarkers_only）的校准斜率仅 0.185，反映 7 个生物标志物特征（尤以 TMB 为主
+275 Normal | 补充表 S8. 交叉拟合 Platt 校准前后的决策曲线净获益（对应 results/metrics/dca_calibrated.csv）
+277 Normal | 注：交叉拟合 Platt 校准为 5 折（校准器仅在训练折拟合、留出折预测，随机种子 42）。校准后 full_model 的校准斜率 0.633→0.736、HL p 0.040→0.354、Brier 0.147→0.152、AUC 0
+278 Normal | 补充表 S9. TRIPOD+AI 条目对照（关键条目）（完整清单随投稿附件提交）
+280 Normal | 补充表 S11. 谱系 marker 富集评分的基因清单（对应 results/metrics/lineage_marker_genes.csv）
+282 Normal | 注：谱系评分取该谱系标志基因在 log2(CPM+1) 表达上的均值，不做基因长度校正；8 条谱系共 55 个基因，与 3.9 的谱系富集评分一一对应。
+283 Normal | 所有补充图与补充表的源文件位于 results/figures/ 与 results/metrics/，投稿时将打包为独立补充材料文件。
+
+=== BRACKET TOKENS (unique, sorted) ===
+2 [200,6000]
+
+=== PAREN NUMERIC TOKENS ===
+8 (1)
+8 (2)
+7 (3)
+5 (4)
+1 (50)
+1 (15)
+1 （5,094）
+1 （2,255）
+1 （475）
+1 （86）
+1 （22）
+2 (5)
+1 (6)
+1 (7)
+1 （0）
+
+=== SUPERSCRIPT RUNS ===

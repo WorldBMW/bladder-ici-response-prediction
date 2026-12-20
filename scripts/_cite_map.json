@@ -1,0 +1,662 @@
+{
+ "order": [
+  [
+   "Sharma",
+   "2017"
+  ],
+  [
+   "Chen",
+   "2017"
+  ],
+  [
+   "Mariathasan",
+   "2018"
+  ],
+  [
+   "Wu",
+   "2026"
+  ],
+  [
+   "Barbie",
+   "2009"
+  ],
+  [
+   "Hänzelmann",
+   "2013"
+  ],
+  [
+   "Subramanian",
+   "2005"
+  ],
+  [
+   "Rosenberg",
+   "2016"
+  ],
+  [
+   "Ke",
+   "2017"
+  ],
+  [
+   "Pedregosa",
+   "2011"
+  ],
+  [
+   "Johnson",
+   "2007"
+  ],
+  [
+   "Thakur",
+   "2026"
+  ],
+  [
+   "Xu",
+   "2024"
+  ],
+  [
+   "Wang",
+   "2024"
+  ],
+  [
+   "Ding",
+   "2025"
+  ],
+  [
+   "Campanella",
+   "2025"
+  ],
+  [
+   "Network",
+   "2014"
+  ],
+  [
+   "Sjödahl",
+   "2012"
+  ],
+  [
+   "Davidson-Pilon",
+   "2021"
+  ],
+  [
+   "Lai",
+   "2021"
+  ],
+  [
+   "Wolf",
+   "2018"
+  ],
+  [
+   "Gouin",
+   "2021"
+  ],
+  [
+   "Lundberg",
+   "2017"
+  ],
+  [
+   "Benjamini",
+   "1995"
+  ],
+  [
+   "DeLong",
+   "1988"
+  ],
+  [
+   "Pencina",
+   "2008"
+  ],
+  [
+   "Collins",
+   "2024"
+  ],
+  [
+   "Damrauer",
+   "2022"
+  ],
+  [
+   "Grande",
+   "2026"
+  ],
+  [
+   "Barrett",
+   "2013"
+  ],
+  [
+   "Hugo",
+   "2016"
+  ],
+  [
+   "Jiang",
+   "2018"
+  ],
+  [
+   "Auslander",
+   "2018"
+  ],
+  [
+   "Cheng",
+   "2021"
+  ]
+ ],
+ "num": {
+  "Sharma|2017": 1,
+  "Chen|2017": 2,
+  "Mariathasan|2018": 3,
+  "Wu|2026": 4,
+  "Barbie|2009": 5,
+  "Hänzelmann|2013": 6,
+  "Subramanian|2005": 7,
+  "Rosenberg|2016": 8,
+  "Ke|2017": 9,
+  "Pedregosa|2011": 10,
+  "Johnson|2007": 11,
+  "Thakur|2026": 12,
+  "Xu|2024": 13,
+  "Wang|2024": 14,
+  "Ding|2025": 15,
+  "Campanella|2025": 16,
+  "Network|2014": 17,
+  "Sjödahl|2012": 18,
+  "Davidson-Pilon|2021": 19,
+  "Lai|2021": 20,
+  "Wolf|2018": 21,
+  "Gouin|2021": 22,
+  "Lundberg|2017": 23,
+  "Benjamini|1995": 24,
+  "DeLong|1988": 25,
+  "Pencina|2008": 26,
+  "Collins|2024": 27,
+  "Damrauer|2022": 28,
+  "Grande|2026": 29,
+  "Barrett|2013": 30,
+  "Hugo|2016": 31,
+  "Jiang|2018": 32,
+  "Auslander|2018": 33,
+  "Cheng|2021": 34
+ },
+ "occur": [
+  {
+   "para": 17,
+   "key": "Sharma",
+   "year": "2017",
+   "span": [
+    260,
+    279
+   ],
+   "text": "Sharma et al., 2017",
+   "ctx": " 高表达人群中，客观缓解率也仅约 20%–30%（Sharma et al., 2017），多数患者存在原发耐药；加之免疫相关不良事件与高"
+  },
+  {
+   "para": 18,
+   "key": "Chen",
+   "year": "2017",
+   "span": [
+    231,
+    253
+   ],
+   "text": "Chen and Mellman, 2017",
+   "ctx": "croenvironment, TME）密切相关（Chen and Mellman, 2017; Mariathasan et al., 201"
+  },
+  {
+   "para": 18,
+   "key": "Mariathasan",
+   "year": "2018",
+   "span": [
+    255,
+    279
+   ],
+   "text": "Mariathasan et al., 2018",
+   "ctx": "（Chen and Mellman, 2017; Mariathasan et al., 2018）：癌相关成纤维细胞（CAF）、内皮细胞与髓系细胞"
+  },
+  {
+   "para": 18,
+   "key": "Wu",
+   "year": "2026",
+   "span": [
+    409,
+    424
+   ],
+   "text": "Wu et al., 2026",
+   "ctx": "转录组与 10x Visium 分辨率下尚未确证（Wu et al., 2026）；本研究亦未检出空间排斥（见 3.10）。"
+  },
+  {
+   "para": 27,
+   "key": "Barbie",
+   "year": "2009",
+   "span": [
+    39,
+    58
+   ],
+   "text": "Barbie et al., 2009",
+   "ctx": "矩阵为输入，用单样本基因集富集分析（ssGSEA；Barbie et al., 2009; Hänzelmann et al., 2013"
+  },
+  {
+   "para": 27,
+   "key": "Hänzelmann",
+   "year": "2013",
+   "span": [
+    60,
+    83
+   ],
+   "text": "Hänzelmann et al., 2013",
+   "ctx": "SEA；Barbie et al., 2009; Hänzelmann et al., 2013; Subramanian et al., 200"
+  },
+  {
+   "para": 27,
+   "key": "Subramanian",
+   "year": "2005",
+   "span": [
+    85,
+    109
+   ],
+   "text": "Subramanian et al., 2005",
+   "ctx": "Hänzelmann et al., 2013; Subramanian et al., 2005）为每个样本、细胞或 spot 计算 9 个基础通"
+  },
+  {
+   "para": 29,
+   "key": "Rosenberg",
+   "year": "2016",
+   "span": [
+    161,
+    183
+   ],
+   "text": "Rosenberg et al., 2016",
+   "ctx": "与新抗原负荷等生物标志物及临床变量取自配套临床表（Rosenberg et al., 2016; Mariathasan et al., 201"
+  },
+  {
+   "para": 29,
+   "key": "Mariathasan",
+   "year": "2018",
+   "span": [
+    185,
+    209
+   ],
+   "text": "Mariathasan et al., 2018",
+   "ctx": "（Rosenberg et al., 2016; Mariathasan et al., 2018）。这是全部数据中唯一同时具备临床、生物标志物与转"
+  },
+  {
+   "para": 30,
+   "key": "Ke",
+   "year": "2017",
+   "span": [
+    306,
+    321
+   ],
+   "text": "Ke et al., 2017",
+   "ctx": "与 28 维多模态组合用 LightGBM 拟合（Ke et al., 2017），三个单模态模型用逻辑回归作为可解释基线；实现均"
+  },
+  {
+   "para": 30,
+   "key": "Pedregosa",
+   "year": "2011",
+   "span": [
+    362,
+    384
+   ],
+   "text": "Pedregosa et al., 2011",
+   "ctx": "可解释基线；实现均基于 scikit-learn（Pedregosa et al., 2011），并以 class_weight=balance"
+  },
+  {
+   "para": 35,
+   "key": "Johnson",
+   "year": "2007",
+   "span": [
+    46,
+    66
+   ],
+   "text": "Johnson et al., 2007",
+   "ctx": "间存在平台与批次效应，用 pyComBat 校正（Johnson et al., 2007），以队列为 batch、以 response 为"
+  },
+  {
+   "para": 37,
+   "key": "Thakur",
+   "year": "2026",
+   "span": [
+    14,
+    33
+   ],
+   "text": "Thakur et al., 2026",
+   "ctx": "形态学分支使用 TRACE（Thakur et al., 2026；IUCompPath/TRACE，无需授权）提供"
+  },
+  {
+   "para": 37,
+   "key": "Xu",
+   "year": "2024",
+   "span": [
+    188,
+    203
+   ],
+   "text": "Xu et al., 2024",
+   "ctx": "自三个公开的自监督病理基础模型：GigaPath（Xu et al., 2024；slide-level，20x）、CHIEF（W"
+  },
+  {
+   "para": 37,
+   "key": "Wang",
+   "year": "2024",
+   "span": [
+    227,
+    244
+   ],
+   "text": "Wang et al., 2024",
+   "ctx": "4；slide-level，20x）、CHIEF（Wang et al., 2024；10x）与 TiTAN（Ding et al.,"
+  },
+  {
+   "para": 37,
+   "key": "Ding",
+   "year": "2025",
+   "span": [
+    257,
+    274
+   ],
+   "text": "Ding et al., 2025",
+   "ctx": "et al., 2024；10x）与 TiTAN（Ding et al., 2025；20x），三者的泛癌诊断性能已由独立基准评估（C"
+  },
+  {
+   "para": 37,
+   "key": "Campanella",
+   "year": "2025",
+   "span": [
+    298,
+    321
+   ],
+   "text": "Campanella et al., 2025",
+   "ctx": "5；20x），三者的泛癌诊断性能已由独立基准评估（Campanella et al., 2025）。每位患者的多张切片先取嵌入均值聚为患者级表征，"
+  },
+  {
+   "para": 39,
+   "key": "Network",
+   "year": "2014",
+   "span": [
+    111,
+    124
+   ],
+   "text": "Network, 2014",
+   "ctx": "er Genome Atlas Research Network, 2014；仅作转录组预后参考）与 GSE32894（Sjö"
+  },
+  {
+   "para": 39,
+   "key": "Sjödahl",
+   "year": "2012",
+   "span": [
+    146,
+    166
+   ],
+   "text": "Sjödahl et al., 2012",
+   "ctx": "014；仅作转录组预后参考）与 GSE32894（Sjödahl et al., 2012；n=308，224 例可评估生存）。三者随访时长"
+  },
+  {
+   "para": 40,
+   "key": "Davidson-Pilon",
+   "year": "2021",
+   "span": [
+    56,
+    83
+   ],
+   "text": "Davidson-Pilon et al., 2021",
+   "ctx": "内中位数分为高、低两组，用 Cox 比例风险回归（Davidson-Pilon et al., 2021）评估其与总生存的关联，报告 C-index、风险"
+  },
+  {
+   "para": 42,
+   "key": "Lai",
+   "year": "2021",
+   "span": [
+    32,
+    48
+   ],
+   "text": "Lai et al., 2021",
+   "ctx": "信号定位到具体细胞类型，使用 GSE135337（Lai et al., 2021；7 例患者的 8 份样本：7 例原发灶 BC1–"
+  },
+  {
+   "para": 42,
+   "key": "Wolf",
+   "year": "2018",
+   "span": [
+    117,
+    134
+   ],
+   "text": "Wolf et al., 2018",
+   "ctx": "，共 42,823 个细胞），基于 scanpy（Wolf et al., 2018） 按标准流程重注释：质控（n_genes∈[20"
+  },
+  {
+   "para": 46,
+   "key": "Gouin",
+   "year": "2021",
+   "span": [
+    19,
+    37
+   ],
+   "text": "Gouin et al., 2021",
+   "ctx": "信号的空间排布在 GSE171351（Gouin et al., 2021；10x Visium，4,086 个 spots"
+  },
+  {
+   "para": 48,
+   "key": "Lundberg",
+   "year": "2017",
+   "span": [
+    49,
+    71
+   ],
+   "text": "Lundberg and Lee, 2017",
+   "ctx": "ey Additive exPlanations；Lundberg and Lee, 2017）对 full_model 作特征重要性归因，输出"
+  },
+  {
+   "para": 50,
+   "key": "Benjamini",
+   "year": "1995",
+   "span": [
+    81,
+    109
+   ],
+   "text": "Benjamini and Hochberg, 1995",
+   "ctx": "enjamini–Hochberg FDR 校正（Benjamini and Hochberg, 1995）。所有统计检验为双侧，p<0.05（或 FDR<"
+  },
+  {
+   "para": 50,
+   "key": "DeLong",
+   "year": "1988",
+   "span": [
+    229,
+    248
+   ],
+   "text": "DeLong et al., 1988",
+   "ctx": "ROC 曲线的判别力比较采用 DeLong 检验（DeLong et al., 1988；midrank 方差-协方差估计）；模型增量价值"
+  },
+  {
+   "para": 50,
+   "key": "Pencina",
+   "year": "2008",
+   "span": [
+    331,
+    351
+   ],
+   "text": "Pencina et al., 2008",
+   "ctx": "类 NRI）与综合判别改善（IDI，近似正态检验；Pencina et al., 2008），均基于相同样本上的配对 OOF 预测概率计算。"
+  },
+  {
+   "para": 51,
+   "key": "Collins",
+   "year": "2024",
+   "span": [
+    623,
+    643
+   ],
+   "text": "Collins et al., 2024",
+   "ctx": "测模型的开发与报告遵循 TRIPOD+AI 声明（Collins et al., 2024），条目对照见补充表 S9。"
+  },
+  {
+   "para": 60,
+   "key": "Rosenberg",
+   "year": "2016",
+   "span": [
+    23,
+    45
+   ],
+   "text": "Rosenberg et al., 2016",
+   "ctx": "注：队列来源与数据构成：IMvigor210（Rosenberg et al., 2016; Mariathasan et al., 201"
+  },
+  {
+   "para": 60,
+   "key": "Mariathasan",
+   "year": "2018",
+   "span": [
+    47,
+    71
+   ],
+   "text": "Mariathasan et al., 2018",
+   "ctx": "（Rosenberg et al., 2016; Mariathasan et al., 2018）的表达矩阵取自 IMvigor210CoreBi"
+  },
+  {
+   "para": 60,
+   "key": "Damrauer",
+   "year": "2022",
+   "span": [
+    202,
+    223
+   ],
+   "text": "Damrauer et al., 2022",
+   "ctx": "者，SD/PD 为非应答者）；GSE176307（Damrauer et al., 2022）n=87、16 例应答，RNA-seq 经 sa"
+  },
+  {
+   "para": 60,
+   "key": "Grande",
+   "year": "2026",
+   "span": [
+    280,
+    299
+   ],
+   "text": "Grande et al., 2026",
+   "ctx": "为 TPM；GSE328930（DUTRENEO，Grande et al., 2026）n=63、33 例应答，计数矩阵与临床表取自 G"
+  },
+  {
+   "para": 60,
+   "key": "Barrett",
+   "year": "2013",
+   "span": [
+    327,
+    347
+   ],
+   "text": "Barrett et al., 2013",
+   "ctx": "63、33 例应答，计数矩阵与临床表取自 GEO（Barrett et al., 2013）；GSE78220（Hugo et al., 2"
+  },
+  {
+   "para": 60,
+   "key": "Hugo",
+   "year": "2016",
+   "span": [
+    358,
+    375
+   ],
+   "text": "Hugo et al., 2016",
+   "ctx": "t et al., 2013）；GSE78220（Hugo et al., 2016）为 pembrolizumab 治疗的黑色素瘤队"
+  },
+  {
+   "para": 60,
+   "key": "Network",
+   "year": "2014",
+   "span": [
+    480,
+    493
+   ],
+   "text": "Network, 2014",
+   "ctx": "er Genome Atlas Research Network, 2014）与 GSE32894（Sjödahl et al"
+  },
+  {
+   "para": 60,
+   "key": "Sjödahl",
+   "year": "2012",
+   "span": [
+    505,
+    525
+   ],
+   "text": "Sjödahl et al., 2012",
+   "ctx": "Network, 2014）与 GSE32894（Sjödahl et al., 2012；224 例可评估生存）为非 ICI 队列，仅作转"
+  },
+  {
+   "para": 60,
+   "key": "Lai",
+   "year": "2021",
+   "span": [
+    567,
+    583
+   ],
+   "text": "Lai et al., 2021",
+   "ctx": "I 队列，仅作转录组预后参考；GSE135337（Lai et al., 2021）为 7 例患者 8 份样本共 42,823 个细"
+  },
+  {
+   "para": 60,
+   "key": "Gouin",
+   "year": "2021",
+   "span": [
+    632,
+    650
+   ],
+   "text": "Gouin et al., 2021",
+   "ctx": "细胞的单细胞 RNA-seq；GSE171351（Gouin et al., 2021）为 4 例患者 4,086 个 spots 的 "
+  },
+  {
+   "para": 77,
+   "key": "Jiang",
+   "year": "2018",
+   "span": [
+    326,
+    344
+   ],
+   "text": "Jiang et al., 2018",
+   "ctx": "签名（TIDE-exclusion，ssGSEA；Jiang et al., 2018）AUC=0.530，IMvigor210 衍生的"
+  },
+  {
+   "para": 77,
+   "key": "Mariathasan",
+   "year": "2018",
+   "span": [
+    389,
+    413
+   ],
+   "text": "Mariathasan et al., 2018",
+   "ctx": "0 衍生的 T-effector（Teff）签名（Mariathasan et al., 2018）为 0.495，IMPRES 15 基因对签名（"
+  },
+  {
+   "para": 77,
+   "key": "Auslander",
+   "year": "2018",
+   "span": [
+    438,
+    460
+   ],
+   "text": "Auslander et al., 2018",
+   "ctx": "）为 0.495，IMPRES 15 基因对签名（Auslander et al., 2018）为 0.501。需说明四点：(1) 所有对比均在"
+  },
+  {
+   "para": 128,
+   "key": "Lai",
+   "year": "2021",
+   "span": [
+    754,
+    770
+   ],
+   "text": "Lai et al., 2021",
+   "ctx": "上述构成差异来自 GSE135337 数据集本身（Lai et al., 2021），非本研究标注错误。这一分布对机制结论的解读有直"
+  },
+  {
+   "para": 177,
+   "key": "Mariathasan",
+   "year": "2018",
+   "span": [
+    269,
+    293
+   ],
+   "text": "Mariathasan et al., 2018",
+   "ctx": "已报道 CAF 与内皮细胞参与 UC 的免疫耐药（Mariathasan et al., 2018），但较少将其以可计算的通路程序形式纳入预测模型，"
+  },
+  {
+   "para": 177,
+   "key": "Cheng",
+   "year": "2021",
+   "span": [
+    420,
+    438
+   ],
+   "text": "Cheng et al., 2021",
+   "ctx": "道的 SPP1+ 巨噬细胞参与免疫抑制的方向一致（Cheng et al., 2021），提示其可作为探索性靶点；但该阳性富集部分受单个"
+  }
+ ]
+}

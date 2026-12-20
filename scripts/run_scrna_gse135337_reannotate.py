@@ -31,6 +31,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import seaborn as sns
+import _fontsetup  # 运行时注册中文字体，避免缓存导致方框
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
 plt.rcParams["axes.unicode_minus"] = False
 
@@ -57,6 +58,10 @@ cfg = load_config()
 log = blog.get_logger(demo=cfg.is_demo())
 sc.settings.verbosity = 1
 sc.settings.set_figure_params(dpi=300, facecolor="white")
+# set_figure_params 会重置 font.sans-serif，需在此重新应用中文字体（YaHei 已在 _fontsetup 中注册）
+import _fontsetup
+plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "DejaVu Sans"]
+plt.rcParams["axes.unicode_minus"] = False
 
 PROGRAMS = ["immune_effector", "apm", "checkpoint", "myeloid",
             "fibroblast_caf", "endothelial", "immune_exclusion", "tcell_inflamed"]
@@ -320,6 +325,10 @@ def compute_enrichment(adata):
             for k, pool in enumerate(pools):
                 samp[:, k] = pool[rng.integers(len(pool), size=N_PERM)]
             nulls = gm[samp].mean(axis=1)
+            # 保存关键阴性对照的零分布，供图 7C 绘制真实直方图（不再用空面板顶替）
+            if p == "fibroblast_caf" and ct == "Epithelial_tumor":
+                np.save(OUT_M / "_null_fibroblast_caf_Epithelial.npy", nulls)
+                np.save(OUT_M / "_obs_fibroblast_caf_Epithelial.npy", np.array([obs_v]))
             # 经验 p：(命中数+1)/(置换数+1)，避免 p=0 导致 FDR 塌缩为 0
             pval = float(((nulls >= obs_v).sum() + 1) / (N_PERM + 1))
             rows.append({"program": p, "cell_type": ct, "n_cells": n_by_type[ct],
@@ -341,28 +350,43 @@ def compute_enrichment(adata):
     return enr, mean_df, z, n_by_type, adata.obs
 
 
-def make_figures(adata, z, n_by_type):
+def make_figures(adata, z, n_by_type, enr):
     # 组成堆叠柱（每样本）
     comp = adata.obs.groupby(["sample", "cell_type"]).size().reset_index(name="n")
     bio_io.save_df(comp, OUT_M / "scrna_celltype_composition.csv")
     pivot = comp.pivot_table(index="sample", columns="cell_type", values="n", fill_value=0)
     fig, ax = plt.subplots(figsize=(9, 4.5))
     pivot.div(pivot.sum(axis=1), axis=0).plot(kind="bar", stacked=True, ax=ax, colormap="tab20", width=0.7)
-    ax.set_ylabel("Fraction"); ax.set_title(f"GSE135337 cell-type composition ({adata.n_obs} cells, QC+doublet-filtered)")
+    ax.set_ylabel("Fraction")
     ax.legend(bbox_to_anchor=(1.01, 1), loc="upper left", fontsize=7)
     fig.tight_layout(); fig.savefig(OUT_F / "scrna_composition.png", dpi=300); plt.close(fig)
-    # 富集热图（z-score）
-    test_ct = list(z.columns)
-    fig, ax = plt.subplots(figsize=(0.6 * len(test_ct) + 3, 0.55 * len(PROGRAMS) + 2))
-    sns.heatmap(z, annot=True, fmt=".2f", cmap="RdBu_r", center=0, ax=ax, annot_kws={"size": 7})
-    ax.set_title("Program enrichment across cell types (row z-score)")
+    # 富集热图（fold enrichment，与图注/ST2 数值一致，读者可直接验证）
+    fold_wide = enr.pivot(index="program", columns="cell_type", values="fold_enrichment")
+    fold_wide = fold_wide.reindex(index=[p for p in PROGRAMS if p in fold_wide.index])
+    fig, ax = plt.subplots(figsize=(0.6 * len(fold_wide.columns) + 3, 0.55 * len(fold_wide) + 2))
+    sns.heatmap(fold_wide, annot=True, fmt=".2f", cmap="YlOrRd", ax=ax, annot_kws={"size": 7})
     fig.tight_layout(); fig.savefig(OUT_F / "scrna_program_enrichment_heatmap.png", dpi=300); plt.close(fig)
-    # 零分布示意：fibroblast_caf 在 Epithelial_tumor（应不富集）
-    fig, ax = plt.subplots(figsize=(5, 3.5))
-    ax.text(0.5, 0.5, "See scrna_enrichment_nulltest.csv for null distributions",
-            ha="center", va="center", transform=ax.transAxes)
-    ax.set_axis_off()
-    fig.savefig(OUT_F / "scrna_resistance_null_dist.png", dpi=300); plt.close(fig)
+    # 真实零分布直方图：fibroblast_caf 在 Epithelial_tumor（阴性对照，应不富集）
+    null_path = OUT_M / "_null_fibroblast_caf_Epithelial.npy"
+    obs_path = OUT_M / "_obs_fibroblast_caf_Epithelial.npy"
+    if null_path.exists() and obs_path.exists():
+        nulls = np.load(null_path)
+        obs_v = float(np.load(obs_path)[0])
+        fold = obs_v / nulls.mean() if nulls.mean() > 0 else np.nan
+        pval = float(((nulls >= obs_v).sum() + 1) / (len(nulls) + 1))
+        fig, ax = plt.subplots(figsize=(6, 4))
+        ax.hist(nulls, bins=30, color="#4C72B0", alpha=0.8, label="随机匹配基因集零分布 (500 perm)")
+        ax.axvline(obs_v, color="#C44E52", lw=2, label=f"观察值 = {obs_v:.4f}")
+        ax.set_xlabel("随机匹配基因集的均值表达"); ax.set_ylabel("频数")
+        ax.text(0.97, 0.95, f"fold = {fold:.3f}\np = {pval:.3f}\n$n_{{cells}}$ = 31,886",
+                transform=ax.transAxes, ha="right", va="top", fontsize=9,
+                bbox=dict(boxstyle="round", facecolor="white", alpha=0.8))
+        ax.legend(fontsize=8)
+    else:
+        fig, ax = plt.subplots(figsize=(5, 3.5))
+        ax.text(0.5, 0.5, "null distribution not cached", ha="center", va="center", transform=ax.transAxes)
+        ax.set_axis_off()
+    fig.tight_layout(); fig.savefig(OUT_F / "scrna_resistance_null_dist.png", dpi=300); plt.close(fig)
     # UMAP 按细胞类型着色（新增，供审稿看聚类质量）
     try:
         sc.pl.umap(adata, color="cell_type", show=False, save="_celltype.png", title="UMAP by cell type")
@@ -425,7 +449,7 @@ def main():
     t_n = int((adata.obs["cell_type"] == "T_cell").sum())
     log.info(">>> 关键复核：T_cell = %d / %d = %.2f%%（原注释 0.27%%）",
              t_n, adata.n_obs, 100 * t_n / max(adata.n_obs, 1))
-    make_figures(adata, z, n_by_type)
+    make_figures(adata, z, n_by_type, enr)
     log.info("===== 重注释完成 =====")
 
 

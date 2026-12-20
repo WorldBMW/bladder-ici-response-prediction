@@ -20,7 +20,9 @@ def setup_style(font: str = "Microsoft YaHei", style: str = "whitegrid", dpi: in
     sns.set_theme(style=style)
     plt.rcParams["figure.dpi"] = dpi
     plt.rcParams["savefig.dpi"] = dpi
-    plt.rcParams["savefig.bbox"] = "tight"
+    # 禁用 tight：输出物理尺寸精确 = figsize，便于统一全图宽度；
+    # 需要紧凑边距的在 savefig 前 fig.tight_layout()
+    plt.rcParams["savefig.bbox"] = None
     # 中文字体：尝试指定字体，失败则回退默认
     plt.rcParams["font.sans-serif"] = [font, "SimHei", "Arial Unicode MS", "DejaVu Sans"]
     plt.rcParams["axes.unicode_minus"] = False

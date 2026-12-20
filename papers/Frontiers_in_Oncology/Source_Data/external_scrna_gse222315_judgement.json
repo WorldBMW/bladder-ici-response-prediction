@@ -1,0 +1,29 @@
+{
+  "fibroblast_caf_in_Epithelial_tumor": {
+    "fold": 0.22117247018872316,
+    "p": 1.0,
+    "negative_ok": true
+  },
+  "endothelial_in_Epithelial_tumor": {
+    "fold": 0.14903319516830213,
+    "p": 1.0,
+    "negative_ok": true
+  },
+  "immune_exclusion_in_Epithelial_tumor": {
+    "fold": 0.6384595934198107,
+    "p": 0.9880239520958084,
+    "negative_ok": true
+  },
+  "myeloid_in_Macrophage": {
+    "fold": 9.398007354863253,
+    "p": 0.001996007984031936,
+    "positive_ok": true
+  },
+  "myeloid_in_SPP1_macrophage": {
+    "fold": 9.980106664158393,
+    "p": 0.001996007984031936,
+    "positive_ok": true
+  },
+  "dataset": "GSE222315",
+  "annotation": "marker"
+}

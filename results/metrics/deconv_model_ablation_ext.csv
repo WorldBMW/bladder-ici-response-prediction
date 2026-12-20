@@ -1,0 +1,7 @@
+comparison,tag_a,tag_b,auc_a,auc_b,delta_auc,delong_p
+加上皮比例 epithelial increment,clinical+bio+epi,clinical+bio,0.7499680306905371,0.7595268542199488,-0.00955882352941173,0.7213013302258067
+通路 | 上皮 pathway GIVEN epithelial,clinical+bio+epi+pathway,clinical+bio+epi,0.7589194373401534,0.7499680306905371,0.008951406649616356,0.8654507568216137
+加淋巴系比例 lymphoid increment,clinical+bio+lym,clinical+bio,0.7314897698209718,0.7595268542199488,-0.028037084398977008,0.4187881975039267
+通路 | 淋巴系 pathway GIVEN lymphoid,clinical+bio+lym+pathway,clinical+bio+lym,0.7610933503836317,0.7314897698209718,0.02960358056265988,0.5817930167958723
+加全部组成 all-composition increment,clinical+bio+comp,clinical+bio,0.7381393861892583,0.7595268542199488,-0.02138746803069047,0.5458840666274978
+通路 | 全部组成 pathway GIVEN composition,clinical+bio+comp+pathway,clinical+bio+comp,0.7518222506393861,0.7381393861892583,0.013682864450127785,0.7850830795359598

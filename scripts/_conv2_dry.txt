@@ -1,0 +1,82 @@
+文献 34 条，孤儿 [('Kamoun', '2020')]
+
+=== 正文改动 43 处 ===
+p17 | 30%（Sharma et al., 2017），多数                   -> [1]  (吞括号)
+p18 | 切相关（Chen and Mellman, 2017; Mariathasan et al., 2018）：癌相 -> [2, 3]  (吞括号)
+p18 | 未确证（Wu et al., 2026）；本研                       -> [4]  (吞括号)
+p27 | EA；Barbie et al., 2009; Hänzelmann et al., 2013; Subramanian et al., 2005）为每 -> [5–7]
+p29 | 临床表（Rosenberg et al., 2016; Mariathasan et al., 2018）。这是 -> [3, 8]  (吞括号)
+p30 |  拟合（Ke et al., 2017），三个                       -> [9]  (吞括号)
+p30 | arn（Pedregosa et al., 2011），并以                -> [10]  (吞括号)
+p35 |  校正（Johnson et al., 2007），以队                  -> [11]  (吞括号)
+p37 | CE（Thakur et al., 2026；IU                     -> [12]
+p37 | th（Xu et al., 2024；sl                         -> [13]
+p37 | EF（Wang et al., 2024；10                       -> [14]
+p37 | AN（Ding et al., 2025；20                       -> [15]
+p37 | 准评估（Campanella et al., 2025）。每位               -> [16]  (吞括号)
+p39 | 队列，Cancer Genome Atlas Research Network, 2014；仅作 -> [17]
+p39 | 94（Sjödahl et al., 2012；n=                    -> [18]
+p40 | 险回归（Davidson-Pilon et al., 2021）评估其           -> [19]  (吞括号)
+p42 | 37（Lai et al., 2021；7                         -> [20]
+p42 | npy（Wolf et al., 2018） 按标                     -> [21]  (吞括号)
+p46 | 51（Gouin et al., 2021；10                      -> [22]
+p48 | ns；Lundberg and Lee, 2017）对                   -> [23]
+p50 |  校正（Benjamini and Hochberg, 1995）。所有          -> [24]  (吞括号)
+p50 | 检验（DeLong et al., 1988；mi                     -> [25]
+p50 | 检验；Pencina et al., 2008），均                    -> [26]
+p51 |  声明（Collins et al., 2024），条目                  -> [27]  (吞括号)
+p60 | 210（Rosenberg et al., 2016; Mariathasan et al., 2018）的表达 -> [3, 8]  (吞括号)
+p60 | 307（Damrauer et al., 2022）n=8                 -> [28]  (吞括号)
+p60 | EO，Grande et al., 2026）n=                     -> [29]
+p60 | GEO（Barrett et al., 2013）；GS                  -> [30]  (吞括号)
+p60 | 220（Hugo et al., 2016）为 p                     -> [31]  (吞括号)
+p60 | LCA（Cancer Genome Atlas Research Network, 2014）与 G -> [17]  (吞括号)
+p60 | 94（Sjödahl et al., 2012；22                    -> [18]
+p60 | 337（Lai et al., 2021）为 7                      -> [20]  (吞括号)
+p60 | 351（Gouin et al., 2021）为 4                    -> [22]  (吞括号)
+p77 | EA；Jiang et al., 2018）AU                      -> [32]
+p77 | ）签名（Mariathasan et al., 2018）为 0              -> [3]  (吞括号)
+p77 | 对签名（Auslander et al., 2018）为 0                -> [33]  (吞括号)
+t79 | 签名 （Jiang et al., 2018）                       -> [32]  (吞括号)
+t79 | 签名 （Auslander et al., 2018）                   -> [33]  (吞括号)
+t79 | 签名 （Auslander et al., 2018）                   -> [33]  (吞括号)
+t79 | 签名 （Mariathasan et al., 2018）                 -> [3]  (吞括号)
+p128 | 集本身（Lai et al., 2021），非本                      -> [20]  (吞括号)
+p177 | 疫耐药（Mariathasan et al., 2018），但较              -> [3]  (吞括号)
+p177 | 向一致（Cheng et al., 2021），提示                    -> [34]  (吞括号)
+
+=== 新参考文献 ===
+1. Sharma P, Hu-Lieskovan S, Wargo JA, et al. Primary, adaptive, and acquired resistance to cancer immunotherapy. Cell. (2017) 168:707–723. doi: 10.1016/j.cell.2017.01.017
+2. Chen DS, Mellman I. Elements of cancer immunity and the cancer–immune set point. Nature. (2017) 541:321–330. doi: 10.1038/nature21349
+3. Mariathasan S, Turley SJ, Nickles D, et al. TGFβ attenuates tumour response to PD-L1 blockade by contributing to exclusion of T cells. Nature. (2018) 554:544–548. doi: 10.1038/nature25501
+4. Wu Y, Li G, Jiang L, et al. A recurrent cancer-associated fibroblast/TGF-β/endothelial barrier direction is associated with immune exclusion and checkpoint resistance in bladder cancer: a public multi-cohort transcriptomic study. PLoS One. (2026) 21:e0358043. doi: 10.1371/journal.pone.0358043
+5. Barbie DA, Tamayo P, Boehm JS, et al. Systematic RNA interference reveals that oncogenic KRAS-driven cancers require TBK1. Nature. (2009) 462:108–112. doi: 10.1038/nature08460
+6. Hänzelmann S, Castelo R, Guinney J. GSVA: gene set variation analysis for microarray and RNA-seq data. BMC Bioinformatics. (2013) 14:7. doi: 10.1186/1471-2105-14-7
+7. Subramanian A, Tamayo P, Mootha VK, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A. (2005) 102:15545–15550. doi: 10.1073/pnas.0506580102
+8. Rosenberg JE, Hoffman-Censits J, Powles T, et al. Atezolizumab in patients with locally advanced and metastatic urothelial carcinoma who have progressed following treatment with platinum-based chemotherapy: a single-arm, multicentre, phase 2 trial. Lancet. (2016) 387:1909–1920. doi: 10.1016/S0140-6736(16)00561-4
+9. Ke G, Meng Q, Finley T, et al. LightGBM: a highly efficient gradient boosting decision tree. In: Advances in Neural Information Processing Systems 30. (2017) p. 3146–3154.
+10. Pedregosa F, Varoquaux G, Gramfort A, et al. Scikit-learn: machine learning in Python. J Mach Learn Res. (2011) 12:2825–2830.
+11. Johnson WE, Li C, Rabinovic A. Adjusting batch effects in microarray expression data using empirical Bayes methods. Biostatistics. (2007) 8:118–127. doi: 10.1093/biostatistics/kxj037
+12. Thakur S, Kachole S, Bakas S. TRACE: tissue and report atlas of computational embeddings. Mach Learn Biomed Imaging. (2026) 2026:792–812. doi: 10.59275/j.melba.2026-c671
+13. Xu H, Usuyama N, Bagga J, et al. A whole-slide foundation model for digital pathology from real-world data. Nature. (2024) 630:181–188. doi: 10.1038/s41586-024-07441-w
+14. Wang X, Zhao J, Marostica E, et al. A pathology foundation model for cancer diagnosis and prognosis prediction. Nature. (2024) 634:970–978. doi: 10.1038/s41586-024-07894-z
+15. Ding T, Wagner SJ, Song AH, et al. A multimodal whole-slide foundation model for pathology. Nat Med. (2025) 31:3749–3761. doi: 10.1038/s41591-025-03982-3
+16. Campanella G, Chen S, Singh M, et al. A clinical benchmark of public self-supervised pathology foundation models. Nat Commun. (2025) 16:3640. doi: 10.1038/s41467-025-58796-1
+17. Cancer Genome Atlas Research Network. Comprehensive molecular characterization of urothelial bladder carcinoma. Nature. (2014) 507:315–322. doi: 10.1038/nature12965
+18. Sjödahl G, Lauss M, Lövgren K, et al. A molecular taxonomy for urothelial carcinoma. Clin Cancer Res. (2012) 18:3377–3386. doi: 10.1158/1078-0432.CCR-12-0077-T
+19. Davidson-Pilon C, Kalderstam J, et al. lifelines: survival analysis in Python. J Open Source Softw. (2021) 6:2978. doi: 10.21105/joss.02978
+20. Lai H, Cheng X, Liu Q, et al. Single-cell RNA sequencing reveals the epithelial cell heterogeneity and invasive subpopulation in human bladder cancer. Int J Cancer. (2021) 149:2099–2115. doi: 10.1002/ijc.33794
+21. Wolf FA, Angerer P, Theis FJ. SCANPY: large-scale single-cell gene expression data analysis. Genome Biol. (2018) 19:15. doi: 10.1186/s13059-017-1382-0
+22. Gouin KH, Ing N, Plummer JT, et al. An N-Cadherin 2 expressing epithelial cell subpopulation predicts response to surgery, chemotherapy and immunotherapy in bladder cancer. Nat Commun. (2021) 12:4906. doi: 10.1038/s41467-021-25103-7
+23. Lundberg SM, Lee SI. A unified approach to interpreting model predictions. In: Advances in Neural Information Processing Systems 30. (2017) p. 4765–4774.
+24. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. J R Stat Soc Ser B. (1995) 57:289–300. doi: 10.1111/j.2517-6161.1995.tb02031.x
+25. DeLong ER, DeLong DM, Clarke-Pearson DL. Comparing the areas under two or more correlated receiver operating characteristic curves: a nonparametric approach. Biometrics. (1988) 44:837–845. doi: 10.2307/2531595
+26. Pencina MJ, D'Agostino RB Sr, D'Agostino RB Jr, Vasan RS. Evaluating the added predictive ability of a new marker: from area under the ROC curve to reclassification and beyond. Stat Med. (2008) 27:157–172. doi: 10.1002/sim.2929
+27. Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. (2024) 385:e078378. doi: 10.1136/bmj-2023-078378
+28. Damrauer JS, Beckabir W, Klomp J, et al. Collaborative study from the Bladder Cancer Advocacy Network for the genomic analysis of metastatic urothelial cancer. Nat Commun. (2022) 13:6658. doi: 10.1038/s41467-022-33980-9
+29. Grande E, Sibai M, Grases D, et al. Spatial architecture contributes to failure of bulk biomarker-guided neoadjuvant immunotherapy selection in bladder cancer: the DUTRENEO study. Cell Rep Med. (2026) 7:102878. doi: 10.1016/j.xcrm.2026.102878
+30. Barrett T, Wilhite SE, Ledoux P, et al. NCBI GEO: archive for functional genomics data sets—update. Nucleic Acids Res. (2013) 41(D1):D991–D995. doi: 10.1093/nar/gks1193
+31. Hugo W, Zaretsky JM, Sun L, et al. Genomic and transcriptomic features of response to anti-PD-1 therapy in metastatic melanoma. Cell. (2016) 165:35–44. doi: 10.1016/j.cell.2016.02.065
+32. Jiang P, Gu S, Pan D, et al. Signatures of T cell dysfunction and exclusion predict cancer immunotherapy response. Nat Med. (2018) 24:1550–1558. doi: 10.1038/s41591-018-0136-1
+33. Auslander N, Zhang G, Lee J, et al. Robust prediction of response to immune checkpoint blockade therapy in metastatic melanoma. Nat Med. (2018) 24:1545–1549. doi: 10.1038/s41591-018-0157-9
+34. Cheng S, Li Z, Gao R, et al. A pan-cancer single-cell transcriptional atlas of tumor-infiltrating myeloid cells. Cell. (2021) 184:792–809.e23. doi: 10.1016/j.cell.2021.01.010

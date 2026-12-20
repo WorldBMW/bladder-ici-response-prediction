@@ -132,6 +132,8 @@ def main():
     feat_names = joblib.load(cfg.path("out_models") / "response_feature_names.joblib")
     full_model = joblib.load(cfg.path("out_models") / "response_final.joblib")
     train_X_full = train_tab.X[feat_names]
+    from _sklearn_compat import patch_legacy_model  # 兼容旧版 sklearn 工件
+    patch_legacy_model(full_model, train_X_full)
     tr_pids = [str(p) for p in train_tab.patient_ids]
 
     # 共同特征模型：校正后通路分（11）重训
@@ -183,27 +185,35 @@ def main():
     res = pd.DataFrame(rows)
     io.save_df(res, OUT_M / "external_validation_combat_comparison.csv")
 
-    # ---- 图（中文 + 300dpi）----
+    # ---- 图（统一英文科研风格）----
     from sklearn.metrics import roc_curve
-    fig, axes = plt.subplots(1, 2, figsize=(13, 5.0))
+    import sys as _sys
+    _sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import fig_style as _fs
+    _fs.apply()
+    fig, axes = plt.subplots(1, 2, figsize=(6.27, 2.56))
     tags = ["1_full_baseline", "2_pathway_only_baseline", "3_full_ComBat", "4_common_feature_ComBat"]
-    tag_cn = {"1_full_baseline": "full_model（0填充）", "2_pathway_only_baseline": "通路-only（未校正）",
-              "3_full_ComBat": "full_model（ComBat校正）", "4_common_feature_ComBat": "共有特征（ComBat校正）"}
-    palette = ["#C53030", "#2F855A", "#DD6B20", "#2B6CB0"]
+    tag_en = {"1_full_baseline": "full_model (0-fill)",
+              "2_pathway_only_baseline": "pathway-only (uncorrected)",
+              "3_full_ComBat": "full_model (ComBat)",
+              "4_common_feature_ComBat": "common-feature (ComBat)"}
+    palette = [_fs.PALETTE["red"], _fs.PALETTE["green"], _fs.PALETTE["orange"], _fs.PALETTE["blue"]]
     for ax, cid in zip(axes, EXT_COHORTS):
         for tag, c in zip(tags, palette):
             yy, pp = roc[(cid, tag)]
             fpr, tpr, _ = roc_curve(yy, pp)
-            ax.plot(fpr, tpr, color=c, lw=1.8, label=f"{tag_cn[tag]} (AUC={binary_metrics(yy,pp)['auc']:.3f})")
-        ax.plot([0, 1], [0, 1], "k--", alpha=0.4, label="随机")
-        ax.set_xlabel("1 - 特异度 (FPR)"); ax.set_ylabel("敏感度 (TPR)")
-        ax.set_title(f"{cid}（n={len(yy)}）"); ax.legend(fontsize=7.5, loc="lower right")
-        for s in ["top", "right"]: ax.spines[s].set_visible(False)
-    fig.suptitle("图 6  外部验证 ROC：full_model vs 共有特征 vs ComBat 批次校正", y=1.02, fontsize=13, fontweight="bold")
-    fig.tight_layout(); fig.savefig(OUT_F / "external_combat_roc.png", dpi=300, bbox_inches="tight"); plt.close(fig)
+            ax.plot(fpr, tpr, color=c, lw=1.9, label=f"{tag_en[tag]} (AUC={binary_metrics(yy,pp)['auc']:.3f})")
+        ax.plot([0, 1], [0, 1], "--", color=_fs.PALETTE["gray"], alpha=0.7, label="Reference")
+        ax.set_xlabel("1 \u2212 Specificity (FPR)"); ax.set_ylabel("Sensitivity (TPR)")
+        ax.set_title(f"{cid} (n={len(yy)})")
+        ax.legend(fontsize=7.2, loc="lower right", frameon=True)
+        _fs.style_ax(ax)
+    fig.tight_layout()
+    fig.savefig(OUT_F / "external_combat_roc.png", dpi=300, facecolor="white")
+    plt.close(fig)
 
     pivot = res.pivot(index="cohort", columns="model", values="auc")[tags]
-    fig, ax = plt.subplots(figsize=(9, 4.2))
+    fig, ax = plt.subplots(figsize=(6.27, 2.93))
     x = np.arange(len(pivot.index)); w = 0.2
     for i, col in enumerate(pivot.columns):
         ax.bar(x + (i - 1.5) * w, pivot[col].values, w, label=col)

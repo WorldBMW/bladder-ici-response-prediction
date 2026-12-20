@@ -1,0 +1,189 @@
+=== 正文中的引用候选 (含 et al. 或 年份) ===
+total hits 145
+11 | GSE 1763 || 维特征构建 LightGBM 模型，患者级嵌套交叉验证；在 GSE176307、GSE328930 与黑色素瘤队列
+11 | GSE 3289 || tGBM 模型，患者级嵌套交叉验证；在 GSE176307、GSE328930 与黑色素瘤队列 GSE78220 
+11 | GSE 7822 || 在 GSE176307、GSE328930 与黑色素瘤队列 GSE78220 上做外部检验；以 GSE135337
+11 | GSE 1353 || 930 与黑色素瘤队列 GSE78220 上做外部检验；以 GSE135337 单细胞定位信号来源并在 GSE16
+11 | GSE 1693 || 做外部检验；以 GSE135337 单细胞定位信号来源并在 GSE169379、GSE222315 重复，辅以 G
+11 | GSE 2223 || E135337 单细胞定位信号来源并在 GSE169379、GSE222315 重复，辅以 GSE171351 空
+11 | GSE 1713 || 源并在 GSE169379、GSE222315 重复，辅以 GSE171351 空间转录组、TCGA-BLCA 形
+17 | Sharma et al. 2017 || PD-L1 高表达人群中，客观缓解率也仅约 20%–30%（Sharma et al., 2017），多数患者存在原发耐药；加之免疫相关不良
+18 | Chen and Mellman 2017 || or microenvironment, TME）密切相关（Chen and Mellman, 2017; Mariathasan et al.
+18 | Mariathasan et al. 2018 || ）密切相关（Chen and Mellman, 2017; Mariathasan et al., 2018）：癌相关成纤维细胞（CAF）、内皮细胞与
+18 | Wu et al. 2026 || 境，在常规转录组与 10x Visium 分辨率下尚未确证（Wu et al., 2026）；本研究亦未检出空间排斥（见 3.10）
+20 | GSE 1353 || RACE 病理基础模型嵌入检验形态学模态的增量价值；最后以 GSE135337 与 GSE171351 为载体，用
+20 | GSE 1713 || 入检验形态学模态的增量价值；最后以 GSE135337 与 GSE171351 为载体，用非循环检验（程序分—应答
+25 | GSE 1763 || 异（IMvigor210 为 RNA-seq counts，GSE176307 为 salmon 定量 TPM，G
+25 | GSE 3289 || nts，GSE176307 为 salmon 定量 TPM，GSE328930 为 counts），使后续通路打分
+25 | GSE 1713 ||  scanpy 单独质控与标准化（见 2.7），后者直接对 GSE171351 提供的合并 h5ad 对象打分（见
+27 | Barbie et al. 2009 || 度后的表达矩阵为输入，用单样本基因集富集分析（ssGSEA；Barbie et al., 2009; Hänzelmann et al.,
+27 | Hänzelmann et al. 2013 || 析（ssGSEA；Barbie et al., 2009; Hänzelmann et al., 2013; Subramanian et al.
+27 | Subramanian et al. 2005 || 009; Hänzelmann et al., 2013; Subramanian et al., 2005）为每个样本、细胞或 spot 计算 9 
+29 | Rosenberg et al. 2016 || C/TC 与新抗原负荷等生物标志物及临床变量取自配套临床表（Rosenberg et al., 2016; Mariathasan et al.
+29 | Mariathasan et al. 2018 || 配套临床表（Rosenberg et al., 2016; Mariathasan et al., 2018）。这是全部数据中唯一同时具备临床、生物标
+30 | Ke et al. 2017 || odel 与 28 维多模态组合用 LightGBM 拟合（Ke et al., 2017），三个单模态模型用逻辑回归作为可解释基线
+30 | Pedregosa et al. 2011 || 辑回归作为可解释基线；实现均基于 scikit-learn（Pedregosa et al., 2011），并以 class_weight=bal
+34 | GSE 1763 || 并以一个跨癌种队列作对照，构成与数据来源见表 1 及其表注：GSE176307（atezolizumab；n=87
+34 | GSE 3289 || 07（atezolizumab；n=87，16 例应答）与 GSE328930（DUTRENEO，新辅助 durv
+34 | GSE 7822 || mumab；n=63，33 例应答）为膀胱癌 ICI 队列；GSE78220（pembrolizumab；n=27
+34 | PCD 4989 || n=27）为黑色素瘤队列，仅用于考察模型跨癌种套用的可行性。PCD4989g 与 IMmotion150 的原始数
+35 | Johnson et al. 2007 || 训练队列之间存在平台与批次效应，用 pyComBat 校正（Johnson et al., 2007），以队列为 batch、以 respon
+35 | GSE 1763 || 。为判断外部泛化偏差来自“字段缺失”还是“信号不迁移”，在 GSE176307 中并列比较四种策略：(1) ful
+37 | Thakur et al. 2026 || 形态学分支使用 TRACE（Thakur et al., 2026；IUCompPath/TRACE，无需
+37 | Xu et al. 2024 || 推。特征取自三个公开的自监督病理基础模型：GigaPath（Xu et al., 2024；slide-level，20x）、CH
+37 | Wang et al. 2024 || , 2024；slide-level，20x）、CHIEF（Wang et al., 2024；10x）与 TiTAN（Ding et
+37 | Ding et al. 2025 || Wang et al., 2024；10x）与 TiTAN（Ding et al., 2025；20x），三者的泛癌诊断性能已由独立基
+37 | Campanella et al. 2025 || , 2025；20x），三者的泛癌诊断性能已由独立基准评估（Campanella et al., 2025）。每位患者的多张切片先取嵌入均值聚为患者
+39 | Network 2014 || ，Cancer Genome Atlas Research Network, 2014；仅作转录组预后参考）与 GSE3289
+39 | GSE 3289 || rch Network, 2014；仅作转录组预后参考）与 GSE32894（Sjödahl et al., 20
+39 | Sjödahl et al. 2012 || rk, 2014；仅作转录组预后参考）与 GSE32894（Sjödahl et al., 2012；n=308，224 例可评估生存）。三
+40 | Davidson-Pilon et al. 2021 || e）按队列内中位数分为高、低两组，用 Cox 比例风险回归（Davidson-Pilon et al., 2021）评估其与总生存的关联，报告 C-inde
+42 | GSE 1353 || 为把通路程序的信号定位到具体细胞类型，使用 GSE135337（Lai et al., 2021；
+42 | Lai et al. 2021 || 通路程序的信号定位到具体细胞类型，使用 GSE135337（Lai et al., 2021；7 例患者的 8 份样本：7 例原发灶
+42 | Wolf et al. 2018 || 织 BCN，共 42,823 个细胞），基于 scanpy（Wolf et al., 2018） 按标准流程重注释：质控（n_genes
+43 | GSE 1693 || 定位是否只成立于单一数据集，另取两个独立的膀胱癌单细胞队列：GSE169379（26 份样本）与 GSE22231
+43 | GSE 2223 || 立的膀胱癌单细胞队列：GSE169379（26 份样本）与 GSE222315（9 例肿瘤与 4 例正常组织）。两
+44 | GSE 1693 || 例的谱系评分。该评分是相对富集而非细胞比例：本研究亦尝试以 GSE169379（含 CAF 与内皮亚型）为参考谱做
+46 | GSE 1713 || 信号的空间排布在 GSE171351（Gouin et al., 202
+46 | Gouin et al. 2021 || 信号的空间排布在 GSE171351（Gouin et al., 2021；10x Visium，4,086 个 
+48 | Lundberg and Lee 2017 || SHapley Additive exPlanations；Lundberg and Lee, 2017）对 full_model 作特征重要性归
+50 | Benjamini and Hochberg 1995 || 验采用 Benjamini–Hochberg FDR 校正（Benjamini and Hochberg, 1995）。所有统计检验为双侧，p<0.05（或 
+50 | DeLong et al. 1988 || 算。配对 ROC 曲线的判别力比较采用 DeLong 检验（DeLong et al., 1988；midrank 方差-协方差估计）；模
+50 | Pencina et al. 2008 || 为阈值的分类 NRI）与综合判别改善（IDI，近似正态检验；Pencina et al., 2008），均基于相同样本上的配对 OOF 预测概
+50 | GSE 1763 || 免循环富集论证，对每个通路程序在 IMvigor210 与 GSE176307 上作单变量逻辑回归，检验其每样本 
+51 | Collins et al. 2024 || (7) 预测模型的开发与报告遵循 TRIPOD+AI 声明（Collins et al., 2024），条目对照见补充表 S9。
+55 | GSE 1763 || IMvigor210（n=298 可评估）；外部应答验证用 GSE176307 与 GSE328930；跨癌种验证
+55 | GSE 3289 || =298 可评估）；外部应答验证用 GSE176307 与 GSE328930；跨癌种验证用 GSE78220；生
+55 | GSE 7822 ||  GSE176307 与 GSE328930；跨癌种验证用 GSE78220；生存终点用 UC_GENOME、TC
+55 | GSE 3289 || 0；生存终点用 UC_GENOME、TCGA-BLCA 与 GSE32894；机制验证用 GSE135337（单细
+55 | GSE 1353 || ME、TCGA-BLCA 与 GSE32894；机制验证用 GSE135337（单细胞）与 GSE171351（空
+55 | GSE 1713 || SE32894；机制验证用 GSE135337（单细胞）与 GSE171351（空间），另以 GSE169379 
+55 | GSE 1693 || 135337（单细胞）与 GSE171351（空间），另以 GSE169379 与 GSE222315 两个单细胞
+55 | GSE 2223 ||  GSE171351（空间），另以 GSE169379 与 GSE222315 两个单细胞队列对细胞类型定位做跨数
+55 | GSE 1763 || 者数与用途见表 1。训练集应答率为 22.8%；外部队列中 GSE176307 为 18.4%（16/87），GS
+55 | GSE 3289 || 部队列中 GSE176307 为 18.4%（16/87），GSE328930（DUTRENEO 新辅助）为 52
+57 | Bootstrap 1000 ||  25 个形态学主成分，采用患者级嵌套 5×5 交叉验证与 Bootstrap 1000 次评估，辅以校准与 SHAP 可解释性
+60 | Rosenberg et al. 2016 || 注：队列来源与数据构成：IMvigor210（Rosenberg et al., 2016; Mariathasan et al.
+60 | Mariathasan et al. 2018 || or210（Rosenberg et al., 2016; Mariathasan et al., 2018）的表达矩阵取自 IMvigor210Co
+60 | GSE 1763 || 估应答标签（CR/PR 为应答者，SD/PD 为非应答者）；GSE176307（Damrauer et al., 
+60 | Damrauer et al. 2022 || R 为应答者，SD/PD 为非应答者）；GSE176307（Damrauer et al., 2022）n=87、16 例应答，RNA-seq 
+60 | GSE 3289 ||  例应答，RNA-seq 经 salmon 定量为 TPM；GSE328930（DUTRENEO，Grande e
+60 | Grande et al. 2026 || on 定量为 TPM；GSE328930（DUTRENEO，Grande et al., 2026）n=63、33 例应答，计数矩阵与临床表
+60 | Barrett et al. 2013 || 26）n=63、33 例应答，计数矩阵与临床表取自 GEO（Barrett et al., 2013）；GSE78220（Hugo et al
+60 | GSE 7822 || 表取自 GEO（Barrett et al., 2013）；GSE78220（Hugo et al., 2016）
+60 | Hugo et al. 2016 || arrett et al., 2013）；GSE78220（Hugo et al., 2016）为 pembrolizumab 治疗的黑
+60 | Network 2014 || （Cancer Genome Atlas Research Network, 2014）与 GSE32894（Sjödahl e
+60 | GSE 3289 || tlas Research Network, 2014）与 GSE32894（Sjödahl et al., 20
+60 | Sjödahl et al. 2012 || arch Network, 2014）与 GSE32894（Sjödahl et al., 2012；224 例可评估生存）为非 ICI 队
+60 | GSE 1353 || 24 例可评估生存）为非 ICI 队列，仅作转录组预后参考；GSE135337（Lai et al., 2021）
+60 | Lai et al. 2021 || 为非 ICI 队列，仅作转录组预后参考；GSE135337（Lai et al., 2021）为 7 例患者 8 份样本共 42,82
+60 | GSE 1713 || 8 份样本共 42,823 个细胞的单细胞 RNA-seq；GSE171351（Gouin et al., 202
+60 | Gouin et al. 2021 || 823 个细胞的单细胞 RNA-seq；GSE171351（Gouin et al., 2021）为 4 例患者 4,086 个 spot
+60 | GSE 1693 || 86 个 spots 的 10x Visium 空间转录组；GSE169379 与 GSE222315 为单细胞外
+60 | GSE 2223 ||  10x Visium 空间转录组；GSE169379 与 GSE222315 为单细胞外部复现队列（分别为 26
+60 | GSE 1763 || 对细胞类型定位的方向一致性（见 2.7、3.9）。另需说明：GSE176307 与 GSE328930 的表达矩阵
+60 | GSE 3289 || 性（见 2.7、3.9）。另需说明：GSE176307 与 GSE328930 的表达矩阵分别含 88 与 66 
+77 | Jiang et al. 2018 || 的免疫排斥签名（TIDE-exclusion，ssGSEA；Jiang et al., 2018）AUC=0.530，IMvigor210
+77 | Mariathasan et al. 2018 || gor210 衍生的 T-effector（Teff）签名（Mariathasan et al., 2018）为 0.495，IMPRES 15 基因
+77 | Auslander et al. 2018 ||  2018）为 0.495，IMPRES 15 基因对签名（Auslander et al., 2018）为 0.501。需说明四点：(1) 所有
+87 | GSE 1763 || 证队列中，full_model 的 AUC 明显低于训练集：GSE176307 AUC = 0.462（95% C
+87 | GSE 3289 || 95% CI 0.300–0.632，CI 跨越 0.5），GSE328930 AUC = 0.441（CI 0.
+87 | GSE 1763 || 标志物的模型直接套用于字段不完整队列这一操作本身的产物。在 GSE176307 中，39 个特征里有 26 个因该
+87 | GSE 3289 || 估条件下的伪影参考值，既不作性能下界，也不作泛化能力的证据；GSE328930 的直接套用结果（0.441）亦受同
+88 | GSE 1763 || mmon-feature 模型，无 0 填充）重新评估：在 GSE176307 中，该模型 AUC 为 0.741
+89 | GSE 1763 || 0.061、HL p<0.001，见补充表 S7），与外部 GSE176307 的 0.741 形成明显差异——外
+89 | GSE 1763 || 协变量的敏感性分析结果随代码仓库一并提供）：去除该协变量后，GSE176307 的 full_ComBat AUC
+89 | GSE 3289 || ature_ComBat 由 0.741 变为 0.747，GSE328930 的 common-feature_
+89 | GSE 3289 || 外部归因结果作为数据缺失偏差的演示与后续完整数据验证的依据；GSE328930 上的接近随机表现（见下文）亦支持这
+90 | GSE 3289 || 在 GSE328930（DUTRENEO）中，full_m
+90 | GSE 1763 || 以否定模型的应答预测能力。即便如此，该队列的接近随机结果与 GSE176307 的 0.741 方向相反，说明转录
+92 | GSE 1763 || n-feature 通路模型及 pyComBat 校正后在 GSE176307 与 GSE328930 的表现（外
+92 | GSE 3289 || 模型及 pyComBat 校正后在 GSE176307 与 GSE328930 的表现（外部队列 39 个模型特征
+97 | GSE 3289 || \* GSE328930 经 pyComBat 校正后 fu
+99 | GSE 7822 || ll_model 应用于黑色素瘤 anti-PD-1 队列 GSE78220（n=27），AUC = 0.481（
+104 | GSE 3289 || GSE32894（n=224）：C-index = 0
+105 | GSE 3289 || ，且方向在不同队列间并不完全一致——UC_GENOME 与 GSE32894 中高分趋势对应更长生存，而 TCGA
+127 | GSE 1763 ||  在训练队列 IMvigor210（n=298）与外部队列 GSE176307（n=87）上，对每个通路/免疫程序
+127 | GSE 1763 || .72，p=0.023），fibroblast_caf 在 GSE176307 中与应答显著负相关（OR=0.60
+127 | GSE 1763 || 趋势（IMvigor210 OR=0.78，p=0.076；GSE176307 OR=0.65，p=0.101）；
+127 | GSE 1763 || 176307 OR=0.65，p=0.101）；apm 在 GSE176307 呈正向趋势（OR=2.39，p=0
+128 | GSE 1353 || (2) 细胞类型定位（GSE135337）：阴性对照结论。 fibrobla
+128 | GSE 1353 || 与基质而非肿瘤上皮。为回应单细胞注释可靠性的质疑，本研究对 GSE135337 按 scanpy 标准流程重注释：
+128 | GSE 1353 || （5,094/5,097，99.9%）——上述构成差异来自 GSE135337 数据集本身（Lai et al.,
+128 | Lai et al. 2021 || 9%）——上述构成差异来自 GSE135337 数据集本身（Lai et al., 2021），非本研究标注错误。这一分布对机制结论的
+129 | GSE 1693 || 跨数据集复现（GSE169379、GSE222315）。 上述定位若
+129 | GSE 2223 || 跨数据集复现（GSE169379、GSE222315）。 上述定位若只成立于单一数据集，
+129 | GSE 1693 || 为此在两个独立膀胱癌单细胞队列中按同一基因集、同一检验重复：GSE169379（26 份样本，肿瘤上皮 37,53
+129 | GSE 2223 || 9379（26 份样本，肿瘤上皮 37,531 个细胞）与 GSE222315（9 例肿瘤与 4 例正常组织，肿瘤
+129 | GSE 1353 || 0.002），为阴性对照提供了同一数据集内的正向对照，也使 GSE135337 中 n=22 的平滑肌结果不再依赖
+140 | GSE 1713 || 在 GSE171351（4,086 spots / 4 例
+146 | GSE 1713 || 。A：屏障程序与免疫效应程序在组织中的分布（A1–D1 为 GSE171351 数据集的 4 张 Visium 组
+171 | GSE 1693 || .033，p=1.000）。这一格局在另两个独立单细胞队列（GSE169379 的 37,531 个肿瘤上皮细胞、
+171 | GSE 2223 || 队列（GSE169379 的 37,531 个肿瘤上皮细胞、GSE222315 的 29,598 个）中方向一致，
+177 | Mariathasan et al. 2018 || 。既往研究已报道 CAF 与内皮细胞参与 UC 的免疫耐药（Mariathasan et al., 2018），但较少将其以可计算的通路程序形式纳入预
+177 | Cheng et al. 2021 || ，与既往报道的 SPP1+ 巨噬细胞参与免疫抑制的方向一致（Cheng et al., 2021），提示其可作为探索性靶点；但该阳性富集部
+183 | GSE 1763 || ）与 common-feature 模型（无 0 填充）在 GSE176307 中的表现（0.462 vs 0.7
+186 | GSE 1763 ||  外部队列无法评估 full 模型，外部验证绑定在单一口径：GSE176307（n=87）与 GSE328930（
+186 | GSE 3289 || ，外部验证绑定在单一口径：GSE176307（n=87）与 GSE328930（n=63）缺失 26/39 个特征
+186 | PCD 4989 || 整临床与生物标志物数据的大队列评估；样本量小使亚组精度有限，PCD4989g 与 IMmotion150 因受控访
+188 | GSE 1353 || 列均未接受 ICI 治疗，复现的是信号来源方向而非应答预测；GSE135337 质控后 T 细胞仅 1.3%（52
+188 | GSE 1693 || 旁组织，SPP1+ 巨噬细胞的阳性富集部分受该单一样本驱动；GSE169379 与 GSE222315 的注释基于
+188 | GSE 2223 || 细胞的阳性富集部分受该单一样本驱动；GSE169379 与 GSE222315 的注释基于 marker 规则而未
+192 | PCD 4989 || 整临床与生物标志物数据的多中心 ICI 队列（如受控访问的 PCD4989g、IMmotion150 及国内前瞻性
+200 | GSE 1763 || ： 本研究为对已公开、去标识化数据集（IMvigor210、GSE176307、GSE328930、GSE7822
+200 | GSE 3289 || 、去标识化数据集（IMvigor210、GSE176307、GSE328930、GSE78220、TCGA-BLC
+200 | GSE 7822 || Mvigor210、GSE176307、GSE328930、GSE78220、TCGA-BLCA、UC_GENOM
+200 | GSE 1353 || 、GSE78220、TCGA-BLCA、UC_GENOME、GSE135337、GSE171351、GSE3289
+200 | GSE 1713 || TCGA-BLCA、UC_GENOME、GSE135337、GSE171351、GSE32894）的二次分析，未开
+200 | GSE 3289 || UC_GENOME、GSE135337、GSE171351、GSE32894）的二次分析，未开展新的人体或动物实验
+206 | EGAS 0000 ||  本研究所用原始数据均来自公开数据库：IMvigor210（EGAS00001002556 及作者公开发布的 R 数
+206 | GSE 1763 || AS00001002556 及作者公开发布的 R 数据包）、GSE176307、GSE328930、GSE7822
+206 | GSE 3289 || 556 及作者公开发布的 R 数据包）、GSE176307、GSE328930、GSE78220、GSE13533
+206 | GSE 7822 || 布的 R 数据包）、GSE176307、GSE328930、GSE78220、GSE135337、GSE17135
+206 | GSE 1353 || 、GSE176307、GSE328930、GSE78220、GSE135337、GSE171351、GSE3289
+206 | GSE 1713 || 、GSE328930、GSE78220、GSE135337、GSE171351、GSE32894、GSE16937
+206 | GSE 3289 || 、GSE78220、GSE135337、GSE171351、GSE32894、GSE169379、GSE22231
+206 | GSE 1693 || 、GSE135337、GSE171351、GSE32894、GSE169379、GSE222315（NCBI Ge
+206 | GSE 2223 || 、GSE171351、GSE32894、GSE169379、GSE222315（NCBI Gene Express
+
+=== 参考文献条目 key ===
+210 | Auslander N | 2018
+211 | Barbie DA | 2009
+212 | Barrett T | 2013
+213 | Benjamini Y and Hochberg Y | 1995
+214 | Campanella G | 2025
+215 | Cancer Genome Atlas Research Network | 2014
+216 | Chen DS and Mellman I | 2017
+217 | Cheng S | 2021
+218 | Collins GS | 2024
+219 | Damrauer JS | 2022
+220 | Davidson-Pilon C | 2021
+221 | DeLong ER | 1988
+222 | Ding T | 2025
+223 | Gouin KH | 2021
+224 | Grande E | 2026
+225 | Hänzelmann S | 2013
+226 | Hugo W | 2016
+227 | Jiang P | 2018
+228 | Johnson WE | 2007
+229 | Kamoun A | 2020
+230 | Ke G | 2017
+231 | Lai H | 2021
+232 | Lundberg SM and Lee SI | 2017
+233 | Mariathasan S | 2018
+234 | Pedregosa F | 2011
+235 | Pencina MJ | 2008
+236 | Rosenberg JE | 2016
+237 | Sharma P | 2017
+238 | Sjödahl G | 2012
+239 | Subramanian A | 2005
+240 | Thakur S | 2026
+241 | Wang X | 2024
+242 | Wolf FA | 2018
+243 | Wu Y | 2026
+244 | Xu H | 2024
+
+=== 正文引用年份集合 ===
+['0000', '1000', '1353', '1693', '1713', '1763', '1988', '1995', '2005', '2007', '2008', '2009', '2011', '2012', '2013', '2014', '2016', '2017', '2018', '2021', '2022', '2024', '2025', '2026', '2223', '3289', '4989', '7822']
+=== 列表年份集合 ===
+['1988', '1995', '2005', '2007', '2008', '2009', '2011', '2012', '2013', '2014', '2016', '2017', '2018', '2020', '2021', '2022', '2024', '2025', '2026']

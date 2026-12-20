@@ -18,6 +18,7 @@ import json
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import _fontsetup  # 运行时注册中文字体，避免缓存导致方框
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
 plt.rcParams["axes.unicode_minus"] = False
 
@@ -105,13 +106,12 @@ def exp_b_cohort_consistency(cfg, log):
     # 箱线图（中文 + 统一配色 + 300dpi）
     fig, ax = plt.subplots(figsize=(7.5, 5.0))
     data = [dist_data[k] for k in dist_data]
-    bp = ax.boxplot(data, labels=list(dist_data.keys()), patch_artist=True, showfliers=False,
+    bp = ax.boxplot(data, tick_labels=list(dist_data.keys()), patch_artist=True, showfliers=False,
                     medianprops=dict(color="#C53030", lw=2))
     palette = ["#2B6CB0", "#2F855A", "#DD6B20", "#805AD5"]
     for patch, c in zip(bp["boxes"], palette * 2):
         patch.set_facecolor(c); patch.set_alpha(0.75); patch.set_edgecolor("white")
     ax.set_ylabel("耐药程序分 (Resistance program score)")
-    ax.set_title("图 10  各队列耐药程序分分布")
     ax.axhline(0, color="#9CA3AF", ls="--", lw=0.9)
     for s in ["top", "right"]: ax.spines[s].set_visible(False)
     fig.tight_layout()
@@ -140,6 +140,8 @@ def exp_c_shap(cfg, log):
     if hasattr(inner, "steps"):
         pre = Pipeline(inner.steps[:-1])
         clf = inner.steps[-1][1]
+        from _sklearn_compat import patch_legacy_model  # 兼容旧版 sklearn 工件
+        patch_legacy_model(model, X)
         X_in = pre.transform(X)
         sel = getattr(inner, "named_steps", {}).get("feat")
         if sel is not None and hasattr(sel, "get_support"):
@@ -172,10 +174,9 @@ def exp_c_shap(cfg, log):
     io.save_df(imp, OUT_METRICS / "feature_importance_shap.csv")
     log.info("TOP5 特征:\n%s", imp.head(5).to_string(index=False))
 
-    # 2) beeswarm 图（300dpi + 中文标题）
+    # 2) beeswarm 图（300dpi，无内嵌标题；标题见图注）
     fig = plt.figure(figsize=(10, 7))
     shap.summary_plot(sv, X_in_df, feature_names=selected_names, show=False, max_display=15)
-    plt.title("图 20  SHAP 特征重要性蜂群图（full_model，IMvigor210）", fontsize=14, fontweight="bold", pad=12)
     plt.tight_layout()
     plt.savefig(OUT_FIGURES / "shap_beeswarm.png", dpi=300, bbox_inches="tight")
     plt.close("all")
@@ -185,7 +186,6 @@ def exp_c_shap(cfg, log):
     fig, ax = plt.subplots(figsize=(7, 5.5))
     ax.barh(top["feature"], top["mean_abs_shap"], color="#4C72B0")
     ax.set_xlabel("mean(|SHAP value|)")
-    ax.set_title("Feature importance (SHAP, IMvigor210 OOF)")
     fig.tight_layout()
     fig.savefig(OUT_FIGURES / "feature_importance_bar.png", dpi=300)
     plt.close(fig)

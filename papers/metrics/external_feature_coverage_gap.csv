@@ -14,9 +14,6 @@ smoking_PREVIOUS,False,0.0
 metastasis_sites_LN Only,False,0.0
 metastasis_sites_Liver,False,0.0
 metastasis_sites_Visceral,False,0.0
-age_(less than) 1 year,False,0.0
-age_1-2 years,False,0.0
-age_more than 2 years,False,0.0
 prior_platinum_N,False,0.0
 prior_platinum_Y,False,0.0
 Sample collected pre-platinum_N,False,0.0

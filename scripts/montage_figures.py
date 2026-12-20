@@ -1,19 +1,28 @@
-"""为图表压缩生成多面板合并图（Frontiers 投稿用）。
+"""多面板合并图。
 
-从 outputs/figures 读取现有单图，按布局拼接并加 (A)(B)(C) 面板标签，
-写入 outputs/figures/（再同步到 results/figures 与 papers/figures）。
-不改动原始单图。
+布局策略（避免 panel 被压扁 / 尺寸不一致 / docx 嵌入后过扁）：
+  - 竖向堆叠 (ncol=1, 如图4)：aspect-aware，按每张图真实宽高比分配行高，
+    保证 panel B（39 标签）获得足够高度、不变形。
+  - 横向并列 (ncol>1, 如图6/7/SF9)：固定画布（每列 ~3.7in + 间距，高 4.8in），
+    等宽栅格 + imshow 保比例居中；嵌入 docx 时按 6.3in 宽缩放后高度适中（~2.5in）。
+  - 所有面板统一左上角 (A)/(B)/(C) 粗体标签。
 """
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
+import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "outputs" / "figures"
 DST = ROOT / "outputs" / "figures"
 DST.mkdir(parents=True, exist_ok=True)
+
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fig_style
+fig_style.apply()
 
 
 def load(name):
@@ -24,44 +33,53 @@ def load(name):
     raise FileNotFoundError(name)
 
 
-def montage(images, labels, out_name, ncol=None, figsize=None):
+def montage(images, labels, out_name, ncol=None, base=None, gap=0.06):
     n = len(images)
     ncol = ncol or n
     nrow = (n + ncol - 1) // ncol
-    if figsize is None:
-        figsize = (4.2 * ncol, 4.0 * nrow)
-    fig = plt.figure(figsize=figsize)
-    for i, (img, lab) in enumerate(zip(images, labels)):
-        ax = fig.add_subplot(nrow, ncol, i + 1)
-        ax.imshow(img)
-        ax.axis("off")
-        ax.set_title(f"({lab})", fontsize=14, fontweight="bold", loc="left", pad=4)
-    fig.subplots_adjust(left=0.01, right=0.99, top=0.95, bottom=0.01, wspace=0.02, hspace=0.06)
-    fig.savefig(DST / out_name, dpi=300, bbox_inches="tight")
+
+    if ncol == 1:
+        # 竖向：aspect-aware，宽度固定 base，行高按图真实比例分配
+        W = base or 7.6
+        aspects = [im.shape[0] / im.shape[1] for im in images]
+        H = W * sum(aspects) + 0.5 * nrow
+        fig = plt.figure(figsize=(W, H))
+        gs = fig.add_gridspec(nrow, 1, height_ratios=aspects, hspace=gap)
+        for i, (img, lab) in enumerate(zip(images, labels)):
+            ax = fig.add_subplot(gs[i, 0]); ax.imshow(img); ax.axis("off")
+            fig_style.panel_label(ax, lab, x=0.0, y=1.01)
+    else:
+        # 横向：固定画布，等宽列，imshow 保比例居中
+        col_w = 3.7
+        W = col_w * ncol + 0.5 * (ncol + 1)
+        H = 4.8
+        fig = plt.figure(figsize=(W, H))
+        gs = fig.add_gridspec(nrow, ncol, wspace=gap)
+        for i, (img, lab) in enumerate(zip(images, labels)):
+            r, c = divmod(i, ncol)
+            ax = fig.add_subplot(gs[r, c]); ax.imshow(img); ax.axis("off")
+            fig_style.panel_label(ax, lab, x=0.0, y=1.01)
+    fig.savefig(DST / out_name, dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
-    print(f"saved {out_name}")
+    print(f"saved {out_name}  (figsize={W:.1f}x{H:.1f})")
 
 
-# ---- 主图 4: 外部验证 ROC + 特征覆盖缺口（2 面板）----
-montage([load("external_combat_roc.png"), load("external_feature_coverage.png")],
-        ["A", "B"], "fig4_external_combined.png", ncol=2, figsize=(11, 4.6))
+# 主图 4：现为单图 external_combat_roc.png（特征覆盖度已拆为 SF11），不再组合
 
-# ---- 主图 6: 单细胞（组成 + 富集热图 + 零分布）（3 面板）----
+# 主图 6：单细胞三面板（横向等宽）
 montage([load("scrna_composition.png"), load("scrna_program_enrichment_heatmap.png"),
          load("scrna_resistance_null_dist.png")],
-        ["A", "B", "C"], "fig6_scrna_combined.png", ncol=3, figsize=(15, 4.6))
+        ["A", "B", "C"], "fig6_scrna_combined.png", ncol=3)
 
-# ---- 主图 7: 空间（组织分布 + barrier-high vs low + 相关热图）（3 面板）----
+# 主图 7：空间三面板
 montage([load("spatial_barrier_immune_maps.png"), load("spatial_barrier_vs_immune.png"),
          load("spatial_program_correlation_heatmap.png")],
-        ["A", "B", "C"], "fig7_spatial_combined.png", ncol=3, figsize=(15, 4.6))
+        ["A", "B", "C"], "fig7_spatial_combined.png", ncol=3)
 
-# ---- 补充图 SF3: 校准曲线 + DCA 量化（2 面板）----
-montage([load("calibration_oof.png"), load("calibration_dca_quant.png")],
-        ["A", "B"], "sf3_calibration_combined.png", ncol=2, figsize=(11, 4.6))
+# 补充图 SF3：由 redraw_problem_figures 直接重绘，不在此拼接（避免 panel 尺寸不一致）
 
-# ---- 补充图 SF9: SHAP 蜂群图 + 重要性条形（2 面板）----
+# 补充图 SF9：SHAP 两面板
 montage([load("shap_beeswarm.png"), load("feature_importance_bar.png")],
-        ["A", "B"], "sf9_shap_combined.png", ncol=2, figsize=(12, 4.8))
+        ["A", "B"], "sf9_shap_combined.png", ncol=2)
 
 print("done")

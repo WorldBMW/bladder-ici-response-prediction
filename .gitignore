@@ -46,8 +46,10 @@ logs/
 _tcheck/
 outputs_backup_before_agefix/
 *.bak
+*.bak_*
 *.incomplete
 *.lock
+tmp_*
 # scripts/ 下 _ 前缀的一次性诊断/探测脚本（本地草稿，不入库）
 scripts/_*.py
 

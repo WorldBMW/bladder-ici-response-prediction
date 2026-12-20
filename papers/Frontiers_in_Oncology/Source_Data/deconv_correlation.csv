@@ -1,0 +1,15 @@
+predictor,spearman_rho,p_value,n,test,target,controls,partial_r
+myeloid_frac,0.17560697088113672,0.0010199866506073853,347.0,spearman,,,
+epithelial_frac,-0.5794970879429239,1.6288279084693082e-32,347.0,spearman,,,
+lymphoid_frac,0.4802052330581247,2.0358481085368598e-21,347.0,spearman,,,
+myeloid,0.3191474634657151,1.1764299446879727e-09,347.0,spearman,,,
+fibroblast_caf,0.7049868688046339,2.0081155743619286e-53,347.0,spearman,,,
+endothelial,-0.02964904914070259,0.5820253310385506,347.0,spearman,,,
+immune_exclusion,0.6269099404264151,2.7018673071531015e-39,347.0,spearman,,,
+immune_effector,-0.6009706773417736,1.9104629492630426e-35,347.0,spearman,,,
+myeloid_frac,,0.01075371997346132,,partial,resistance_score,epithelial_frac,-0.13677294427827372
+myeloid_frac,,0.8369075202170885,,partial,resistance_score,epithelial_frac+lymphoid_frac,0.011090322921114445
+myeloid_frac,,0.22559709125341917,,partial,myeloid,epithelial_frac,0.0652177407337364
+myeloid_frac,,3.4820555715925963e-08,,partial,fibroblast_caf,epithelial_frac,0.2907067196958143
+myeloid_frac,,0.49503588335449167,,partial,endothelial,epithelial_frac,0.0367491470759999
+myeloid_frac,,0.6243818764777664,,partial,immune_exclusion,epithelial_frac,-0.026376367196106067

@@ -4,6 +4,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+import _fontsetup  # 运行时注册中文字体，避免缓存导致方框
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "Arial Unicode MS"]
 plt.rcParams["axes.unicode_minus"] = False
 
@@ -64,7 +65,7 @@ ax.add_patch(FancyBboxPatch((0.3, 8.35), 15.9, 0.85, boxstyle="round,pad=0.02,ro
              linewidth=1.2, edgecolor="#2d3748", facecolor="#1a365d", zorder=2))
 ax.text(8.25, 8.92, "研究目标：整合临床·生物标志物·转录组耐药程序·H&E 形态学，构建膀胱癌 ICI 应答多模态预测框架",
         ha="center", va="center", fontsize=12.5, fontweight="bold", color="white", zorder=3)
-ax.text(8.25, 8.58, "单细胞与空间转录组完成耐药机制层面验证  |  量化外部队列数据缺失所致的泛化偏差",
+ax.text(8.25, 8.58, "单细胞与空间转录组刻画耐药相关细胞来源  |  量化外部队列数据缺失所致的泛化偏差",
         ha="center", va="center", fontsize=9.5, color="#bee3f8", zorder=3)
 
 # ===== 四列面板 =====
@@ -119,19 +120,20 @@ place_subcards(xs[2]+0.18, YB+0.12, TOP-0.10, CW-0.36, PAL["C"][0], [
 ], fs=7.4)
 
 # D
-panel(xs[3], YB, CW, H, "D. 机制层面验证", PAL["D"][0], "D")
+panel(xs[3], YB, CW, H, "D. 机制层面：细胞来源定位", PAL["D"][0], "D")
 place_subcards(xs[3]+0.18, YB+0.12, TOP-0.10, CW-0.36, PAL["D"][0], [
-    ("单细胞  42,823 细胞", ["表达匹配随机基因集阴性对照",
-                            "500 次置换检验",
-                            "耐药程序 → CAF/内皮/髓系特异",
-                            "  内皮 fold 36.6；巨噬 12.3",
-                            "肿瘤上皮 fold 0.45（阴性 ✓）"]),
-    ("空间  4,086 spots", ["toroidal 置换检验（保空间结构）",
-                           "屏障程序 barrier-high 富集  p<0.002",
-                           "免疫效应程序不富集  p=0.060",
+    ("单细胞  40,346 细胞", ["质控 + Scrublet 去双细胞 + Leiden",
+                            "500 次置换 + 表达匹配阴性对照",
+                            "耐药/屏障程序 → 髓系/基质特异",
+                            "  髓系→巨噬 fold 13.5；→SPP1+巨噬 4.33",
+                            "  fibroblast_caf→SPP1+巨噬 fold 7.24",
+                            "肿瘤上皮 fold 0.033 (p=1.000) 阴性 ✓"]),
+    ("空间  4,086 spots", ["切片内随机置换（保空间结构）",
+                           "tcell_inflamed 在 barrier-high 富集",
+                           "  Δ=+0.349, p=0.017（非循环）",
                            "屏障-免疫 spot 相关  ρ=0.220"]),
     ("阴性对照设计", ["通路富集均设表达匹配零分布",
-                     "避免 ssGSEA 假阳性"]),
+                     "未解析出独立 CAF/内皮簇，见局限"]),
 ], fs=7.4)
 
 # 面板间主箭头
@@ -147,7 +149,7 @@ keys = [
     ("0.755", "训练 OOF AUC\n（CI 0.686–0.817）", PAL["A"][0]),
     ("0.741", "共有特征外部 AUC\n（转录组信号泛化潜力）", PAL["C"][0]),
     ("+0.078", "形态学 C-index 增量\n（LRT p<0.05）", PAL["B"][0]),
-    ("特异表达", "耐药程序由 CAF/内皮/髓系\n驱动，肿瘤上皮阴性", PAL["D"][0]),
+    ("细胞来源", "耐药/屏障程序定位于髓系/基质，\n肿瘤上皮阴性 (fold 0.033)", PAL["D"][0]),
 ]
 kw = 3.6; kx0 = 0.75
 for i, (big, txt, col) in enumerate(keys):

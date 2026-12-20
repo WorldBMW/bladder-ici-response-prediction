@@ -34,6 +34,7 @@ import statsmodels.api as sm
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import _fontsetup  # 运行时注册中文字体，避免缓存导致方框
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
 plt.rcParams["axes.unicode_minus"] = False
 
@@ -207,13 +208,17 @@ def plot_program_response(df):
     x = np.arange(len(order))
     for i, coh in enumerate(cohorts):
         sub = df[df["cohort"] == coh].set_index("program").reindex(order)
-        ax.bar(x + (i - (len(cohorts) - 1) / 2) * width, sub["auc"].values,
-               width, label=f"{coh} (n={int(sub['n'].iloc[0])})", alpha=0.85)
+        vals = sub["auc"].values.astype(float)
+        xs = x + (i - (len(cohorts) - 1) / 2) * width
+        ax.bar(xs, vals, width, label=f"{coh} (n={int(sub['n'].iloc[0])})", alpha=0.85)
+        # 每柱标注数值（纵轴从 0 起，无截断，读者可直接验证）
+        for j, v in enumerate(vals):
+            if np.isfinite(v):
+                ax.text(xs[j], v + 0.012, f"{v:.2f}", ha="center", va="bottom", fontsize=7)
     ax.axhline(0.5, color="gray", ls="--", lw=1, label="随机 (AUC=0.5)")
     ax.set_xticks(x); ax.set_xticklabels(order, rotation=35, ha="right")
     ax.set_ylabel("AUC (程序分预测 ICI 应答)")
-    ax.set_title("非循环检验：每程序 ssGSEA 分与 ICI 应答的关联")
-    ax.legend(); ax.set_ylim(0.35, 0.85)
+    ax.legend(); ax.set_ylim(0, 0.90)
     fig.tight_layout()
     fig.savefig(OUT_F / "mechanism_program_response_auc.png", dpi=300)
     plt.close(fig)

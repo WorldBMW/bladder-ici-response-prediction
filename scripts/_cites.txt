@@ -1,0 +1,86 @@
+引用点 44 个，唯一文献 34 条
+
+=== 编号映射（按首现顺序）===
+ 1  Sharma               2017
+ 2  Chen                 2017
+ 3  Mariathasan          2018
+ 4  Wu                   2026
+ 5  Barbie               2009
+ 6  Hänzelmann           2013
+ 7  Subramanian          2005
+ 8  Rosenberg            2016
+ 9  Ke                   2017
+10  Pedregosa            2011
+11  Johnson              2007
+12  Thakur               2026
+13  Xu                   2024
+14  Wang                 2024
+15  Ding                 2025
+16  Campanella           2025
+17  Network              2014
+18  Sjödahl              2012
+19  Davidson-Pilon       2021
+20  Lai                  2021
+21  Wolf                 2018
+22  Gouin                2021
+23  Lundberg             2017
+24  Benjamini            1995
+25  DeLong               1988
+26  Pencina              2008
+27  Collins              2024
+28  Damrauer             2022
+29  Grande               2026
+30  Barrett              2013
+31  Hugo                 2016
+32  Jiang                2018
+33  Auslander            2018
+34  Cheng                2021
+
+=== 未被正文引用的列表条目 ===
+229 Kamoun A, de Reynies A, Allory Y, et al. (2020) A consensus molecular classification of muscle-invasive bladde
+
+=== 引用点明细 ===
+17 1 | Sharma et al., 2017 ||  高表达人群中，客观缓解率也仅约 20%–30%（Sharma et al., 2017），多数患者存在原发耐药；加之免疫相关不良事件与高
+18 2 | Chen and Mellman, 2017 || croenvironment, TME）密切相关（Chen and Mellman, 2017; Mariathasan et al., 201
+18 3 | Mariathasan et al., 2018 || （Chen and Mellman, 2017; Mariathasan et al., 2018）：癌相关成纤维细胞（CAF）、内皮细胞与髓系细胞
+18 4 | Wu et al., 2026 || 转录组与 10x Visium 分辨率下尚未确证（Wu et al., 2026）；本研究亦未检出空间排斥（见 3.10）。
+27 5 | Barbie et al., 2009 || 矩阵为输入，用单样本基因集富集分析（ssGSEA；Barbie et al., 2009; Hänzelmann et al., 2013
+27 6 | Hänzelmann et al., 2013 || SEA；Barbie et al., 2009; Hänzelmann et al., 2013; Subramanian et al., 200
+27 7 | Subramanian et al., 2005 || Hänzelmann et al., 2013; Subramanian et al., 2005）为每个样本、细胞或 spot 计算 9 个基础通
+29 8 | Rosenberg et al., 2016 || 与新抗原负荷等生物标志物及临床变量取自配套临床表（Rosenberg et al., 2016; Mariathasan et al., 201
+29 3 | Mariathasan et al., 2018 || （Rosenberg et al., 2016; Mariathasan et al., 2018）。这是全部数据中唯一同时具备临床、生物标志物与转
+30 9 | Ke et al., 2017 || 与 28 维多模态组合用 LightGBM 拟合（Ke et al., 2017），三个单模态模型用逻辑回归作为可解释基线；实现均
+30 10 | Pedregosa et al., 2011 || 可解释基线；实现均基于 scikit-learn（Pedregosa et al., 2011），并以 class_weight=balance
+35 11 | Johnson et al., 2007 || 间存在平台与批次效应，用 pyComBat 校正（Johnson et al., 2007），以队列为 batch、以 response 为
+37 12 | Thakur et al., 2026 || 形态学分支使用 TRACE（Thakur et al., 2026；IUCompPath/TRACE，无需授权）提供
+37 13 | Xu et al., 2024 || 自三个公开的自监督病理基础模型：GigaPath（Xu et al., 2024；slide-level，20x）、CHIEF（W
+37 14 | Wang et al., 2024 || 4；slide-level，20x）、CHIEF（Wang et al., 2024；10x）与 TiTAN（Ding et al.,
+37 15 | Ding et al., 2025 || et al., 2024；10x）与 TiTAN（Ding et al., 2025；20x），三者的泛癌诊断性能已由独立基准评估（C
+37 16 | Campanella et al., 2025 || 5；20x），三者的泛癌诊断性能已由独立基准评估（Campanella et al., 2025）。每位患者的多张切片先取嵌入均值聚为患者级表征，
+39 17 | Network, 2014 || er Genome Atlas Research Network, 2014；仅作转录组预后参考）与 GSE32894（Sjö
+39 18 | Sjödahl et al., 2012 || 014；仅作转录组预后参考）与 GSE32894（Sjödahl et al., 2012；n=308，224 例可评估生存）。三者随访时长
+40 19 | Davidson-Pilon et al., 2021 || 内中位数分为高、低两组，用 Cox 比例风险回归（Davidson-Pilon et al., 2021）评估其与总生存的关联，报告 C-index、风险
+42 20 | Lai et al., 2021 || 信号定位到具体细胞类型，使用 GSE135337（Lai et al., 2021；7 例患者的 8 份样本：7 例原发灶 BC1–
+42 21 | Wolf et al., 2018 || ，共 42,823 个细胞），基于 scanpy（Wolf et al., 2018） 按标准流程重注释：质控（n_genes∈[20
+46 22 | Gouin et al., 2021 || 信号的空间排布在 GSE171351（Gouin et al., 2021；10x Visium，4,086 个 spots
+48 23 | Lundberg and Lee, 2017 || ey Additive exPlanations；Lundberg and Lee, 2017）对 full_model 作特征重要性归因，输出
+50 24 | Benjamini and Hochberg, 1995 || enjamini–Hochberg FDR 校正（Benjamini and Hochberg, 1995）。所有统计检验为双侧，p<0.05（或 FDR<
+50 25 | DeLong et al., 1988 || ROC 曲线的判别力比较采用 DeLong 检验（DeLong et al., 1988；midrank 方差-协方差估计）；模型增量价值
+50 26 | Pencina et al., 2008 || 类 NRI）与综合判别改善（IDI，近似正态检验；Pencina et al., 2008），均基于相同样本上的配对 OOF 预测概率计算。
+51 27 | Collins et al., 2024 || 测模型的开发与报告遵循 TRIPOD+AI 声明（Collins et al., 2024），条目对照见补充表 S9。
+60 8 | Rosenberg et al., 2016 || 注：队列来源与数据构成：IMvigor210（Rosenberg et al., 2016; Mariathasan et al., 201
+60 3 | Mariathasan et al., 2018 || （Rosenberg et al., 2016; Mariathasan et al., 2018）的表达矩阵取自 IMvigor210CoreBi
+60 28 | Damrauer et al., 2022 || 者，SD/PD 为非应答者）；GSE176307（Damrauer et al., 2022）n=87、16 例应答，RNA-seq 经 sa
+60 29 | Grande et al., 2026 || 为 TPM；GSE328930（DUTRENEO，Grande et al., 2026）n=63、33 例应答，计数矩阵与临床表取自 G
+60 30 | Barrett et al., 2013 || 63、33 例应答，计数矩阵与临床表取自 GEO（Barrett et al., 2013）；GSE78220（Hugo et al., 2
+60 31 | Hugo et al., 2016 || t et al., 2013）；GSE78220（Hugo et al., 2016）为 pembrolizumab 治疗的黑色素瘤队
+60 17 | Network, 2014 || er Genome Atlas Research Network, 2014）与 GSE32894（Sjödahl et al
+60 18 | Sjödahl et al., 2012 || Network, 2014）与 GSE32894（Sjödahl et al., 2012；224 例可评估生存）为非 ICI 队列，仅作转
+60 20 | Lai et al., 2021 || I 队列，仅作转录组预后参考；GSE135337（Lai et al., 2021）为 7 例患者 8 份样本共 42,823 个细
+60 22 | Gouin et al., 2021 || 细胞的单细胞 RNA-seq；GSE171351（Gouin et al., 2021）为 4 例患者 4,086 个 spots 的 
+77 32 | Jiang et al., 2018 || 签名（TIDE-exclusion，ssGSEA；Jiang et al., 2018）AUC=0.530，IMvigor210 衍生的
+77 3 | Mariathasan et al., 2018 || 0 衍生的 T-effector（Teff）签名（Mariathasan et al., 2018）为 0.495，IMPRES 15 基因对签名（
+77 33 | Auslander et al., 2018 || ）为 0.495，IMPRES 15 基因对签名（Auslander et al., 2018）为 0.501。需说明四点：(1) 所有对比均在
+128 20 | Lai et al., 2021 || 上述构成差异来自 GSE135337 数据集本身（Lai et al., 2021），非本研究标注错误。这一分布对机制结论的解读有直
+177 3 | Mariathasan et al., 2018 || 已报道 CAF 与内皮细胞参与 UC 的免疫耐药（Mariathasan et al., 2018），但较少将其以可计算的通路程序形式纳入预测模型，
+177 34 | Cheng et al., 2021 || 道的 SPP1+ 巨噬细胞参与免疫抑制的方向一致（Cheng et al., 2021），提示其可作为探索性靶点；但该阳性富集部分受单个

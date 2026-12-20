@@ -1,0 +1,40 @@
+feature,in_gse176307,std
+ecog,True,0.7849493077035363
+sex_F,False,0.0
+sex_M,False,0.0
+Race_ASIAN,False,0.0
+Race_BLACK OR AFRICAN AMERICAN,False,0.0
+Race_NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER,False,0.0
+Race_OTHER,False,0.0
+Race_UNKNOWN,False,0.0
+Race_WHITE,False,0.0
+smoking_CURRENT,False,0.0
+smoking_NEVER,False,0.0
+smoking_PREVIOUS,False,0.0
+metastasis_sites_LN Only,False,0.0
+metastasis_sites_Liver,False,0.0
+metastasis_sites_Visceral,False,0.0
+prior_platinum_N,False,0.0
+prior_platinum_Y,False,0.0
+Sample collected pre-platinum_N,False,0.0
+Sample collected pre-platinum_Y,False,0.0
+prior_bcg_N,False,0.0
+prior_bcg_Y,False,0.0
+tmb,True,5.5301385610740255
+neoantigen,False,0.0
+pdl1_ic,False,0.0
+pdl1_tc,False,0.0
+immune_phenotype_desert,False,0.0
+immune_phenotype_excluded,False,0.0
+immune_phenotype_inflamed,False,0.0
+immune_effector,True,0.058647126638578136
+apm,True,0.037566547856888406
+checkpoint,True,0.05687873308384192
+myeloid,True,0.048003960584037414
+fibroblast_caf,True,0.054454683752228714
+endothelial,True,0.045436903157965995
+immune_exclusion,True,0.0424218165398517
+tcell_inflamed,True,0.05421854810649213
+proliferation,True,0.055196811560988615
+resistance_score,True,0.035795333490775814
+response_score,True,0.04022077482648701

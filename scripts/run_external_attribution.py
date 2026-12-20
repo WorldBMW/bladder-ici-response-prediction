@@ -87,6 +87,8 @@ def main():
     tr = load_cohort("IMvigor210", cfg, log)
     t_tr = build_response_table(cfg, tr)
     train_X = t_tr.X[feat_names]
+    from _sklearn_compat import patch_legacy_model  # 兼容旧版 sklearn 工件
+    patch_legacy_model(model, train_X)
 
     ext = load_cohort("GSE176307", cfg, log)
     t_ext = build_response_table(cfg, ext)
@@ -147,16 +149,21 @@ def main():
     pd.DataFrame(rows).to_csv(OUT_M / "external_attribution_auc_comparison.csv", index=False)
 
     # ---------- 图1：特征覆盖 ----------
-    fig, ax = plt.subplots(figsize=(9, 5))
-    plot_df = gap_df.copy()
-    plot_df["y"] = range(len(plot_df))
+    n_feat = len(gap_df)
+    # 按是否真实存在排序（真实在前），让绿/红分块呈现，可读性更强
+    plot_df = gap_df.copy().sort_values("in_gse176307", ascending=False).reset_index(drop=True)
     colors = plot_df["in_gse176307"].map({True: "#55A868", False: "#C44E52"})
-    ax.barh(plot_df["feature"][::-1], [1] * len(plot_df), color=colors[::-1])
-    ax.set_xlim(0, 1.2); ax.set_xticks([])
-    ax.set_xlabel(f"features present in GSE176307: {n_real}/{len(feat_names)}  (green=real, red=zero-filled)")
-    ax.set_title("External validation feature coverage gap (GSE176307 vs IMvigor210 model)")
+    fig, ax = plt.subplots(figsize=(8.5, max(6.0, 0.22 * n_feat + 1.2)))
+    ax.barh(plot_df["feature"][::-1], [1] * n_feat, color=colors[::-1],
+            edgecolor="none", height=0.8)
+    ax.set_xlim(0, 1.15); ax.set_xticks([])
+    ax.tick_params(axis="y", labelsize=7, length=0, pad=2)
+    ax.set_xlabel(f"Features present in GSE176307: {n_real}/{n_feat}  "
+                  f"(green = real, red = zero-filled)", fontsize=9)
+    for s in ["top", "right", "bottom"]:
+        ax.spines[s].set_visible(False)
     fig.tight_layout()
-    fig.savefig(OUT_F / "external_feature_coverage.png", dpi=300)
+    fig.savefig(OUT_F / "external_feature_coverage.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
 
     # ---------- 图2：通路分布偏移（训练 vs 外部 校正前/后） ----------
@@ -166,7 +173,7 @@ def main():
         axes = [axes]
     for i, c in enumerate(pw_cols):
         data = [train_X[c].dropna().values, X_ext[c].dropna().values, X_ext_q[c].dropna().values]
-        bp = axes[i].boxplot(data, labels=["train", "ext", "ext_QN"], patch_artist=True, showfliers=False)
+        bp = axes[i].boxplot(data, tick_labels=["train", "ext", "ext_QN"], patch_artist=True, showfliers=False)
         for patch, color in zip(bp["boxes"], ["#4C72B0", "#DD8452", "#55A868"]):
             patch.set_facecolor(color)
         axes[i].set_title(c, fontsize=9)

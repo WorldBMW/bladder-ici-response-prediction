@@ -1,0 +1,2 @@
+step,n_cells,n_cells_after_qc,n_doublets_removed,doublet_method,final_n_cells,n_genes_final
+raw_loaded,40346,40346,0,scrublet,40346,2000

@@ -1,0 +1,12 @@
+{
+  "status": "NO_EGA_DATA",
+  "notice": "未发现 EGA 数据落地；结果为空，未生成任何数值。",
+  "expected_dirs": [
+    "G:\\predict\\bladder-ici-response-prediction\\data\\external\\PCD4989g",
+    "G:\\predict\\bladder-ici-response-prediction\\data\\external\\IMmotion150"
+  ],
+  "searched_ids": [
+    "PCD4989g",
+    "IMmotion150"
+  ]
+}

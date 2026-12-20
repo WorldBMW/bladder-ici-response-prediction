@@ -1,0 +1,9 @@
+{
+  "n_spots": 4086,
+  "n_sections": 4,
+  "barrier_immune_rho": 0.2195008605516891,
+  "barrier_immune_p": 9.145962692423363e-46,
+  "barrier_immune_perm_p": 0.0,
+  "barrier_high_n": 2043,
+  "barrier_low_n": 2043
+}
