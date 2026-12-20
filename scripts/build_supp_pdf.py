@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""把 Supplementary_Tables_zh.docx 合并渲染成一份带 S1–S17 题注的 PDF（两遍排版，目录带页码）。"""
+"""把 Supplementary_Tables_zh.docx 合并渲染成一份带 S1–S18 题注的 PDF（两遍排版，目录带页码）。"""
 import sys, os, re, shutil
 sys.path.insert(0, r'G:\predict\_pylibs')
 
@@ -17,7 +17,7 @@ from reportlab.platypus import (BaseDocTemplate, PageTemplate, Frame, Paragraph,
                                 Spacer, Table, TableStyle, CondPageBreak, PageBreak)
 
 SRC = r'G:\predict\bladder-ici-response-prediction\papers\Supplementary_Tables_zh.docx'
-OUT = r'G:\predict\bladder-ici-response-prediction\papers\Supplementary_Tables_S1-S17.pdf'
+OUT = r'G:\predict\bladder-ici-response-prediction\papers\Supplementary_Tables_S1-S18.pdf'
 TMP = r'G:\predict\_tmp_supp_pass1.pdf'
 
 REG = 'MSYH'
@@ -142,8 +142,8 @@ def header_footer(canv, d):
     canv.saveState()
     canv.setFont(REG, 7.6)
     canv.setFillColor(colors.HexColor('#777777'))
-    canv.drawString(LM, H - 11 * mm, '补充材料｜Bulk 耐药程序分反映细胞组成而非肿瘤细胞状态（膀胱癌 ICI 应答预测）')
-    canv.drawRightString(W - RM, H - 11 * mm, '补充表 S1–S17')
+    canv.drawString(LM, H - 11 * mm, '补充材料｜Bulk 耐药程序分反映组织构成与被稀释的肿瘤细胞程序（膀胱癌 ICI 应答预测）')
+    canv.drawRightString(W - RM, H - 11 * mm, '补充表 S1–S18')
     canv.setStrokeColor(colors.HexColor('#CCCCCC'))
     canv.setLineWidth(0.4)
     canv.line(LM, H - 12.6 * mm, W - RM, H - 12.6 * mm)
@@ -156,10 +156,10 @@ def make_story(page_map):
     s = []
     s.append(Spacer(1, 6 * mm))
     s.append(P('补充材料', st_title))
-    s.append(P('Bulk 耐药程序分反映细胞组成而非肿瘤细胞状态：膀胱癌 ICI 应答预测的边界与解释', st_sub))
-    s.append(P('Supplementary Tables S1–S17', st_sub))
+    s.append(P('Bulk 耐药程序分反映组织构成与被稀释的肿瘤细胞程序，而非可跨队列迁移的 ICI 判别信息：膀胱癌应答预测的边界与解释', st_sub))
+    s.append(P('Supplementary Tables S1–S18', st_sub))
     s.append(Spacer(1, 3 * mm))
-    s.append(P('本文件收录主文引用的全部补充表，共 22 张（S1–S17，其中 S15 含 a–e 五个分表），编号与主文一致；'
+    s.append(P('本文件收录主文引用的全部补充表，共 23 张（S1–S18，其中 S15 含 a–e 五个分表，S18 含 a、b 两个分表），编号与主文一致；'
                '各表源数据位于 results/metrics/。', st_meta))
     s.append(Paragraph('', st_sub))
     s.append(Paragraph('目录', st_h2))
@@ -197,7 +197,7 @@ def make_story(page_map):
 def build(path, page_map):
     d = Doc(path, pagesize=(W, H), leftMargin=LM, rightMargin=RM, topMargin=TM, bottomMargin=BM,
             page_map=page_map,
-            title='Supplementary Material: Supplementary Tables S1-S17',
+            title='Supplementary Material: Supplementary Tables S1-S18',
             author='Bai Mingwei; Gu Zhengmin; Zhang Ye; Ni Zhiping; Guo Lang',
             subject='Bladder cancer ICI response prediction - supplementary tables',
             creator='reportlab')
@@ -211,3 +211,4 @@ build(OUT, pm)
 if os.path.exists(TMP):
     os.remove(TMP)
 print('written', OUT, os.path.getsize(OUT), 'bytes; pages mapped', len(pm))
+

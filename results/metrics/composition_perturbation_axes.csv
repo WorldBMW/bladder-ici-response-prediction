@@ -1,0 +1,9 @@
+cohort,axis,n_levels,n_sims,mean,sd,min_level,max_level,span,span_SD
+GSE135337,composition,7,140,-1.1053,0.4348,0.96,0.2,1.273,2.928
+GSE135337,tumor_ifng,2,30,-1.401,0.3345,Q2,Q1,0.6487,1.492
+GSE135337,epithelial_only,1,5,-2.1324,0.0858,all,all,0.0,0.0
+GSE169379,composition,7,140,0.5178,0.1802,0.96,0.2,0.5179,2.874
+GSE169379,tumor_identity,4,80,0.3167,0.2102,KRT13_KRT17_Epithelial,CDH12_Epithelial,0.5394,2.994
+GSE169379,tumor_identity_lowepi,4,40,0.706,0.0768,Intermediate_Epithelial,CDH12_Epithelial,0.1674,0.929
+GSE169379,tumor_ifng,3,45,0.3231,0.4129,Q3,Q1,0.9864,5.475
+GSE169379,epithelial_only,4,20,0.157,0.2588,KRT13_KRT17_Epithelial,CDH12_Epithelial,0.699,3.879
