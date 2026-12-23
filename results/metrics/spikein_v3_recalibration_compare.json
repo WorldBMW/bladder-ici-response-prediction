@@ -1,0 +1,54 @@
+{
+  "linear": {
+    "epithelial": {
+      "r": 0.9562,
+      "rmse": 0.0394,
+      "bias": -0.0045,
+      "low_frac_rmse": 0.0384,
+      "low_frac_bias": 0.0126,
+      "min_pred": 0.0798
+    },
+    "stromal": {
+      "r": 0.9916,
+      "rmse": 0.0241,
+      "bias": 0.0011,
+      "low_frac_rmse": 0.0164,
+      "low_frac_bias": 0.0012,
+      "min_pred": 0.0378
+    },
+    "immune": {
+      "r": 0.9901,
+      "rmse": 0.0259,
+      "bias": 0.0017,
+      "low_frac_rmse": 0.0168,
+      "low_frac_bias": 0.0007,
+      "min_pred": 0.0624
+    }
+  },
+  "isotonic": {
+    "epithelial": {
+      "r": 0.9647,
+      "rmse": 0.0355,
+      "bias": -0.0019,
+      "low_frac_rmse": 0.0365,
+      "low_frac_bias": 0.0046,
+      "min_pred": 0.0643
+    },
+    "stromal": {
+      "r": 0.9904,
+      "rmse": 0.0264,
+      "bias": 0.0007,
+      "low_frac_rmse": 0.0166,
+      "low_frac_bias": -0.0011,
+      "min_pred": 0.0502
+    },
+    "immune": {
+      "r": 0.9874,
+      "rmse": 0.0292,
+      "bias": 0.0004,
+      "low_frac_rmse": 0.0271,
+      "low_frac_bias": 0.0198,
+      "min_pred": 0.0712
+    }
+  }
+}

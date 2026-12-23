@@ -1,0 +1,56 @@
+{
+  "A_raw_cpm": {
+    "epithelial": {
+      "r": 0.9694,
+      "rmse": 0.0333
+    },
+    "stromal": {
+      "r": 0.9933,
+      "rmse": 0.0209
+    },
+    "immune": {
+      "r": 0.9911,
+      "rmse": 0.0275
+    },
+    "stromal_share": {
+      "r": 0.996,
+      "rmse": 0.0193
+    }
+  },
+  "B_gene_scale": {
+    "epithelial": {
+      "r": 0.2904,
+      "rmse": 0.1291
+    },
+    "stromal": {
+      "r": 0.7566,
+      "rmse": 0.1176
+    },
+    "immune": {
+      "r": 0.5935,
+      "rmse": 0.1481
+    },
+    "stromal_share": {
+      "r": 0.7182,
+      "rmse": 0.1434
+    }
+  },
+  "C_gene_scale_z": {
+    "epithelial": {
+      "r": 0.318,
+      "rmse": 0.1302
+    },
+    "stromal": {
+      "r": 0.3996,
+      "rmse": 0.1655
+    },
+    "immune": {
+      "r": 0.1575,
+      "rmse": 0.1812
+    },
+    "stromal_share": {
+      "r": 0.363,
+      "rmse": 0.1918
+    }
+  }
+}

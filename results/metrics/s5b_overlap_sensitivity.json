@@ -1,0 +1,199 @@
+{
+  "overlap": {
+    "VWF": [
+      "endothelial"
+    ],
+    "ACTA2": [
+      "fibroblast_caf"
+    ],
+    "PDGFRB": [
+      "fibroblast_caf"
+    ],
+    "COL3A1": [
+      "fibroblast_caf",
+      "immune_exclusion"
+    ],
+    "C1QA": [
+      "myeloid"
+    ],
+    "CD8A": [
+      "immune_effector",
+      "tcell_inflamed"
+    ],
+    "FLT1": [
+      "endothelial"
+    ],
+    "FAP": [
+      "fibroblast_caf"
+    ],
+    "ITGAM": [
+      "myeloid"
+    ],
+    "PECAM1": [
+      "endothelial"
+    ],
+    "POSTN": [
+      "fibroblast_caf"
+    ],
+    "C1QB": [
+      "myeloid"
+    ],
+    "CD3D": [
+      "immune_effector"
+    ],
+    "COL1A1": [
+      "fibroblast_caf"
+    ],
+    "COL1A2": [
+      "fibroblast_caf"
+    ],
+    "CD68": [
+      "myeloid"
+    ],
+    "CD3E": [
+      "immune_effector"
+    ],
+    "CD163": [
+      "myeloid"
+    ],
+    "CLDN5": [
+      "endothelial"
+    ],
+    "CSF1R": [
+      "myeloid"
+    ],
+    "CDH5": [
+      "endothelial"
+    ]
+  },
+  "results": {
+    "all_markers": {
+      "rho_stromal_resistance": 0.718,
+      "rho_epiprom_resistance": -0.28,
+      "resistance": {
+        "r2_full": 0.8169,
+        "partial_r2": {
+          "composition": 0.0899,
+          "tumour_state": 0.0383,
+          "ifng": 0.0835,
+          "clinical": 0.0062
+        },
+        "shapley": {
+          "composition": 0.3755,
+          "tumour_state": 0.1446,
+          "ifng": 0.2121,
+          "clinical": 0.0847
+        }
+      },
+      "response": null,
+      "markers": {
+        "Epithelial": [
+          "EPCAM",
+          "KRT8",
+          "KRT18",
+          "KRT19",
+          "KRT13",
+          "KRT17",
+          "KRT20",
+          "KRT7",
+          "ELF3"
+        ],
+        "Fibroblast": [
+          "COL1A1",
+          "COL1A2",
+          "COL3A1",
+          "FAP",
+          "ACTA2",
+          "PDGFRB",
+          "POSTN",
+          "LUM",
+          "DCN"
+        ],
+        "Endothelial": [
+          "PECAM1",
+          "VWF",
+          "CDH5",
+          "CLDN5",
+          "FLT1",
+          "EMCN",
+          "RAMP2"
+        ],
+        "Myeloid": [
+          "CD68",
+          "CD163",
+          "C1QA",
+          "C1QB",
+          "CSF1R",
+          "ITGAM",
+          "AIF1",
+          "TYROBP"
+        ],
+        "Lymphocyte": [
+          "PTPRC",
+          "CD3D",
+          "CD3E",
+          "CD2",
+          "CD8A",
+          "IL7R",
+          "CD52"
+        ]
+      }
+    },
+    "non_overlapping": {
+      "rho_stromal_resistance": 0.696,
+      "rho_epiprom_resistance": -0.283,
+      "resistance": {
+        "r2_full": 0.7945,
+        "partial_r2": {
+          "composition": 0.0675,
+          "tumour_state": 0.0548,
+          "ifng": 0.0931,
+          "clinical": 0.0063
+        },
+        "shapley": {
+          "composition": 0.3409,
+          "tumour_state": 0.1525,
+          "ifng": 0.2164,
+          "clinical": 0.0847
+        }
+      },
+      "response": null,
+      "markers": {
+        "Epithelial": [
+          "EPCAM",
+          "KRT8",
+          "KRT18",
+          "KRT19",
+          "KRT13",
+          "KRT17",
+          "KRT20",
+          "KRT7",
+          "ELF3"
+        ],
+        "Fibroblast": [
+          "LUM",
+          "DCN",
+          "COL3A1"
+        ],
+        "Endothelial": [
+          "EMCN",
+          "RAMP2",
+          "CDH5"
+        ],
+        "Myeloid": [
+          "CD68",
+          "C1QA",
+          "C1QB",
+          "AIF1",
+          "ITGAM"
+        ],
+        "Lymphocyte": [
+          "PTPRC",
+          "CD3D",
+          "CD2",
+          "CD52"
+        ]
+      }
+    }
+  }
+}

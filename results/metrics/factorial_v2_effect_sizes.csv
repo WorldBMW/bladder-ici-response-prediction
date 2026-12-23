@@ -1,0 +1,9 @@
+﻿factor,span,in_sd,levels,cohort
+p,0.3533,0.69,0.15:-1.196 < 0.3:-1.283 < 0.5:-1.404 < 0.7:-1.550,GSE135337
+arch,1.1335,2.212,balanced:-0.786 < immune_hot:-1.920 < stroma_rich:-1.370,GSE135337
+state,0.1721,0.336,basal:-1.377 < cycling:-1.462 < emt_cdh12:-1.305 < luminal:-1.290,GSE135337
+ifng,0.2423,0.473,T2:-1.237 < T3:-1.480,GSE135337
+p,0.2635,0.539,0.15:0.645 < 0.3:0.582 < 0.5:0.489 < 0.7:0.382,GSE169379
+arch,0.9784,2.0,balanced:0.612 < immune_hot:-0.009 < stroma_rich:0.970,GSE169379
+state,0.2585,0.528,basal:0.577 < cycling:0.532 < emt_cdh12:0.623 < luminal:0.365,GSE169379
+ifng,0.3631,0.742,T2:0.706 < T3:0.343,GSE169379

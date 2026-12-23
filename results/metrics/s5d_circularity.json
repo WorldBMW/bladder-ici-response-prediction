@@ -1,0 +1,69 @@
+{
+  "rho": {
+    "masked_vs_original": 0.9935,
+    "stromal_masked": 0.694,
+    "epiprom_masked": -0.257,
+    "stromal_original": 0.718,
+    "epiprom_original": -0.28,
+    "dropped_genes": {
+      "immune_effector": [
+        "CD3D",
+        "CD3E",
+        "CD8A"
+      ],
+      "apm": [],
+      "checkpoint": [],
+      "myeloid": [
+        "C1QA",
+        "C1QB",
+        "CD163",
+        "CD68",
+        "CSF1R",
+        "ITGAM"
+      ],
+      "fibroblast_caf": [
+        "ACTA2",
+        "COL1A1",
+        "COL1A2",
+        "COL3A1",
+        "FAP",
+        "PDGFRB",
+        "POSTN"
+      ],
+      "endothelial": [
+        "CDH5",
+        "CLDN5",
+        "FLT1",
+        "PECAM1",
+        "VWF"
+      ],
+      "immune_exclusion": [
+        "COL3A1"
+      ],
+      "tcell_inflamed": [
+        "CD8A"
+      ],
+      "proliferation": []
+    }
+  },
+  "strat": {
+    "low": {
+      "n": 116,
+      "resp": 0.146,
+      "res_med": 0.471,
+      "res_sd": 0.935
+    },
+    "mid": {
+      "n": 116,
+      "resp": 0.299,
+      "res_med": 0.003,
+      "res_sd": 0.985
+    },
+    "high": {
+      "n": 116,
+      "resp": 0.245,
+      "res_med": -0.149,
+      "res_sd": 0.78
+    }
+  }
+}

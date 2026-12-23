@@ -1,0 +1,60 @@
+{
+  "proxy_validation": {
+    "epi_share_vs_truth": 0.913,
+    "stromal_share_vs_truth": 0.98,
+    "immune_share_vs_truth": 0.976,
+    "epi_prom_vs_truth": 0.76,
+    "n": 300
+  },
+  "spearman_epiprom_resistance": -0.28,
+  "spearman_stromal_share_resistance": 0.718,
+  "resistance_decomposition": {
+    "r2_full": 0.8169,
+    "partial_r2": {
+      "composition": 0.0899,
+      "tumour_state": 0.0383,
+      "ifng": 0.0835,
+      "clinical": 0.0062
+    },
+    "shapley": {
+      "composition": 0.3755,
+      "tumour_state": 0.1446,
+      "ifng": 0.2121,
+      "clinical": 0.0847
+    }
+  },
+  "response_decomposition": {
+    "r2_full": 0.2104,
+    "partial_r2": {
+      "composition": 0.0208,
+      "tumour_state": 0.0358,
+      "ifng": 0.0156,
+      "clinical": 0.0969
+    },
+    "shapley": {
+      "composition": 0.0193,
+      "tumour_state": 0.0484,
+      "ifng": 0.0175,
+      "clinical": 0.1252
+    }
+  },
+  "stratification": {
+    "low": {
+      "n": 116,
+      "resp_rate": 0.146,
+      "resistance_median": 0.471
+    },
+    "mid": {
+      "n": 116,
+      "resp_rate": 0.299,
+      "resistance_median": 0.003
+    },
+    "high": {
+      "n": 116,
+      "resp_rate": 0.245,
+      "resistance_median": -0.149
+    }
+  },
+  "n_bulk": 348,
+  "note": "absolute fractions not identifiable cross-platform; relative marker structure used"
+}

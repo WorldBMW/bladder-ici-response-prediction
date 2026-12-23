@@ -1,0 +1,4 @@
+﻿cohort,n,rho_stromal,rho_stromal_masked,rho_epiprom,R2,shapley
+"GSE176307 (BACI, ICI)",88,0.784,0.718,-0.283,0.7968,"{""composition"": 0.4243, ""tumour_state"": 0.1803, ""ifng"": 0.1808, ""clinical"": 0.0114}"
+TCGA-BLCA,408,0.76,0.73,-0.212,0.8185,"{""composition"": 0.4242, ""tumour_state"": 0.2029, ""ifng"": 0.1913}"
+IMvigor210 (reference),348,0.718,0.694,-0.28,0.8169,"{""composition"": 0.3755, ""tumour_state"": 0.1446, ""ifng"": 0.2121, ""clinical"": 0.0847}"

@@ -1,0 +1,45 @@
+{
+  "K": 400,
+  "method": "nnls",
+  "rescale": [
+    {
+      "compartment": "epithelial",
+      "slope": 1.2698,
+      "intercept": 0.0798
+    },
+    {
+      "compartment": "stromal",
+      "slope": 1.1382,
+      "intercept": -0.0745
+    },
+    {
+      "compartment": "immune",
+      "slope": 1.0231,
+      "intercept": -0.0977
+    }
+  ],
+  "test_metrics": {
+    "epithelial": {
+      "r": 0.9597,
+      "rmse": 0.0386,
+      "bias": -0.0068
+    },
+    "stromal": {
+      "r": 0.994,
+      "rmse": 0.0196,
+      "bias": -0.0005
+    },
+    "immune": {
+      "r": 0.9909,
+      "rmse": 0.0274,
+      "bias": 0.0074
+    },
+    "stromal_share": {
+      "r": 0.9974,
+      "rmse": 0.0157,
+      "bias": -0.002
+    }
+  },
+  "criteria": "三区室 r>=0.85 且 RMSE<=0.08",
+  "pass_overall": true
+}

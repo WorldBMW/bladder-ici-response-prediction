@@ -1,0 +1,118 @@
+{
+  "results": {
+    "resistance": {
+      "cohort": "GSE222315",
+      "scoring": "resistance",
+      "n_sims": 1800,
+      "R2_full": 0.9972,
+      "groupR2_comp": 0.9759,
+      "groupR2_tumor": 0.011,
+      "group_shapley_comp": 0.9811,
+      "group_shapley_tumor": 0.0161,
+      "group_share_comp": 0.9839,
+      "ratio_comp_over_tumor": 60.971,
+      "four_factor": {
+        "p": 0.007,
+        "arch": 0.9767,
+        "state": 0.0062,
+        "ifng": 0.0101
+      },
+      "four_factor_ci": {
+        "p": [
+          0.007,
+          0.007
+        ],
+        "arch": [
+          0.9767,
+          0.9767
+        ],
+        "state": [
+          0.0062,
+          0.0062
+        ],
+        "ifng": [
+          0.0101,
+          0.0101
+        ]
+      },
+      "pass_threshold": true
+    },
+    "resistance_ssgsea": {
+      "cohort": "GSE222315",
+      "scoring": "resistance_ssgsea",
+      "n_sims": 1800,
+      "R2_full": 0.9763,
+      "groupR2_comp": 0.9096,
+      "groupR2_tumor": 0.0227,
+      "group_shapley_comp": 0.9316,
+      "group_shapley_tumor": 0.0447,
+      "group_share_comp": 0.9542,
+      "ratio_comp_over_tumor": 20.825,
+      "four_factor": {
+        "p": 0.0294,
+        "arch": 0.9251,
+        "state": 0.0109,
+        "ifng": 0.0346
+      },
+      "four_factor_ci": {
+        "p": [
+          0.0294,
+          0.0294
+        ],
+        "arch": [
+          0.9251,
+          0.9251
+        ],
+        "state": [
+          0.0109,
+          0.0109
+        ],
+        "ifng": [
+          0.0346,
+          0.0346
+        ]
+      },
+      "pass_threshold": true
+    }
+  },
+  "meta": {
+    "cohort": "GSE222315",
+    "n_epithelial": 33171,
+    "non_epi_pools": {
+      "fibroblast": 13697,
+      "endothelial": 8762,
+      "myeloid": 8723,
+      "lymphoid": 35586
+    },
+    "observed_nonepi_weights": {
+      "fibroblast": 0.2051,
+      "endothelial": 0.1312,
+      "myeloid": 0.1306,
+      "lymphoid": 0.533
+    },
+    "arch_weights_used": {
+      "immune_hot": {
+        "myeloid": 0.35,
+        "lymphoid": 0.6,
+        "fibroblast": 0.03,
+        "endothelial": 0.02
+      },
+      "balanced": {
+        "fibroblast": 0.205,
+        "endothelial": 0.131,
+        "myeloid": 0.131,
+        "lymphoid": 0.533
+      },
+      "stroma_rich": {
+        "myeloid": 0.22,
+        "lymphoid": 0.1,
+        "fibroblast": 0.54,
+        "endothelial": 0.14
+      }
+    },
+    "grid_missing": [],
+    "n_sims": 1800,
+    "annotation": "marker-score argmax (5 compartments), margin>=0.15",
+    "note": "对 GSE135337 缺失的 CAF/内皮在本队列可通过 fibroblast/endothelial 池直接体现"
+  }
+}

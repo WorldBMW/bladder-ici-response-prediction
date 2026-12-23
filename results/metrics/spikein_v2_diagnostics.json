@@ -1,0 +1,50 @@
+{
+  "panel_genes": 1627,
+  "discriminative_genes": 121,
+  "min_specificity": 2.0,
+  "n_pseudo": 300,
+  "n_cells_per_pseudo": 5000,
+  "signature_patients": 13,
+  "condition_number": 5.36,
+  "compartment_corr": {
+    "Epithelial": {
+      "Epithelial": 1.0,
+      "Fibroblast": 0.485,
+      "Endothelial": 0.468,
+      "Myeloid": 0.447,
+      "Lymphocyte": 0.623
+    },
+    "Fibroblast": {
+      "Epithelial": 0.485,
+      "Fibroblast": 1.0,
+      "Endothelial": 0.276,
+      "Myeloid": 0.231,
+      "Lymphocyte": 0.287
+    },
+    "Endothelial": {
+      "Epithelial": 0.468,
+      "Fibroblast": 0.276,
+      "Endothelial": 1.0,
+      "Myeloid": 0.12,
+      "Lymphocyte": 0.247
+    },
+    "Myeloid": {
+      "Epithelial": 0.447,
+      "Fibroblast": 0.231,
+      "Endothelial": 0.12,
+      "Myeloid": 1.0,
+      "Lymphocyte": 0.426
+    },
+    "Lymphocyte": {
+      "Epithelial": 0.623,
+      "Fibroblast": 0.287,
+      "Endothelial": 0.247,
+      "Myeloid": 0.426,
+      "Lymphocyte": 1.0
+    }
+  },
+  "criteria": "三区室回收 r>=0.85 且 RMSE<=0.08",
+  "pass_nnls": false,
+  "pass_proxy2": false,
+  "pass_proxy1": false
+}

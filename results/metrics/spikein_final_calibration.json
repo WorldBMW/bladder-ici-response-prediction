@@ -1,0 +1,35 @@
+{
+  "estimator": "400 特异基因签名 + NNLS + 保序重校准",
+  "K": 400,
+  "tune_n": 100,
+  "test_n": 200,
+  "criteria": "三区室 r>=0.85 且 RMSE<=0.08",
+  "test_metrics": {
+    "epithelial": {
+      "r": 0.9647,
+      "rmse": 0.0355,
+      "bias": -0.0019,
+      "p95_abs_err": 0.0674
+    },
+    "stromal": {
+      "r": 0.9904,
+      "rmse": 0.0264,
+      "bias": 0.0007,
+      "p95_abs_err": 0.0507
+    },
+    "immune": {
+      "r": 0.9874,
+      "rmse": 0.0292,
+      "bias": 0.0004,
+      "p95_abs_err": 0.0579
+    },
+    "stromal_share": {
+      "r": 0.9958,
+      "rmse": 0.02,
+      "bias": -0.0027,
+      "p95_abs_err": 0.0402
+    },
+    "resolution_floor_epithelial": 0.0643
+  },
+  "pass_overall": true
+}

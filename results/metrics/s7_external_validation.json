@@ -1,0 +1,141 @@
+{
+  "GSE176307": {
+    "cohort": "GSE176307 (BACI, ICI)",
+    "n": 88,
+    "rho_stromal": 0.784,
+    "rho_stromal_masked": 0.718,
+    "rho_epiprom": -0.283,
+    "masked_vs_original": 0.9822,
+    "decomposition": {
+      "r2_full": 0.7968,
+      "partial_r2": {
+        "composition": 0.1205,
+        "tumour_state": 0.0397,
+        "ifng": 0.0218,
+        "clinical": 0.0005
+      },
+      "shapley": {
+        "composition": 0.4243,
+        "tumour_state": 0.1803,
+        "ifng": 0.1808,
+        "clinical": 0.0114
+      }
+    },
+    "comp_quantiles": {
+      "p5": 0.1246,
+      "p25": 0.2846,
+      "p50": 0.3624,
+      "p75": 0.5132,
+      "p95": 0.7097
+    },
+    "response_decomposition": {
+      "r2_full": 0.2289,
+      "partial_r2": {
+        "composition": 0.0034,
+        "tumour_state": 0.0061,
+        "ifng": 0.003,
+        "clinical": 0.1467
+      },
+      "shapley": {
+        "composition": 0.0252,
+        "tumour_state": 0.0175,
+        "ifng": 0.0154,
+        "clinical": 0.1708
+      }
+    },
+    "stratification": {
+      "low": {
+        "n": 29,
+        "resp": 0.172
+      },
+      "mid": {
+        "n": 28,
+        "resp": 0.143
+      },
+      "high": {
+        "n": 30,
+        "resp": 0.233
+      }
+    },
+    "strat_chi2": {
+      "chi2": 0.828,
+      "p": 0.6609
+    },
+    "n_response": 86,
+    "resp_rate": 0.186,
+    "logrank_resistance_high_vs_low": {
+      "chi2": 2.42,
+      "p": 0.1198
+    },
+    "logrank_epiprom_low_vs_high": {
+      "chi2": 0.03,
+      "p": 0.8624
+    }
+  },
+  "TCGA_BLCA": {
+    "cohort": "TCGA-BLCA",
+    "n": 408,
+    "rho_stromal": 0.76,
+    "rho_stromal_masked": 0.73,
+    "rho_epiprom": -0.212,
+    "masked_vs_original": 0.9919,
+    "decomposition": {
+      "r2_full": 0.8185,
+      "partial_r2": {
+        "composition": 0.1331,
+        "tumour_state": 0.0661,
+        "ifng": 0.0861
+      },
+      "shapley": {
+        "composition": 0.4242,
+        "tumour_state": 0.2029,
+        "ifng": 0.1913
+      }
+    },
+    "comp_quantiles": {
+      "p5": 0.1355,
+      "p25": 0.2534,
+      "p50": 0.3694,
+      "p75": 0.4768,
+      "p95": 0.6633
+    }
+  },
+  "IMvigor210": {
+    "cohort": "IMvigor210 (reference)",
+    "n": 348,
+    "rho_stromal": 0.718,
+    "rho_stromal_masked": 0.694,
+    "rho_epiprom": -0.28,
+    "masked_vs_original": 0.9935,
+    "decomposition": {
+      "r2_full": 0.8169,
+      "partial_r2": {
+        "composition": 0.0899,
+        "tumour_state": 0.0383,
+        "ifng": 0.0835,
+        "clinical": 0.0062
+      },
+      "shapley": {
+        "composition": 0.3755,
+        "tumour_state": 0.1446,
+        "ifng": 0.2121,
+        "clinical": 0.0847
+      }
+    },
+    "response_decomposition": {
+      "r2_full": 0.2104,
+      "partial_r2": {
+        "composition": 0.0208,
+        "tumour_state": 0.0358,
+        "ifng": 0.0156,
+        "clinical": 0.0969
+      },
+      "shapley": {
+        "composition": 0.0193,
+        "tumour_state": 0.0484,
+        "ifng": 0.0175,
+        "clinical": 0.1252
+      }
+    }
+  }
+}

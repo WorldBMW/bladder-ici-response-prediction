@@ -1,0 +1,270 @@
+{
+  "GSE169379": {
+    "cohort": "GSE169379",
+    "role": "primary",
+    "n_cells_total": 67988,
+    "n_epithelial": 59770,
+    "non_epi_pools": {
+      "endothelial": 1249,
+      "fibroblast": 2076,
+      "lymphoid": 3128,
+      "myeloid": 1765
+    },
+    "non_epi_weights": {
+      "endothelial": 0.152,
+      "fibroblast": 0.2526,
+      "lymphoid": 0.3806,
+      "myeloid": 0.2148
+    },
+    "obs_epi_fraction": 0.8791,
+    "grid_missing": [
+      {
+        "cohort": "GSE169379",
+        "p": 0.2,
+        "state": "basal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.2,
+        "state": "luminal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.2,
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.2,
+        "state": "cycling",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.45,
+        "state": "basal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.45,
+        "state": "luminal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.45,
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.45,
+        "state": "cycling",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.7,
+        "state": "basal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.7,
+        "state": "luminal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.7,
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.7,
+        "state": "cycling",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.96,
+        "state": "basal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.96,
+        "state": "luminal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.96,
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE169379",
+        "p": 0.96,
+        "state": "cycling",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      }
+    ],
+    "n_conditions": 32,
+    "n_sims": 640
+  },
+  "GSE135337": {
+    "cohort": "GSE135337",
+    "role": "replication",
+    "n_cells_total": 40346,
+    "n_epithelial": 31886,
+    "non_epi_pools": {
+      "myeloid": 7824,
+      "lymphoid": 614,
+      "stromal_other": 22
+    },
+    "non_epi_weights": {
+      "myeloid": 0.9248,
+      "lymphoid": 0.0726,
+      "stromal_other": 0.0026
+    },
+    "obs_epi_fraction": 0.7903,
+    "grid_missing": [
+      {
+        "cohort": "GSE135337",
+        "p": 0.2,
+        "state": "basal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.2,
+        "state": "luminal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.2,
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.2,
+        "state": "cycling",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.45,
+        "state": "basal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.45,
+        "state": "luminal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.45,
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.45,
+        "state": "cycling",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.7,
+        "state": "basal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.7,
+        "state": "luminal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.7,
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.7,
+        "state": "cycling",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.96,
+        "state": "basal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.96,
+        "state": "luminal",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.96,
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      },
+      {
+        "cohort": "GSE135337",
+        "p": 0.96,
+        "state": "cycling",
+        "ifng": "T1",
+        "n_cells_pool": 0
+      }
+    ],
+    "n_conditions": 32,
+    "n_sims": 640
+  }
+}

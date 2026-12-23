@@ -1,0 +1,76 @@
+{
+  "cohort_size": {
+    "local": 88,
+    "official": 89,
+    "geo_reported": "88 RNA-seq samples (GSE176307)"
+  },
+  "concordance": {
+    "flattened": 0.94,
+    "per_gene_median": 0.914
+  },
+  "official": {
+    "cohort": "GSE176307 official matrix",
+    "n": 88,
+    "rho_stromal": 0.816,
+    "rho_stromal_masked": 0.775,
+    "rho_epiprom": -0.334,
+    "masked_vs_original": 0.9853,
+    "decomposition": {
+      "r2_full": 0.8323,
+      "partial_r2": {
+        "composition": 0.0687,
+        "tumour_state": 0.0495,
+        "ifng": 0.0343,
+        "clinical": 0.0013
+      },
+      "shapley": {
+        "composition": 0.4008,
+        "tumour_state": 0.1901,
+        "ifng": 0.2275,
+        "clinical": 0.0138
+      }
+    },
+    "comp_quantiles": {
+      "p5": 0.1392,
+      "p25": 0.261,
+      "p50": 0.3566,
+      "p75": 0.4968,
+      "p95": 0.7173
+    },
+    "response_decomposition": {
+      "r2_full": 0.2317,
+      "partial_r2": {
+        "composition": 0.0016,
+        "tumour_state": 0.0088,
+        "ifng": 0.006,
+        "clinical": 0.1408
+      },
+      "shapley": {
+        "composition": 0.0247,
+        "tumour_state": 0.0196,
+        "ifng": 0.02,
+        "clinical": 0.1674
+      }
+    },
+    "stratification": {
+      "low": {
+        "n": 29,
+        "resp": 0.172
+      },
+      "mid": {
+        "n": 28,
+        "resp": 0.107
+      },
+      "high": {
+        "n": 30,
+        "resp": 0.267
+      }
+    },
+    "strat_chi2": {
+      "chi2": 2.494,
+      "p": 0.2874
+    },
+    "n_response": 86,
+    "resp_rate": 0.186
+  }
+}

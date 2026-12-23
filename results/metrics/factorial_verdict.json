@@ -1,0 +1,54 @@
+[
+  {
+    "cohort": "GSE135337",
+    "window": "primary_p_le_0.70",
+    "n_sims": 480,
+    "R2_full": 0.9868,
+    "share_p": 0.5818,
+    "share_state": 0.0733,
+    "share_ifng": 0.3449,
+    "share_p_lo": 0.5721,
+    "share_p_hi": 0.5907,
+    "ratio_p_over_tumor": 1.391,
+    "pass_threshold": false
+  },
+  {
+    "cohort": "GSE135337",
+    "window": "all_p_incl_0.96",
+    "n_sims": 640,
+    "R2_full": 0.9951,
+    "share_p": 0.7515,
+    "share_state": 0.0369,
+    "share_ifng": 0.2116,
+    "share_p_lo": 0.7467,
+    "share_p_hi": 0.7559,
+    "ratio_p_over_tumor": 3.024,
+    "pass_threshold": true
+  },
+  {
+    "cohort": "GSE169379",
+    "window": "primary_p_le_0.70",
+    "n_sims": 480,
+    "R2_full": 0.992,
+    "share_p": 0.2674,
+    "share_state": 0.1753,
+    "share_ifng": 0.5573,
+    "share_p_lo": 0.2613,
+    "share_p_hi": 0.2734,
+    "ratio_p_over_tumor": 0.365,
+    "pass_threshold": false
+  },
+  {
+    "cohort": "GSE169379",
+    "window": "all_p_incl_0.96",
+    "n_sims": 640,
+    "R2_full": 0.9967,
+    "share_p": 0.3296,
+    "share_state": 0.1945,
+    "share_ifng": 0.4759,
+    "share_p_lo": 0.326,
+    "share_p_hi": 0.3328,
+    "ratio_p_over_tumor": 0.492,
+    "pass_threshold": false
+  }
+]

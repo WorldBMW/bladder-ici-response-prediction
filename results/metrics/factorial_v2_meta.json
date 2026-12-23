@@ -1,0 +1,747 @@
+{
+  "GSE169379": {
+    "cohort": "GSE169379",
+    "role": "primary",
+    "n_epithelial": 59770,
+    "non_epi_pools": {
+      "endothelial": 1249,
+      "fibroblast": 2076,
+      "lymphoid": 3128,
+      "myeloid": 1765
+    },
+    "observed_nonepi_weights": {
+      "endothelial": 0.152,
+      "fibroblast": 0.2526,
+      "lymphoid": 0.3806,
+      "myeloid": 0.2148
+    },
+    "arch_weights_used": {
+      "immune_hot": {
+        "myeloid": 0.35,
+        "lymphoid": 0.6,
+        "fibroblast": 0.03,
+        "endothelial": 0.02
+      },
+      "balanced": {
+        "endothelial": 0.152,
+        "fibroblast": 0.253,
+        "lymphoid": 0.381,
+        "myeloid": 0.215
+      },
+      "stroma_rich": {
+        "myeloid": 0.22,
+        "lymphoid": 0.1,
+        "fibroblast": 0.54,
+        "endothelial": 0.14
+      }
+    },
+    "grid_missing": [
+      {
+        "p": 0.15,
+        "arch": "immune_hot",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "immune_hot",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "immune_hot",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "immune_hot",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "balanced",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "balanced",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "balanced",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "balanced",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "stroma_rich",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "stroma_rich",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "stroma_rich",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "stroma_rich",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "immune_hot",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "immune_hot",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "immune_hot",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "immune_hot",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "balanced",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "balanced",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "balanced",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "balanced",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "stroma_rich",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "stroma_rich",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "stroma_rich",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "stroma_rich",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "immune_hot",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "immune_hot",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "immune_hot",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "immune_hot",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "balanced",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "balanced",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "balanced",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "balanced",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "stroma_rich",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "stroma_rich",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "stroma_rich",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "stroma_rich",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "immune_hot",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "immune_hot",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "immune_hot",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "immune_hot",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "balanced",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "balanced",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "balanced",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "balanced",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "stroma_rich",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "stroma_rich",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "stroma_rich",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "stroma_rich",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      }
+    ],
+    "n_sims": 960
+  },
+  "GSE135337": {
+    "cohort": "GSE135337",
+    "role": "replication",
+    "n_epithelial": 31886,
+    "non_epi_pools": {
+      "myeloid": 7824,
+      "lymphoid": 614,
+      "stromal_other": 22
+    },
+    "observed_nonepi_weights": {
+      "myeloid": 0.9248,
+      "lymphoid": 0.0726,
+      "stromal_other": 0.0026
+    },
+    "arch_weights_used": {
+      "immune_hot": {
+        "myeloid": 0.368,
+        "lymphoid": 0.632
+      },
+      "balanced": {
+        "myeloid": 0.925,
+        "lymphoid": 0.073,
+        "stromal_other": 0.003
+      },
+      "stroma_rich": {
+        "myeloid": 0.688,
+        "lymphoid": 0.312
+      }
+    },
+    "grid_missing": [
+      {
+        "p": 0.15,
+        "arch": "immune_hot",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "immune_hot",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "immune_hot",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "immune_hot",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "balanced",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "balanced",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "balanced",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "balanced",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "stroma_rich",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "stroma_rich",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "stroma_rich",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.15,
+        "arch": "stroma_rich",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "immune_hot",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "immune_hot",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "immune_hot",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "immune_hot",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "balanced",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "balanced",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "balanced",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "balanced",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "stroma_rich",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "stroma_rich",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "stroma_rich",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.3,
+        "arch": "stroma_rich",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "immune_hot",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "immune_hot",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "immune_hot",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "immune_hot",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "balanced",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "balanced",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "balanced",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "balanced",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "stroma_rich",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "stroma_rich",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "stroma_rich",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.5,
+        "arch": "stroma_rich",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "immune_hot",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "immune_hot",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "immune_hot",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "immune_hot",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "balanced",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "balanced",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "balanced",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "balanced",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "stroma_rich",
+        "state": "basal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "stroma_rich",
+        "state": "luminal",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "stroma_rich",
+        "state": "emt_cdh12",
+        "ifng": "T1",
+        "pool_n": 0
+      },
+      {
+        "p": 0.7,
+        "arch": "stroma_rich",
+        "state": "cycling",
+        "ifng": "T1",
+        "pool_n": 0
+      }
+    ],
+    "n_sims": 960
+  }
+}

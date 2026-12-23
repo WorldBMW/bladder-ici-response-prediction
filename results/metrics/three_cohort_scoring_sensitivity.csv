@@ -1,0 +1,7 @@
+﻿cohort,scoring,n_sims,share_comp,ratio,R2
+GSE135337,resistance,1440,0.9227,11.93,0.9952
+GSE135337,resistance_ssgsea,1440,0.8618,6.24,0.9789
+GSE169379,resistance,1440,0.7869,3.69,0.9979
+GSE169379,resistance_ssgsea,1440,0.6428,1.8,0.9758
+GSE222315,resistance,1800,0.9839,60.97,0.9972
+GSE222315,resistance_ssgsea,1800,0.9542,20.83,0.9763

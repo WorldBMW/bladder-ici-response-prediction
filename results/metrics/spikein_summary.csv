@@ -1,0 +1,9 @@
+﻿method,target,r,rho,rmse,bias,max_abs_err
+nnls,epithelial,0.2819,0.2414,0.2313,-0.1869,0.599
+nnls,stromal,0.8259,0.8196,0.3462,0.3307,0.6417
+nnls,immune,0.9696,0.9668,0.1529,-0.1438,0.2688
+nnls,stromal_share,0.9497,0.9568,0.2535,0.2413,0.549
+proxy,epithelial,0.8767,0.8426,0.141,0.0543,0.3884
+proxy,stromal,0.9151,0.908,0.1656,0.0545,0.3493
+proxy,immune,0.8965,0.8795,0.1873,-0.1087,0.5315
+proxy,stromal_share,0.9312,0.9189,0.1989,0.1089,0.4637
