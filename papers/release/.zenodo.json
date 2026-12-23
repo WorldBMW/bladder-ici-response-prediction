@@ -1,0 +1,27 @@
+{
+  "title": "Cellular source of a bulk immune-resistance score in bladder cancer: composition-attribution code and derived tables",
+  "upload_type": "software",
+  "description": "Analysis code and derived result tables for a study showing that a bulk transcriptional immune-checkpoint-inhibitor resistance score in bladder cancer is predominantly a readout of tissue composition, with stromal:immune architecture as its dominant axis. Contains the factorial pseudo-bulk design run on three single-cell RNA-seq cohorts (GSE169379, GSE135337, GSE222315), spike-in calibration and cross-platform identifiability experiments, observational Shapley attribution in three bulk cohorts (IMvigor210, GSE176307, TCGA-BLCA), and the marker-masking test. Manuscript (English, Elsevier format) included.",
+  "creators": [
+    {"name": "Bai, Mingwei", "affiliation": "Jimei Technology Group Co., Ltd., Shenyang, China"},
+    {"name": "Gu, Zhengmin", "affiliation": "First Hospital of China Medical University, Shenyang, China"},
+    {"name": "Zhang, Ye", "affiliation": "First Hospital of China Medical University, Shenyang, China"},
+    {"name": "Ni, Zhiping", "affiliation": "Jimei Technology Group Co., Ltd., Shenyang, China"},
+    {"name": "Guo, Lang", "affiliation": "Shenyang Medical College, Shenyang, China"}
+  ],
+  "keywords": [
+    "bladder cancer",
+    "immune checkpoint inhibitor",
+    "resistance programme",
+    "tumour microenvironment",
+    "stromal:immune architecture",
+    "single-cell RNA sequencing",
+    "tumour purity"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [
+    {"identifier": "https://github.com/WorldBMW/bladder-ici-response-prediction", "relation": "isSupplementTo", "scheme": "url"}
+  ],
+  "notes": "Data used are public: GSE169379, GSE135337, GSE222315, GSE176307, TCGA-BLCA, IMvigor210 (EGAS00001002556)."
+}

@@ -348,7 +348,8 @@ bp('Stratification of response by epithelial prominence tertiles was pre-specifi
    'reported irrespective of direction, in both the local and the official GSE176307 matrix. Analyses '
    'used Python 3.11 (numpy 2.0, pandas 2.2, scipy 1.14, scikit-learn 1.5). Code, design matrices and '
    'derived tables are available at '
-   'https://github.com/worldbmw/bladder-ici-response-prediction and archived on Zenodo; random seeds are '
+   'https://github.com/worldbmw/bladder-ici-response-prediction and archived on Zenodo '
+   '(DOI: 10.5281/zenodo.25547533); random seeds are '
    'fixed in the configuration file.')
 
 # ============ 结果 ============
@@ -468,7 +469,8 @@ p('Ethics approval: not required (secondary analysis of de-identified public dat
 p('Consent to participate: not applicable.', spacing=1.5)
 p('Data availability: all datasets are public (GSE169379, GSE135337, GSE222315, GSE176307, TCGA-BLCA, '
   'IMvigor210 via EGAS00001002556). Derived tables and code: '
-  'https://github.com/worldbmw/bladder-ici-response-prediction, archived on Zenodo.', spacing=1.5)
+  'https://github.com/worldbmw/bladder-ici-response-prediction, archived on Zenodo '
+  '(DOI: 10.5281/zenodo.25547533).', spacing=1.5)
 p('Funding: none.', spacing=1.5)
 p('Conflicts of interest: none declared.', spacing=1.5)
 p('Author contributions: M.B. and L.G. designed the study; M.B. performed the analyses; Z.G. and Y.Z. '
